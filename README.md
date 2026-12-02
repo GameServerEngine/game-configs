@@ -3,7 +3,7 @@
 Default configuration and install files for the GameServer Engine (GSE) panel, one folder per game.
 The folder name is the game's config name in the panel (`modules/config_games/server_configs/<name>.xml`).
 
-    <game>/<file>
+    <game>/<path from the game's gamefiles folder>/<file>
 
 A game's install step downloads what it needs by name:
 
@@ -21,3 +21,4 @@ Rules for the files here:
 | --- | --- | --- |
 | `7daystodie` | `serverconfig.xml` | V 3.4.0 (b10) |
 | `dayz` | `DZSALModServer.exe` | build pinned by `dayz.xml` (DZSALModServer repo, commit 222f434) |
+| `dayz_epoch_mod` | `cfg/server.cfg`, `cfg/basic.cfg`, `bec/Config/scheduler.xml` | from game server 50; passwords blanked |

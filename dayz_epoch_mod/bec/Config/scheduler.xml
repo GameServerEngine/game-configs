@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scheduler>
+<!--
+For Server 6 Cherno Epoch
+2am
+6am
+10am
+2pm
+6pm
+10pm
+-->
+
+<!--2am restart-->
+<job id='0'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>01:45:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 15 MINUTES.</cmd>
+</job>
+<job id='1'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>01:55:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 5 MINUTES.</cmd>
+</job>
+<job id='2'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>01:59:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 1 MINUTE. Logout now or risk losing gear.</cmd>
+</job>
+<job id='3'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>02:00:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+	<cmd>#shutdown</cmd>
+</job>
+
+<!--6:00am restart-->
+<job id='4'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>05:45:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 15 MINUTES.</cmd>
+</job>
+<job id='5'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>05:55:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 5 MINUTES.</cmd>
+</job>
+<job id='6'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>05:59:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 1 MINUTE. Logout now or risk losing gear.</cmd>
+</job>
+<job id='7'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>06:00:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+	<cmd>#shutdown</cmd>
+</job>
+
+<!--10:00am restart-->
+<job id='8'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>09:45:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 15 MINUTES.</cmd>
+</job>
+<job id='9'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>09:55:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 5 MINUTES.</cmd>
+</job>
+<job id='10'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>09:59:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 1 MINUTE. Logout now or risk losing gear.</cmd>
+</job>
+<job id='11'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>10:00:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+	<cmd>#shutdown</cmd>
+</job>
+
+<!--2:00pm restart-->
+<job id='12'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>13:45:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 15 MINUTES.</cmd>
+</job>
+<job id='13'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>13:55:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 5 MINUTES.</cmd>
+</job>
+<job id='14'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>13:59:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 1 MINUTE. Logout now or risk losing gear.</cmd>
+</job>
+<job id='15'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>14:00:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+	<cmd>#shutdown</cmd>
+</job>
+
+<!--6:00pm restart-->
+<job id='16'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>17:45:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 15 MINUTES.</cmd>
+</job>
+<job id='17'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>17:55:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 5 MINUTES.</cmd>
+</job>
+<job id='18'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>17:59:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 1 MINUTE. Logout now or risk losing gear.</cmd>
+</job>
+<job id='19'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>18:00:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+	<cmd>#shutdown</cmd>
+</job>
+
+<!--10:00pm restart-->
+<job id='20'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>21:45:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 15 MINUTES.</cmd>
+</job>
+<job id='21'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>21:55:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 5 MINUTES.</cmd>
+</job>
+<job id='22'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>21:59:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+    <cmd>say -1 WARNING: SERVER RESTART IN 1 MINUTE. Logout now or risk losing gear.</cmd>
+</job>
+<job id='23'>
+	<day>1,2,3,4,5,6,7</day>
+    <start>22:00:00</start>
+    <runtime>000000</runtime>
+    <loop>0</loop>
+	<cmd>#shutdown</cmd>
+</job>
+
+<!-- Messages, One at 2 minutes after restart then every 20 Minutes -->
+<job id='24'>
+    <start>000200</start>
+    <day>1,2,3,4,5,6,7</day>
+    <loop>-1</loop>
+	<runtime>002000</runtime>
+    <cmd>fortune</cmd>  
+</job>
+</Scheduler>
