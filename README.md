@@ -20,3 +20,4 @@ Rules for the files here:
 | Folder | File | Game version checked |
 | --- | --- | --- |
 | `7daystodie` | `serverconfig.xml` | V 3.4.0 (b10) |
+| `dayz` | `DZSALModServer.exe` | build pinned by `dayz.xml` (DZSALModServer repo, commit 222f434) |
