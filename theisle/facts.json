@@ -1,0 +1,150 @@
+{
+ "schema": 1,
+ "game_key": "theisle",
+ "name": "The Isle",
+ "panel_configs": [
+  "theisle.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal5",
+ "steam": {
+  "server_app_id": 412680,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Queue",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "${defaultmap}",
+   "meaning": "",
+   "example": "/Game/TheIsle/Maps/Game/Gateway/Gateway",
+   "default": "",
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7777",
+   "default": "7777",
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini",
+   "meaning": "",
+   "example": "-ini:Engine:[EpicOnlineServices]:DedicatedServerClientId=xyza7891gk5PRo3J7G9puCJGFJjmEguW",
+   "default": "xyza7891gk5PRo3J7G9puCJGFJjmEguW",
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "TheIsle/Saved/Config/LinuxServer/Game.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "TheIsle/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ti"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ti",
+   "title": "LinuxGSM tiserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/tiserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

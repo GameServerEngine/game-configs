@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "game_key": "quakelive",
+ "name": "Quake Live",
+ "panel_configs": [
+  "quakelive.xml"
+ ],
+ "aliases": [],
+ "engine": "idtech3_ql",
+ "steam": {
+  "server_app_id": 349090,
+  "client_app_id": 282440
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ql"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ql"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ql"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Stats",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ql"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27960,
+   "protocol": "tcp+udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game and QLStats traffic",
+   "sources": [
+    "amp-quake-live"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 28960,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-quake-live"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec qlserver.cfg",
+   "default": "qlserver.cfg",
+   "sources": [
+    "linuxgsm-ql"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set net_strict",
+   "default": "net_strict",
+   "sources": [
+    "amp-quake-live"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "baseq3/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-ql",
+    "amp-quake-live"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ql",
+   "title": "LinuxGSM qlserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/qlserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-quake-live",
+   "title": "CubeCoders AMP template quake-live",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/quake-live.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

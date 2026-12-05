@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "game_key": "risingstrorm2",
+ "name": "Rising Storm 2: Vietnam",
+ "panel_configs": [
+  "risingstrorm2.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 418480,
+  "client_app_id": 418460
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7787,
+   "protocol": "tcp+udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8190,
+   "protocol": "tcp",
+   "purpose": "Web Admin Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for web admin panel traffic",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "tcp+udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "?AdminName",
+   "meaning": "",
+   "example": "?AdminName=?AdminPassword=?MaxPlayers=?Difficulty=?",
+   "default": "",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=",
+   "default": "",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=",
+   "default": "",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-WebAdminPort",
+   "meaning": "",
+   "example": "-WebAdminPort=",
+   "default": "",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=",
+   "default": "",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-FullStdOutLogOutput",
+   "meaning": "",
+   "example": "-FullStdOutLogOutput",
+   "default": "",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "ROGame/Config/ROGame.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "ROGame/Config/ROWeb.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-rising-storm2-vietnam"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-rising-storm2-vietnam",
+   "title": "CubeCoders AMP template rising-storm2-vietnam",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/rising-storm2-vietnam.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

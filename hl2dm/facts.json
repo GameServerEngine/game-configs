@@ -1,0 +1,299 @@
+{
+ "schema": 1,
+ "game_key": "hl2dm",
+ "name": "Half-Life 2: Deathmatch",
+ "panel_configs": [
+  "hl2dm.xml"
+ ],
+ "aliases": [],
+ "engine": "source",
+ "steam": {
+  "server_app_id": 232370,
+  "client_app_id": 320
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "port",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27005,
+   "protocol": "unknown",
+   "purpose": "clientport",
+   "offset_from_game_port": -10,
+   "set_by": "start parameter +clientport",
+   "notes": "Port for client traffic",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27020,
+   "protocol": "unknown",
+   "purpose": "sourcetvport",
+   "offset_from_game_port": 5,
+   "set_by": "start parameter +tv_port",
+   "notes": "Port for SourceTV traffic",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-game",
+   "meaning": "",
+   "example": "-game hl2mp",
+   "default": "hl2mp",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-strictportbind",
+   "meaning": "",
+   "example": "-strictportbind",
+   "default": "",
+   "sources": [
+    "linuxgsm-hl2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ip",
+   "meaning": "",
+   "example": "-ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+clientport",
+   "meaning": "",
+   "example": "+clientport 27005",
+   "default": "27005",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+tv_port",
+   "meaning": "",
+   "example": "+tv_port 27020",
+   "default": "27020",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map dm_lockdown",
+   "default": "dm_lockdown",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+servercfgfile",
+   "meaning": "",
+   "example": "+servercfgfile hl2dmserver.cfg",
+   "default": "hl2dmserver.cfg",
+   "sources": [
+    "linuxgsm-hl2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-maxplayers",
+   "meaning": "",
+   "example": "-maxplayers 16",
+   "default": "16",
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-console",
+   "meaning": "",
+   "example": "-console",
+   "default": "",
+   "sources": [
+    "amp-half-life2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-usercon",
+   "meaning": "",
+   "example": "-usercon",
+   "default": "",
+   "sources": [
+    "amp-half-life2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nobreakpad",
+   "meaning": "",
+   "example": "-nobreakpad",
+   "default": "",
+   "sources": [
+    "amp-half-life2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-tickrate",
+   "meaning": "",
+   "example": "-tickrate",
+   "default": "",
+   "sources": [
+    "amp-half-life2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_logfile",
+   "meaning": "",
+   "example": "+sv_logfile 1",
+   "default": "1",
+   "sources": [
+    "amp-half-life2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec server.cfg",
+   "default": "server.cfg",
+   "sources": [
+    "amp-half-life2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+log",
+   "meaning": "",
+   "example": "+log on",
+   "default": "on",
+   "sources": [
+    "amp-half-life2dm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_setsteamaccount",
+   "meaning": "Sets the [Steam Game Server Login Token](https://steamcommunity.com/dev/managegameservers) for the server, to allow it to be listed in the server browser. Use app ID 320 when generating the token",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-half-life2dm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "hl2mp/cfg/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-hl2dm",
+    "amp-half-life2dm"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "hl2mp/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-hl2dm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-hl2dm",
+   "title": "LinuxGSM hl2dmserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/hl2dmserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-half-life2dm",
+   "title": "CubeCoders AMP template half-life2dm",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/half-life2dm.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

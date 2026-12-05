@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "game_key": "insurgencysandstorm",
+ "name": "Insurgency: Sandstorm",
+ "panel_configs": [
+  "insurgencysandstorm.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal4",
+ "steam": {
+  "server_app_id": 581330,
+  "client_app_id": 581320
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27102,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27131,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -QueryPort",
+   "notes": "Port used for Steam query traffic",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -RconListenPort",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "${defaultmap}?Scenario",
+   "meaning": "",
+   "example": "Oilfield?Scenario=Scenario_Refinery_Push_Security?MaxPlayers=28",
+   "default": "",
+   "sources": [
+    "linuxgsm-inss"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=27102",
+   "default": "27102",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=27131",
+   "default": "27131",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-hostname",
+   "meaning": "",
+   "example": "-hostname='LinuxGSM'",
+   "default": "'LinuxGSM'",
+   "sources": [
+    "linuxgsm-inss"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Rcon",
+   "meaning": "",
+   "example": "-Rcon",
+   "default": "",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-RconPassword",
+   "meaning": "",
+   "example": "-RconPassword=CHANGE_ME",
+   "default": "CHANGE_ME",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-RconListenPort",
+   "meaning": "",
+   "example": "-RconListenPort=27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-GSLTToken",
+   "meaning": "",
+   "example": "-GSLTToken=",
+   "default": "",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-inss",
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "?Scenario",
+   "meaning": "",
+   "example": "?Scenario=\"\"?Lighting=\"\"?Game=\"\"?Hostname=\"\"?MaxPlayers=\"\"?password=\"\"",
+   "default": "",
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-GameStats",
+   "meaning": "",
+   "example": "-GameStats",
+   "default": "",
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-GameStatsToken",
+   "meaning": "",
+   "example": "-GameStatsToken=",
+   "default": "",
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-mutators=\"",
+   "meaning": "Set server mutators (comma separated)",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ruleset=\"",
+   "meaning": "Set the rules for the server",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ModDownloadTravelTo=\"",
+   "meaning": "Set the Mod Travel to",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Insurgency/Saved/Config/WindowsServer/Game.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Insurgency/Saved/Config/LinuxServer/Game.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Insurgency/Config/Server/Motd.txt",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-insurgencysandstorm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Insurgency/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-inss"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-inss",
+   "title": "LinuxGSM inssserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/inssserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-insurgencysandstorm",
+   "title": "CubeCoders AMP template insurgencysandstorm",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/insurgencysandstorm.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

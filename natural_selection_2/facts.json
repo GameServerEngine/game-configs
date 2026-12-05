@@ -1,0 +1,419 @@
+{
+ "schema": 1,
+ "game_key": "natural_selection_2",
+ "name": "Natural Selection 2",
+ "panel_configs": [
+  "natural_selection_2.xml"
+ ],
+ "aliases": [],
+ "engine": "spark",
+ "steam": {
+  "server_app_id": 4940,
+  "client_app_id": 4920
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "port",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for main game traffic",
+   "sources": [
+    "linuxgsm-ns2",
+    "amp-natural-selection-2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 8080,
+   "protocol": "unknown",
+   "purpose": "httpport",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -webport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27031,
+   "protocol": "unknown",
+   "purpose": "modserverport",
+   "offset_from_game_port": 16,
+   "set_by": "start parameter -modserverport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for query traffic",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27017,
+   "protocol": "tcp",
+   "purpose": "Mod Server Port",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "Port for mod backup file server traffic",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9090,
+   "protocol": "tcp",
+   "purpose": "Web Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for web admin traffic",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-name",
+   "meaning": "",
+   "example": "-name 'LinuxGSM'",
+   "default": "'LinuxGSM'",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-ns2",
+    "amp-natural-selection-2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-webadmin",
+   "meaning": "",
+   "example": "-webadmin",
+   "default": "",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webdomain",
+   "meaning": "",
+   "example": "-webdomain 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webuser",
+   "meaning": "",
+   "example": "-webuser admin",
+   "default": "admin",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webpassword",
+   "meaning": "",
+   "example": "-webpassword 'CHANGE_ME'",
+   "default": "'CHANGE_ME'",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webport",
+   "meaning": "",
+   "example": "-webport 8080",
+   "default": "8080",
+   "sources": [
+    "linuxgsm-ns2",
+    "amp-natural-selection-2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-startmodserver",
+   "meaning": "",
+   "example": "-startmodserver",
+   "default": "",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-modserverport",
+   "meaning": "",
+   "example": "-modserverport 27031",
+   "default": "27031",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-map",
+   "meaning": "",
+   "example": "-map ns2_summit",
+   "default": "ns2_summit",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-limit",
+   "meaning": "",
+   "example": "-limit 20",
+   "default": "20",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-speclimit",
+   "meaning": "",
+   "example": "-speclimit 5",
+   "default": "5",
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-config_path",
+   "meaning": "",
+   "example": "-config_path '/ns2server'",
+   "default": "'/ns2server'",
+   "sources": [
+    "linuxgsm-ns2",
+    "amp-natural-selection-2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-logdir",
+   "meaning": "",
+   "example": "-logdir '/logs'",
+   "default": "'/logs'",
+   "sources": [
+    "linuxgsm-ns2",
+    "amp-natural-selection-2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-modstorage",
+   "meaning": "",
+   "example": "-modstorage '/ns2server/Workshop'",
+   "default": "'/ns2server/Workshop'",
+   "sources": [
+    "linuxgsm-ns2",
+    "amp-natural-selection-2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-name \"",
+   "meaning": "Sets the server name to be shown in the server browser. Many server operators also include the core and clock speed in the name as it affects players' performance in-game (example: 'i7 4.4GHz')",
+   "example": "",
+   "default": "AMP Powered Natural Selection 2 Server",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-password \"",
+   "meaning": "Sets a password for players to connect to the server. Default is no password",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-limit \"",
+   "meaning": "Sets the maximum number of players that can connect to the server at one time",
+   "example": "",
+   "default": "20",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-speclimit \"",
+   "meaning": "Sets the number of spectator slots on server",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-map \"",
+   "meaning": "Sets the initial map that the server starts on. Defaults to ns2_summit if not set. A [map rotation list](https://naturalselection.fandom.com/wiki/Dedicated_Server#MapCycle.json) can be set in 'Natural Selection 2/MapCycle.json'",
+   "example": "",
+   "default": "ns2_summit",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ip \"",
+   "meaning": "If needed, sets an IPv4 address to bind the server to. Empty = all available addresses",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-modserveraddress \"",
+   "meaning": "If needed, sets the domain or IPv4 address for the built-in mod backup file server. Otherwise, the Server IP Address will be used (if set), or else the public IP reported by Steam. Behind NAT the server cannot bind to the public IP, so set this to an address on the machine",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webdomain \"",
+   "meaning": "Sets a web address to allow remote connections to the web interface from. If you want to use an IP address you have to set this to your internal IP (example: 192.168.1.2). If not set, the web server will only accept connections from localhost",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webuser \"",
+   "meaning": "Sets the user name for logging into the web admin server (single-user mode)",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webpassword \"",
+   "meaning": "Sets the password for logging into the web admin server (single-user mode)",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webusers \"",
+   "meaning": "Sets the path to a .htpasswd file to load web admin username/password data from (multi-user mode)",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Natural Selection 2/ServerConfig.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-natural-selection-2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ns2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ns2",
+   "title": "LinuxGSM ns2server default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ns2server/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-natural-selection-2",
+   "title": "CubeCoders AMP template natural-selection-2",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/natural-selection-2.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "game_key": "ballisticoverkill",
+ "name": "Ballistic Overkill",
+ "panel_configs": [
+  "ballisticoverkill.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 416880,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-bo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-bo"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "linuxgsm-bo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nographics",
+   "meaning": "",
+   "example": "-nographics",
+   "default": "",
+   "sources": [
+    "linuxgsm-bo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-dedicated",
+   "meaning": "",
+   "example": "-dedicated",
+   "default": "",
+   "sources": [
+    "linuxgsm-bo"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "config.txt",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-bo"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-bo"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-bo",
+   "title": "LinuxGSM boserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/boserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,321 @@
+{
+ "schema": 1,
+ "game_key": "satisfactory",
+ "name": "Satisfactory",
+ "panel_configs": [
+  "satisfactory.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal5",
+ "steam": {
+  "server_app_id": 1690800,
+  "client_app_id": 526870
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Port for main game traffic",
+   "sources": [
+    "linuxgsm-sf",
+    "amp-satisfactory"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 8888,
+   "protocol": "tcp",
+   "purpose": "ReliableMessaging",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -ReliablePort",
+   "notes": "Port for reliability traffic",
+   "sources": [
+    "linuxgsm-sf",
+    "amp-satisfactory"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "FactoryGame",
+   "meaning": "",
+   "example": "FactoryGame",
+   "default": "",
+   "sources": [
+    "linuxgsm-sf",
+    "amp-satisfactory"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7777",
+   "default": "7777",
+   "sources": [
+    "linuxgsm-sf",
+    "amp-satisfactory"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-ReliablePort",
+   "meaning": "",
+   "example": "-ReliablePort=8888",
+   "default": "8888",
+   "sources": [
+    "linuxgsm-sf",
+    "amp-satisfactory"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-sf"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini",
+   "meaning": "",
+   "example": "-ini:Engine:[HTTPServer.Listeners]:DefaultBindAddress=",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-FullStdOutLogOutput",
+   "meaning": "",
+   "example": "-FullStdOutLogOutput",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-unattended",
+   "meaning": "",
+   "example": "-unattended",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Game:[/Script/Engine.GameSession]:MaxPlayers",
+   "meaning": "Sets the maximum number of players that may connect to the server at one time",
+   "example": "",
+   "default": "4",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[/Script/OnlineSubsystemUtils.IpNetDriver]:InitialConnectTimeout",
+   "meaning": "Sets the amount of time to wait for a new network connection to be established before destroying the connection. May assist with connection issues for client systems with older hardware or slower networks",
+   "example": "",
+   "default": "30",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[/Script/OnlineSubsystemUtils.IpNetDriver]:ConnectionTimeout",
+   "meaning": "Sets the amount of time to wait before considering an established connection timed out. Typically shorter than the Initial Connection Timeout. May assist with connection issues for client systems with older hardware or slower networks",
+   "example": "",
+   "default": "20",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[/Script/OnlineSubsystemUtils.IpNetDriver]:NetServerMaxTickRate",
+   "meaning": "Sets the maximum tick rate for the server",
+   "example": "",
+   "default": "30",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[/Script/OnlineSubsystemUtils.IpNetDriver]:LanServerMaxTickRate",
+   "meaning": "",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[/Script/SocketSubsystemEpic.EpicNetDriver]:NetServerMaxTickRate",
+   "meaning": "",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[/Script/SocketSubsystemEpic.EpicNetDriver]:LanServerMaxTickRate",
+   "meaning": "",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[/Script/Engine.Engine]:NetClientTicksPerSecond",
+   "meaning": "",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[/Script/FactoryGame.FGSaveSession]:mNumRotatingAutosaves",
+   "meaning": "Sets the maximum number of autosaves created before rotation by the server",
+   "example": "",
+   "default": "3",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:ServerSettings:[/Script/FactoryGame.FGServerSubsystem]:mAutoPause",
+   "meaning": "If enabled, the server will be automatically paused when the player count reaches zero",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:ServerSettings:[/Script/FactoryGame.FGServerSubsystem]:mAutoSaveOnDisconnect",
+   "meaning": "If enabled, the server will automatically save the game when a player disconnects",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ini:Engine:[CrashReportClient]:bImplicitSend",
+   "meaning": "If enabled, crash reports will be automatically uploaded to the Satisfactory developers",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-satisfactory"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "FactoryGame/Saved/Config/LinuxServer/GameUserSettings.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-sf"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "FactoryGame/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-sf"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-sf",
+   "title": "LinuxGSM sfserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/sfserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-satisfactory",
+   "title": "CubeCoders AMP template satisfactory",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/satisfactory.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

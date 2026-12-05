@@ -1,0 +1,208 @@
+{
+ "schema": 1,
+ "game_key": "ns2combat",
+ "name": "NS2: Combat",
+ "panel_configs": [
+  "ns2combat.xml"
+ ],
+ "aliases": [],
+ "engine": "spark",
+ "steam": {
+  "server_app_id": 313900,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "port",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8080,
+   "protocol": "unknown",
+   "purpose": "httpport",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -webport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-name",
+   "meaning": "",
+   "example": "-name 'LinuxGSM'",
+   "default": "'LinuxGSM'",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webadmin",
+   "meaning": "",
+   "example": "-webadmin",
+   "default": "",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webdomain",
+   "meaning": "",
+   "example": "-webdomain 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webuser",
+   "meaning": "",
+   "example": "-webuser admin",
+   "default": "admin",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webpassword",
+   "meaning": "",
+   "example": "-webpassword 'CHANGE_ME'",
+   "default": "'CHANGE_ME'",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-webport",
+   "meaning": "",
+   "example": "-webport 8080",
+   "default": "8080",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-map",
+   "meaning": "",
+   "example": "-map co_core",
+   "default": "co_core",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-limit",
+   "meaning": "",
+   "example": "-limit 24",
+   "default": "24",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-config_path",
+   "meaning": "",
+   "example": "-config_path '/ns2cserver'",
+   "default": "'/ns2cserver'",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-modstorage",
+   "meaning": "",
+   "example": "-modstorage '/ns2cserver/Workshop'",
+   "default": "'/ns2cserver/Workshop'",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-mods",
+   "meaning": "",
+   "example": "-mods ''",
+   "default": "''",
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ns2c"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ns2c",
+   "title": "LinuxGSM ns2cserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ns2cserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

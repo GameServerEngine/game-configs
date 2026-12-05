@@ -1,0 +1,165 @@
+{
+ "schema": 1,
+ "game_key": "callofdutymw2",
+ "name": "Call of Duty: Modern Warfare 2 (IW4x)",
+ "panel_configs": [
+  "callofdutymw2.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 10190,
+  "client_app_id": 10190
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 28960,
+   "protocol": "tcp+udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-console",
+   "meaning": "",
+   "example": "-console",
+   "default": "",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-dedicated",
+   "meaning": "",
+   "example": "-dedicated",
+   "default": "",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set fs_game",
+   "default": "fs_game",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec \"server.cfg\"",
+   "default": "\"server.cfg\"",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map_rotate",
+   "meaning": "",
+   "example": "+map_rotate",
+   "default": "",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "\"./iw4x.exe\"",
+   "meaning": "",
+   "example": "\"./iw4x.exe\"",
+   "default": "",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set sv_lanonly \"",
+   "meaning": "If enabled, the server will be unlisted publicly and added to the local serverlist only. Otherwise, heartbeats will be sent to the online serverlist",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set dedicated \"",
+   "meaning": "If enabled, the server will be started as an internet server. Otherwise, it will be started as a LAN server",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "userraw/server.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-call-of-dutymw2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-call-of-dutymw2",
+   "title": "CubeCoders AMP template call-of-dutymw2",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/call-of-dutymw2.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

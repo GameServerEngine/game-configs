@@ -1,0 +1,207 @@
+{
+ "schema": 1,
+ "game_key": "arma2",
+ "name": "Arma2",
+ "panel_configs": [
+  "arma2.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 33905,
+  "client_app_id": 33900
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 2302,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 2303,
+   "protocol": "udp",
+   "purpose": "Steam Query Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 2304,
+   "protocol": "udp",
+   "purpose": "Steam Port",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "Port for Steam traffic",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 2305,
+   "protocol": "udp",
+   "purpose": "Reserved Port",
+   "offset_from_game_port": 3,
+   "set_by": "",
+   "notes": "Port reserved for VON traffic",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-name",
+   "meaning": "",
+   "example": "-name=AMPServer",
+   "default": "AMPServer",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port=",
+   "default": "",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-config",
+   "meaning": "",
+   "example": "-config=server.cfg",
+   "default": "server.cfg",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-cfg",
+   "meaning": "",
+   "example": "-cfg=basic.cfg",
+   "default": "basic.cfg",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-world",
+   "meaning": "",
+   "example": "-world=empty",
+   "default": "empty",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ip",
+   "meaning": "",
+   "example": "-ip=",
+   "default": "",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-mod",
+   "meaning": "Semi-colon separated list (moddir1;moddir2) of mod directories to load. ONE LINE ONLY! Use mod directory paths relative to the server base directory, or full paths. Alternatively use the Startup Parameters File option",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "server.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "BattlEye/BEServer.cfg",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "RConPassword",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-arma2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-arma2",
+   "title": "CubeCoders AMP template arma2",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/arma2.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

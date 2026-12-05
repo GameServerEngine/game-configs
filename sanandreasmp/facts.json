@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "game_key": "sanandreasmp",
+ "name": "San Andreas Multiplayer",
+ "panel_configs": [
+  "sanandreasmp.xml"
+ ],
+ "aliases": [],
+ "engine": "renderware",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": 12120
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "linuxgsm-samp",
+    "amp-sa-mp"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [],
+ "config_files": [
+  {
+   "path": "samp03/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-samp"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "server.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-sa-mp"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "samp03",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-samp"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-samp",
+   "title": "LinuxGSM sampserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/sampserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-sa-mp",
+   "title": "CubeCoders AMP template sa-mp",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/sa-mp.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

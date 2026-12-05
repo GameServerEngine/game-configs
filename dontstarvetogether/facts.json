@@ -1,0 +1,407 @@
+{
+ "schema": 1,
+ "game_key": "dontstarvetogether",
+ "name": "Dont Starve Together",
+ "panel_configs": [
+  "dontstarvetogether.xml"
+ ],
+ "aliases": [],
+ "engine": "dontstarve",
+ "steam": {
+  "server_app_id": 343050,
+  "client_app_id": 322330
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game: Server",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-dst"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game: Master",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-dst"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Steam",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-dst"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Steam: Auth",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-dst"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 10999,
+   "protocol": "udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-dont-starve-together"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8766,
+   "protocol": "udp",
+   "purpose": "Auth Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for Steam auth traffic",
+   "sources": [
+    "amp-dont-starve-together"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for Steam query traffic",
+   "sources": [
+    "amp-dont-starve-together"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 10889,
+   "protocol": "udp",
+   "purpose": "Master Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for shards to communicate with a master server",
+   "sources": [
+    "amp-dont-starve-together"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-persistent_storage_root",
+   "meaning": "",
+   "example": "-persistent_storage_root /.klei",
+   "default": "/.klei",
+   "sources": [
+    "linuxgsm-dst",
+    "amp-dont-starve-together"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-conf_dir",
+   "meaning": "",
+   "example": "-conf_dir DoNotStarveTogether",
+   "default": "DoNotStarveTogether",
+   "sources": [
+    "linuxgsm-dst",
+    "amp-dont-starve-together"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-cluster",
+   "meaning": "",
+   "example": "-cluster Cluster_1",
+   "default": "Cluster_1",
+   "sources": [
+    "linuxgsm-dst"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-shard",
+   "meaning": "",
+   "example": "-shard Master",
+   "default": "Master",
+   "sources": [
+    "linuxgsm-dst",
+    "amp-dont-starve-together"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-tickrate \"",
+   "meaning": "Force the server to run at a specific tick rate, higher is better performing but requires more bandwidth and CPU",
+   "example": "",
+   "default": "60",
+   "sources": [
+    "amp-dont-starve-together"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "dstserver/dstserver_config/Cluster_1/shard/server.ini",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "server_port",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "is_master",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "name",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "id",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "master_server_port",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "authentication_port",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "dedicated_lan_server",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "encode_user_path",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-dont-starve-together"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "dstserver/dstserver_config/Cluster_1/cluster.ini",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "game_mode",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "max_players",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "pvp",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "pause_when_empty",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "cluster_description",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "cluster_name",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "cluster_intention",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "cluster_password",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "console_enabled",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "shard_enabled",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "bind_ip",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "master_ip",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "master_port",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "cluster_key",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "steam_group_only",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "steam_group_id",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "steam_group_admins",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-dont-starve-together"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "dstserver/dstserver_config/Cluster_1/cluster_token.txt",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-dont-starve-together"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-dst"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-dst",
+   "title": "LinuxGSM dstserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/dstserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-dont-starve-together",
+   "title": "CubeCoders AMP template dont-starve-together",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/dont-starve-together.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

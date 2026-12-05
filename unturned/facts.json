@@ -1,0 +1,291 @@
+{
+ "schema": 1,
+ "game_key": "unturned",
+ "name": "Unturned",
+ "panel_configs": [
+  "unturned.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 1110390,
+  "client_app_id": 304930
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for game traffic",
+   "sources": [
+    "linuxgsm-unt",
+    "amp-unturned"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Steam",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "tcp+udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for query traffic",
+   "sources": [
+    "amp-unturned"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27115,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-unturned"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-nographics",
+   "meaning": "",
+   "example": "-nographics",
+   "default": "",
+   "sources": [
+    "linuxgsm-unt",
+    "amp-unturned"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "linuxgsm-unt",
+    "amp-unturned"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-bind",
+   "meaning": "",
+   "example": "-bind 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-maxplayers",
+   "meaning": "",
+   "example": "-maxplayers 20",
+   "default": "20",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-perspective",
+   "meaning": "",
+   "example": "-perspective first",
+   "default": "first",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-mode",
+   "meaning": "",
+   "example": "-mode normal",
+   "default": "normal",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-name",
+   "meaning": "",
+   "example": "-name LinuxGSM",
+   "default": "LinuxGSM",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-map",
+   "meaning": "",
+   "example": "-map PEI",
+   "default": "PEI",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-gslt",
+   "meaning": "",
+   "example": "-gslt ",
+   "default": "",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+InternetServer/${selfname}",
+   "meaning": "",
+   "example": "+InternetServer/untserver",
+   "default": "",
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+/",
+   "meaning": "",
+   "example": "+/",
+   "default": "",
+   "sources": [
+    "amp-unturned"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Servers/untserver/Config.json",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-unt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Servers/{{ServerID}}/Server/Commands.dat",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-unturned"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Servers/{{ServerID}}/WorkshopDownloadConfig.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-unturned"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Servers/{{ServerID}}/Rocket/Rocket.config.xml",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-unturned"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Servers/{{ServerID}}/OpenMod/openmod.unturned.yaml",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-unturned"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-unt",
+   "title": "LinuxGSM untserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/untserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-unturned",
+   "title": "CubeCoders AMP template unturned",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/unturned.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

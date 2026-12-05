@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "game_key": "avorion",
+ "name": "Avorion",
+ "panel_configs": [
+  "avorion.xml"
+ ],
+ "aliases": [],
+ "engine": "avorion",
+ "steam": {
+  "server_app_id": 565060,
+  "client_app_id": 445220
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-av"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27020,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 20,
+   "set_by": "start parameter --steam-query-port",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "linuxgsm-av",
+    "amp-avorion"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27021,
+   "protocol": "udp",
+   "purpose": "Steam",
+   "offset_from_game_port": null,
+   "set_by": "start parameter --steam-master-port",
+   "notes": "Port for Steam traffic",
+   "sources": [
+    "linuxgsm-av",
+    "amp-avorion"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-av"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27000,
+   "protocol": "tcp+udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27003,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 3,
+   "set_by": "",
+   "notes": "Port for query traffic",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": 15,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "--galaxy-name",
+   "meaning": "",
+   "example": "--galaxy-name avserver",
+   "default": "avserver",
+   "sources": [
+    "linuxgsm-av"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--ip",
+   "meaning": "",
+   "example": "--ip ",
+   "default": "",
+   "sources": [
+    "linuxgsm-av"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--datapath",
+   "meaning": "",
+   "example": "--datapath /galaxy",
+   "default": "/galaxy",
+   "sources": [
+    "linuxgsm-av",
+    "amp-avorion"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--steam-query-port",
+   "meaning": "",
+   "example": "--steam-query-port 27020",
+   "default": "27020",
+   "sources": [
+    "linuxgsm-av",
+    "amp-avorion"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--steam-master-port",
+   "meaning": "",
+   "example": "--steam-master-port 27021",
+   "default": "27021",
+   "sources": [
+    "linuxgsm-av",
+    "amp-avorion"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--port",
+   "meaning": "",
+   "example": "--port",
+   "default": "",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--query-port",
+   "meaning": "",
+   "example": "--query-port",
+   "default": "",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--rcon-port",
+   "meaning": "",
+   "example": "--rcon-port",
+   "default": "",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--rcon-password",
+   "meaning": "",
+   "example": "--rcon-password \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--server-name \"",
+   "meaning": "Server name shown in the server list",
+   "example": "",
+   "default": "Avorion Server - Powered by AMP",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--listed \"",
+   "meaning": "If enabled, the server will be displayed on public server lists. Requires the \"Steam Relay Network\" connection mode",
+   "example": "",
+   "default": "true",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--use-steam-networking \"",
+   "meaning": "Sets the connection mode - either through the Steam relay network, or via a direct port connection on the Game Port. Steam relay network is recommended for dedicated servers",
+   "example": "",
+   "default": "1",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--galaxy-name \"",
+   "meaning": "Sets the galaxy name for the server, with the world data saved under this name in the \"galaxies\" directory. Start and stop the server after changing this setting to allow galaxy generation",
+   "example": "",
+   "default": "avorion_galaxy",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--seed \"",
+   "meaning": "Sets the seed to generate the galaxy. Alphanumeric characters only. Default is 0. Changing this after the server has been running and players logged in can lead to broken saves",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--scenario \"",
+   "meaning": "Sets the scenario for the galaxy. Changing this after the server has been running and players logged in can lead to broken saves",
+   "example": "",
+   "default": "normal",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--difficulty \"",
+   "meaning": "Sets the difficulty level of the server",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--admin \"",
+   "meaning": "Comma-separated list of [Steam64 IDs](https://steamid.io/) of the server administrators",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--max-players \"",
+   "meaning": "Maximum number of players that can connect to the server at any given time",
+   "example": "",
+   "default": "10",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--save-interval \"",
+   "meaning": "Sets the time interval between auto saves",
+   "example": "",
+   "default": "300",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--same-start-sector \"",
+   "meaning": "If enabled, all players will start in the same sector",
+   "example": "",
+   "default": "true",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--collision-damage \"",
+   "meaning": "Sets the level of damage to an object on collison. 0 = no damage, 1 = full damage",
+   "example": "",
+   "default": "1",
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "galaxy/avserver/server.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-av"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "galaxies/{{GalaxyName}}/server.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-avorion"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "ServerLogs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-av"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-av",
+   "title": "LinuxGSM avserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/avserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-avorion",
+   "title": "CubeCoders AMP template avorion",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/avorion.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

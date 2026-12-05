@@ -1,0 +1,205 @@
+{
+ "schema": 1,
+ "game_key": "risingworld",
+ "name": "Rising World",
+ "panel_configs": [
+  "risingworld.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 339010,
+  "client_app_id": 324080
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-rw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-rw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-rw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 4255,
+   "protocol": "tcp+udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-rising-world"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 4254,
+   "protocol": "tcp",
+   "purpose": "Query Port",
+   "offset_from_game_port": -1,
+   "set_by": "",
+   "notes": "Port for http query traffic",
+   "sources": [
+    "amp-rising-world"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 4253,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": -2,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-rising-world"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+Server_Port",
+   "meaning": "",
+   "example": "+Server_Port=",
+   "default": "",
+   "sources": [
+    "amp-rising-world"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+RCON_Port",
+   "meaning": "",
+   "example": "+RCON_Port=",
+   "default": "",
+   "sources": [
+    "amp-rising-world"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+Server_IP",
+   "meaning": "",
+   "example": "+Server_IP=",
+   "default": "",
+   "sources": [
+    "amp-rising-world"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+Server_WebserverEnabled",
+   "meaning": "",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-rising-world"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+Settings_MaxPlayers",
+   "meaning": "Sets the maximum number of players allowed on the server at one time",
+   "example": "",
+   "default": "64",
+   "sources": [
+    "amp-rising-world"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "server.properties",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-rw",
+    "amp-rising-world"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-rw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-rw",
+   "title": "LinuxGSM rwserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/rwserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-rising-world",
+   "title": "CubeCoders AMP template rising-world",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/rising-world.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

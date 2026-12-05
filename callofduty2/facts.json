@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "game_key": "callofduty2",
+ "name": "Call of Duty 2",
+ "panel_configs": [
+  "callofduty2.xml"
+ ],
+ "aliases": [],
+ "engine": "iw2.0",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 28960,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter net_port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-cod2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 28960,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-cod2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set sv_punkbuster",
+   "default": "sv_punkbuster",
+   "sources": [
+    "linuxgsm-cod2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map mp_leningrad",
+   "default": "mp_leningrad",
+   "sources": [
+    "linuxgsm-cod2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec cod2server.cfg",
+   "default": "cod2server.cfg",
+   "sources": [
+    "linuxgsm-cod2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "main/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-cod2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-cod2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-cod2",
+   "title": "LinuxGSM cod2server default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/cod2server/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

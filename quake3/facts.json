@@ -1,0 +1,390 @@
+{
+ "schema": 1,
+ "game_key": "quake3",
+ "name": "Quake 3",
+ "panel_configs": [
+  "quake3.xml"
+ ],
+ "aliases": [],
+ "engine": "idtech3",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": 2200
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27960,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter net_port",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "linuxgsm-q3",
+    "amp-quake3-arena"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27960,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-q3"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set sv_punkbuster",
+   "default": "sv_punkbuster",
+   "sources": [
+    "linuxgsm-q3",
+    "amp-quake3-arena"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map q3dm17",
+   "default": "q3dm17",
+   "sources": [
+    "linuxgsm-q3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec q3server.cfg",
+   "default": "q3server.cfg",
+   "sources": [
+    "linuxgsm-q3",
+    "amp-quake3-arena"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+set dedicated \"",
+   "meaning": "If enabled, the server will be visible publicly. Otherwise it will only be accessible from the LAN",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-quake3-arena"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set com_hunkMegs \"",
+   "meaning": "Sets the amount of memory allocated for map and item loading",
+   "example": "",
+   "default": "128",
+   "sources": [
+    "amp-quake3-arena"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "baseq3/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-q3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "{{mod}}/base.cfg",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "//",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "exec",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_hostname",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_motd",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_needpass",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_password",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_privatePassword",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_pure",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_cheats",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_gametype",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_maxclients",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_maxGameClients",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_privateClients",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_allowDownload",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_fps",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_minRate",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_maxRate",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_minPing",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_maxPing",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta logfile",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_log",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta bot_enable",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta bot_minplayers",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta bot_nochat",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_friendlyFire",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta fraglimit",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta timelimit",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta capturelimit",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_teamAutoJoin",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_teamForceBalance",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_forcerespawn",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_allowVote",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_quadfactor",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_weaponrespawn",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_inactivity",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta g_syncronousclients",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "seta sv_floodProtect",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-quake3-arena"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-q3"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-q3",
+   "title": "LinuxGSM q3server default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/q3server/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-quake3-arena",
+   "title": "CubeCoders AMP template quake3-arena",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/quake3-arena.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

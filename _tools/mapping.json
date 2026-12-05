@@ -1,0 +1,1364 @@
+{
+ "7daystodie": {
+  "amp": "seven-days-to-die",
+  "linuxgsm": "sdtd",
+  "manual": true,
+  "notes": "name differs"
+ },
+ "Smashball": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "Synergy": {
+  "amp": "synergy",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "abioticfactor": {
+  "amp": "abiotic-factor",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "acc": {
+  "amp": "assetto-corsa-comp",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "action_source": {
+  "amp": null,
+  "linuxgsm": "ahl2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "aliensvspredator": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "americantrucksim": {
+  "amp": "american-truck-simulator",
+  "linuxgsm": "ats",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "aoc": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "arkascended": {
+  "amp": "ark-sa",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "arkse": {
+  "amp": "ark-se",
+  "linuxgsm": "ark",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "arma-reforger": {
+  "amp": "arma-reforger",
+  "linuxgsm": "armar",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "arma2": {
+  "amp": "arma2",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "arma2oa": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "arma2oa_mod_dayzmod": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "arma2oa_mod_epochmod": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "arma3": {
+  "amp": "arma3",
+  "linuxgsm": "arma3",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "assettocorsa": {
+  "amp": "assetto-corsa",
+  "linuxgsm": "ac",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "astroneer": {
+  "amp": "astroneer",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "atlas": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "avorion": {
+  "amp": "avorion",
+  "linuxgsm": "av",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ballisticoverkill": {
+  "amp": null,
+  "linuxgsm": "bo",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "barotrauma": {
+  "amp": "barotrauma",
+  "linuxgsm": "bt",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "basedefense": {
+  "amp": null,
+  "linuxgsm": "bd",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "battlefronteternal": {
+  "amp": null,
+  "linuxgsm": "bfe",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "bf1942": {
+  "amp": null,
+  "linuxgsm": "bf1942",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "bf2": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "bfbc2": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "bfvietnam": {
+  "amp": null,
+  "linuxgsm": "bfv",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "bigbrotherbot": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "blackmesa_dm": {
+  "amp": null,
+  "linuxgsm": "bmdm",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "bladesymphony": {
+  "amp": null,
+  "linuxgsm": "bs",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "bloodfrontier": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "brainbread": {
+  "amp": null,
+  "linuxgsm": "bb",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "brainbread2": {
+  "amp": null,
+  "linuxgsm": "bb2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "callofduty": {
+  "amp": null,
+  "linuxgsm": "cod",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "callofduty2": {
+  "amp": null,
+  "linuxgsm": "cod2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "callofduty4mw": {
+  "amp": "call-of-duty4mw",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "callofdutymw2": {
+  "amp": "call-of-dutymw2",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "callofdutymw3": {
+  "amp": "call-of-dutymw3",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "callofdutyuo": {
+  "amp": null,
+  "linuxgsm": "coduo",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "callofdutywaw": {
+  "amp": "call-of-dutywaw",
+  "linuxgsm": "codwaw",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "chivalry_mw": {
+  "amp": "chivalry-medieval-warfare",
+  "linuxgsm": "cmw",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "citadelfwf": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "cod_bo": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "codenamecure": {
+  "amp": null,
+  "linuxgsm": "cc",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "colonysurvival": {
+  "amp": "colony-survival",
+  "linuxgsm": "col",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "conanexiles": {
+  "amp": "conan-exiles",
+  "linuxgsm": "ce",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "corekeeper": {
+  "amp": "core-keeper",
+  "linuxgsm": "ck",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "counterstrike_source": {
+  "amp": "counter-strike-source",
+  "linuxgsm": "css",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "craftopia": {
+  "amp": "craftopia",
+  "linuxgsm": "ct",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "cs2": {
+  "amp": "counter-strike2",
+  "linuxgsm": "cs2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "cs2d": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "csgo": {
+  "amp": "counter-strike-go",
+  "linuxgsm": "csgo",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "cspro_mod": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "cstrike": {
+  "amp": "counter-strike16",
+  "linuxgsm": "cs",
+  "manual": true,
+  "notes": "Counter-Strike 1.6"
+ },
+ "cswon": {
+  "amp": null,
+  "linuxgsm": "cswon",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "czero": {
+  "amp": "counter-strike-czero",
+  "linuxgsm": "cscz",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "dayofdragons": {
+  "amp": "day-of-dragons",
+  "linuxgsm": "dodr",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "dayz": {
+  "amp": "dayz-original",
+  "linuxgsm": "dayz",
+  "manual": true,
+  "notes": "AMP stable template; DayZ experimental is a separate template dayz-experimental"
+ },
+ "dmc": {
+  "amp": "deathmatch-classic",
+  "linuxgsm": "dmc",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "dod": {
+  "amp": "day-of-defeat",
+  "linuxgsm": "dod",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "dods": {
+  "amp": "day-of-defeat-source",
+  "linuxgsm": "dods",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "doi": {
+  "amp": null,
+  "linuxgsm": "doi",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "dontstarvetogether": {
+  "amp": "dont-starve-together",
+  "linuxgsm": "dst",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "doubleaction": {
+  "amp": null,
+  "linuxgsm": "dab",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "dystopia": {
+  "amp": "dystopia",
+  "linuxgsm": "dys",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "eco": {
+  "amp": "eco",
+  "linuxgsm": "eco",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "empires": {
+  "amp": null,
+  "linuxgsm": "em",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "empyriongs": {
+  "amp": "empyrion-galactic-survival",
+  "linuxgsm": null,
+  "manual": true,
+  "notes": "name differs"
+ },
+ "enshrouded": {
+  "amp": "enshrouded",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "esmod": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "etlegacy": {
+  "amp": "et-legacy",
+  "linuxgsm": "etl",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ets2": {
+  "amp": "euro-truck-simulator-2",
+  "linuxgsm": "ets2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "factorio": {
+  "amp": "factorio",
+  "linuxgsm": "fctr",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "feedthebeast": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "fgms": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "fistful_of_frags": {
+  "amp": "fistful-of-frags",
+  "linuxgsm": "fof",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "fivem": {
+  "amp": "fivem",
+  "linuxgsm": "fivem",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "freecol": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "garrysmod": {
+  "amp": "garrys-mod",
+  "linuxgsm": "gmod",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "gearbox": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "groundbranch": {
+  "amp": "ground-branch",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "halo_ce": {
+  "amp": "halo-ce",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "harsh": {
+  "amp": "operation-harsh-doorstop",
+  "linuxgsm": "ohd",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "hidden_source": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "hl2dm": {
+  "amp": "half-life2dm",
+  "linuxgsm": "hl2dm",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "hldm": {
+  "amp": null,
+  "linuxgsm": "hldm",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "hldm_mod_actionhalflife": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "hldm_mod_naturalselection": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "hldm_mod_thespecialists": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "hldm_mod_vampireslayer": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "hldm_source": {
+  "amp": "half-life-deathmatch-source",
+  "linuxgsm": "hldms",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "hltv": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "hlwon": {
+  "amp": null,
+  "linuxgsm": "hlwon",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "homefront": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "humanitz": {
+  "amp": "humanitz",
+  "linuxgsm": "hz",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "hurtworld": {
+  "amp": "hurtworld",
+  "linuxgsm": "hw",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "hypercharge": {
+  "amp": null,
+  "linuxgsm": "hcu",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "hytale": {
+  "amp": "hytale",
+  "linuxgsm": "hyt",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "icarus": {
+  "amp": "icarus",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "il2": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "insurgency": {
+  "amp": "insurgency",
+  "linuxgsm": "ins",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "insurgencymic": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "insurgencysandstorm": {
+  "amp": "insurgencysandstorm",
+  "linuxgsm": "inss",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "iosoccer": {
+  "amp": null,
+  "linuxgsm": "ios",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ivmp": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "jabronibrawl3": {
+  "amp": null,
+  "linuxgsm": "jbep3",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "jcmp": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "jediknight2": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "jediknightja": {
+  "amp": null,
+  "linuxgsm": "jk3",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "justcause3mp": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "killingfloor": {
+  "amp": "killing-floor",
+  "linuxgsm": "kf",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "killingfloor2": {
+  "amp": "killing-floor-2",
+  "linuxgsm": "kf2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "left4dead": {
+  "amp": "left-4-dead",
+  "linuxgsm": "l4d",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "left4dead2": {
+  "amp": "left-4-dead2",
+  "linuxgsm": "l4d2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "lifeisfeudal": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "luanti": {
+  "amp": "luanti",
+  "linuxgsm": "luanti",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "mafia2online": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "mcvietnam": {
+  "amp": "military-conflict-vietnam",
+  "linuxgsm": "mcv",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "medievalengineers": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "minecraft": {
+  "amp": null,
+  "linuxgsm": "mc",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "minecraft_bedrock": {
+  "amp": "minecraft-bedrock",
+  "linuxgsm": "mcb",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "miscreated": {
+  "amp": "miscreated",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "mohaa": {
+  "amp": null,
+  "linuxgsm": "mohaa",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "mohbr": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "mohsp": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "mohspdemo": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "mordhau": {
+  "amp": "mordhau",
+  "linuxgsm": "mh",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "mount-and-blade_warband": {
+  "amp": "mount-and-blade-warband",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "multitheftauto": {
+  "amp": null,
+  "linuxgsm": "mta",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "murmur": {
+  "amp": "mumble",
+  "linuxgsm": null,
+  "manual": true,
+  "notes": "Murmur is the Mumble server"
+ },
+ "natural_selection_2": {
+  "amp": "natural-selection-2",
+  "linuxgsm": "ns2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "necesse": {
+  "amp": "necesse",
+  "linuxgsm": "nec",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "nexuiz": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "nexuiz_32": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "nmrih": {
+  "amp": "no-more-room-in-hell",
+  "linuxgsm": "nmrih",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ns2combat": {
+  "amp": null,
+  "linuxgsm": "ns2c",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "nuclear_dawn": {
+  "amp": "nuclear-dawn",
+  "linuxgsm": "nd",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ootow": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "openra_ra": {
+  "amp": "openra-red-alert",
+  "linuxgsm": "orar",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "openttd": {
+  "amp": "openttd",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "palworld": {
+  "amp": "palworld",
+  "linuxgsm": "pw",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "papermc": {
+  "amp": null,
+  "linuxgsm": "pmc",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "pavlov": {
+  "amp": "pavlov-vr",
+  "linuxgsm": "pvr",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "pixark": {
+  "amp": "pixark",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "projectcars": {
+  "amp": null,
+  "linuxgsm": "pc",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "projectcars2": {
+  "amp": null,
+  "linuxgsm": "pc2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "projectzomboid": {
+  "amp": "project-zomboid",
+  "linuxgsm": "pz",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "pvkii": {
+  "amp": null,
+  "linuxgsm": "pvkii",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "quake2": {
+  "amp": null,
+  "linuxgsm": "q2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "quake3": {
+  "amp": "quake3-arena",
+  "linuxgsm": "q3",
+  "manual": true,
+  "notes": "Quake III Arena"
+ },
+ "quake4": {
+  "amp": null,
+  "linuxgsm": "q4",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "quakelive": {
+  "amp": "quake-live",
+  "linuxgsm": "ql",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "quakeworld": {
+  "amp": null,
+  "linuxgsm": "qw",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "redorchestra": {
+  "amp": null,
+  "linuxgsm": "ro",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "redorchestra2": {
+  "amp": "red-orchestra2",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "reignofkings": {
+  "amp": "reign-of-kings",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ricochet": {
+  "amp": "ricochet",
+  "linuxgsm": "ricochet",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "risingstrorm2": {
+  "amp": "rising-storm2-vietnam",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "risingworld": {
+  "amp": "rising-world",
+  "linuxgsm": "rw",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ror": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "rs_dragonwilds": {
+  "amp": "runescape-dragonwilds",
+  "linuxgsm": "rsdw",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "runningwithrifles": {
+  "amp": "running-with-rifles",
+  "linuxgsm": "rwr",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "rust": {
+  "amp": null,
+  "linuxgsm": "rust",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "sanandreasmp": {
+  "amp": "sa-mp",
+  "linuxgsm": "samp",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "satisfactory": {
+  "amp": "satisfactory",
+  "linuxgsm": "sf",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "scpsl": {
+  "amp": "scp-secret-laboratory",
+  "linuxgsm": "scpsl",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "serious_sam_hd_TFE": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "serious_sam_hd_TSE": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "shootmania_storm": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "shoutcast": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "shoutcast_bot": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "sinusbot": {
+  "amp": "sinusbot",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "smokin_guns": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "sniperelitev2": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "sof2": {
+  "amp": null,
+  "linuxgsm": "sof2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "soldat": {
+  "amp": "soldat",
+  "linuxgsm": "sol",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "sonsoftheforest": {
+  "amp": "sons-of-the-forest",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "soulmask": {
+  "amp": "soulmask",
+  "linuxgsm": "sm",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "space_engineers": {
+  "amp": "space-engineers-generic",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "spigotmc": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "spunkybot": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "squad": {
+  "amp": "squad-dedicated-server",
+  "linuxgsm": "squad",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "squad44": {
+  "amp": "post-scriptum",
+  "linuxgsm": "squad44",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "starbound": {
+  "amp": "starbound",
+  "linuxgsm": "sb",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "stationeers": {
+  "amp": "stationeers",
+  "linuxgsm": "st",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "stickybots": {
+  "amp": null,
+  "linuxgsm": "sbots",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "stormworks": {
+  "amp": "stormworks",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "survivethenights": {
+  "amp": "survive-the-nights",
+  "linuxgsm": "stn",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "svencoop": {
+  "amp": "sven-co-op",
+  "linuxgsm": "sven",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "teamspeak2": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "teamspeak3": {
+  "amp": "teamspeak3",
+  "linuxgsm": "ts3",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "teeworlds": {
+  "amp": "teeworlds",
+  "linuxgsm": "tw",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "terraria": {
+  "amp": "terraria",
+  "linuxgsm": "terraria",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "tf2": {
+  "amp": "team-fortress2",
+  "linuxgsm": "tf2",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "tf2classified": {
+  "amp": "team-fortress2-classified",
+  "linuxgsm": "tf2c",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "tfc": {
+  "amp": "team-fortress-classic",
+  "linuxgsm": "tfc",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "theforest": {
+  "amp": "the-forest",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "thefront": {
+  "amp": "the-front",
+  "linuxgsm": "tf",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "theisle": {
+  "amp": null,
+  "linuxgsm": "ti",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "towerunite": {
+  "amp": "tower-unite",
+  "linuxgsm": "tu",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "trackmanianations": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "trackmanianf": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "unreal_tournament": {
+  "amp": null,
+  "linuxgsm": "ut",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "unturned": {
+  "amp": "unturned",
+  "linuxgsm": "unt",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "urban_terror_4": {
+  "amp": "urban-terror",
+  "linuxgsm": null,
+  "manual": true,
+  "notes": "AMP Urban Terror"
+ },
+ "ut2004": {
+  "amp": "ut2004",
+  "linuxgsm": "ut2k4",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ut3": {
+  "amp": null,
+  "linuxgsm": "ut3",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "ut4": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "valheim": {
+  "amp": "valheim",
+  "linuxgsm": "vh",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "vbox": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "velocity": {
+  "amp": null,
+  "linuxgsm": "vpmc",
+  "manual": true,
+  "notes": "Velocity Proxy MC"
+ },
+ "ventrilo": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "vicecitymp": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "vintagestory": {
+  "amp": "vintage-story",
+  "linuxgsm": "vints",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "vrising": {
+  "amp": "v-rising",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "warfork": {
+  "amp": null,
+  "linuxgsm": "wf",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "warsow": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "waterfall": {
+  "amp": null,
+  "linuxgsm": "wmc",
+  "manual": true,
+  "notes": "WaterfallMC"
+ },
+ "windev_proof_listener": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "wolfet": {
+  "amp": "wolfenstein-et",
+  "linuxgsm": "wet",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "wolfrtcw_1.4": {
+  "amp": null,
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "no match found"
+ },
+ "wreckfest": {
+  "amp": "wreckfest",
+  "linuxgsm": null,
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "wurmu": {
+  "amp": "wurm-unlimited",
+  "linuxgsm": "wurm",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "xonotic": {
+  "amp": "xonotic",
+  "linuxgsm": "xnt",
+  "manual": false,
+  "notes": "automatic match by name"
+ },
+ "zps": {
+  "amp": "zombie-panic-source",
+  "linuxgsm": "zps",
+  "manual": false,
+  "notes": "automatic match by name"
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "schema": 1,
+ "game_key": "squad",
+ "name": "Squad",
+ "panel_configs": [
+  "squad.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal4",
+ "steam": {
+  "server_app_id": 403240,
+  "client_app_id": 393380
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7787,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "linuxgsm-squad",
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27165,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -QueryPort",
+   "notes": "Port used for Steam query traffic",
+   "sources": [
+    "linuxgsm-squad",
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-squad"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 15000,
+   "protocol": "udp",
+   "purpose": "Beacon Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for the server browser and EOS",
+   "sources": [
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 21114,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for RCON traffic",
+   "sources": [
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=",
+   "default": "",
+   "sources": [
+    "linuxgsm-squad",
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7787",
+   "default": "7787",
+   "sources": [
+    "linuxgsm-squad"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=27165",
+   "default": "27165",
+   "sources": [
+    "linuxgsm-squad"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-beaconport",
+   "meaning": "",
+   "example": "-beaconport=",
+   "default": "",
+   "sources": [
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-fullcrashdump",
+   "meaning": "",
+   "example": "-fullcrashdump",
+   "default": "",
+   "sources": [
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "SquadGame/ServerConfig/Server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-squad",
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "path": "SquadGame/ServerConfig/VoteConfig.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-squad-dedicated-server"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "SquadGame/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-squad"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-squad",
+   "title": "LinuxGSM squadserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/squadserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-squad-dedicated-server",
+   "title": "CubeCoders AMP template squad-dedicated-server",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/squad-dedicated-server.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

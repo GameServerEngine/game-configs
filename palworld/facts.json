@@ -1,0 +1,316 @@
+{
+ "schema": 1,
+ "game_key": "palworld",
+ "name": "Palworld",
+ "panel_configs": [
+  "palworld.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal5",
+ "steam": {
+  "server_app_id": 2394010,
+  "client_app_id": 1623730
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 8211,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "linuxgsm-pw",
+    "amp-palworld"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Steam",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-pw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Unknown",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-pw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8212,
+   "protocol": "tcp",
+   "purpose": "REST API Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for REST API traffic",
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for query traffic",
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 25575,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-publiclobby",
+   "meaning": "",
+   "example": "-publiclobby",
+   "default": "",
+   "sources": [
+    "linuxgsm-pw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-useperfthreads",
+   "meaning": "",
+   "example": "-useperfthreads",
+   "default": "",
+   "sources": [
+    "linuxgsm-pw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-NoAsyncLoadingThread",
+   "meaning": "",
+   "example": "-NoAsyncLoadingThread",
+   "default": "",
+   "sources": [
+    "linuxgsm-pw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-UseMultithreadForDS",
+   "meaning": "",
+   "example": "-UseMultithreadForDS",
+   "default": "",
+   "sources": [
+    "linuxgsm-pw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-servername",
+   "meaning": "",
+   "example": "-servername='LinuxGSM'",
+   "default": "'LinuxGSM'",
+   "sources": [
+    "linuxgsm-pw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port='8211'",
+   "default": "'8211'",
+   "sources": [
+    "linuxgsm-pw",
+    "amp-palworld"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-queryport",
+   "meaning": "",
+   "example": "-queryport='27015'",
+   "default": "'27015'",
+   "sources": [
+    "linuxgsm-pw",
+    "amp-palworld"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-RCONPort",
+   "meaning": "",
+   "example": "-RCONPort=",
+   "default": "",
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-players",
+   "meaning": "",
+   "example": "-players=",
+   "default": "",
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-NumberOfWorkerThreadsServer",
+   "meaning": "Sets the number of process threads that the server will use. Multi-Threaded Performance Improvements must be enabled. Maximum = CPU thread count - 1. Empty = disabled",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Pal/Saved/Config/LinuxServer/PalWorldSettings.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-pw",
+    "amp-palworld"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "path": "Pal/Saved/Config/WindowsServer/PalWorldSettings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Pal/Binaries/Win64/UE4SS-settings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Pal/Binaries/Win64/ue4ss/UE4SS-settings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "steamapps/workshop/content/1623730/3625223587/UE4SS-settings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Mods/PalModSettings.ini",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "bGlobalEnableMod=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-palworld"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Pal/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-pw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-pw",
+   "title": "LinuxGSM pwserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/pwserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-palworld",
+   "title": "CubeCoders AMP template palworld",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/palworld.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

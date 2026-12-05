@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "game_key": "theforest",
+ "name": "The Forest",
+ "panel_configs": [
+  "theforest.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 556450,
+  "client_app_id": 242760
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "tcp+udp",
+   "purpose": "Game Main Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Game Main Port",
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8766,
+   "protocol": "tcp+udp",
+   "purpose": "Steam Main Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Steam Main Port",
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "tcp+udp",
+   "purpose": "Steam Query Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Steam Query Port",
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-showlogs",
+   "meaning": "",
+   "example": "-showlogs",
+   "default": "",
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-configfilepath",
+   "meaning": "",
+   "example": "-configfilepath the-forestserver.cfg",
+   "default": "the-forestserver.cfg",
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-savefolderpath",
+   "meaning": "",
+   "example": "-savefolderpath saves",
+   "default": "saves",
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "the-forestserver.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-the-forest"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-the-forest",
+   "title": "CubeCoders AMP template the-forest",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/the-forest.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,412 @@
+{
+ "schema": 1,
+ "game_key": "soulmask",
+ "name": "Soulmask",
+ "panel_configs": [
+  "soulmask.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal4",
+ "steam": {
+  "server_app_id": 3017300,
+  "client_app_id": 2646460
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 8777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Port for main game traffic",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -QueryPort",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 18888,
+   "protocol": "tcp",
+   "purpose": "Telnet",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -EchoPort",
+   "notes": "Port for telnet traffic",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 19000,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 20000,
+   "protocol": "tcp",
+   "purpose": "Cluster Broadcast Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for main server cluster traffic",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "WS",
+   "meaning": "",
+   "example": "WS Level01_Main",
+   "default": "Level01_Main",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=",
+   "default": "",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=8777",
+   "default": "8777",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-EchoPort",
+   "meaning": "",
+   "example": "-EchoPort=18888",
+   "default": "18888",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-SteamServerName",
+   "meaning": "",
+   "example": "-SteamServerName='LinuxGSM'",
+   "default": "'LinuxGSM'",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-PSW",
+   "meaning": "",
+   "example": "-PSW=''",
+   "default": "''",
+   "sources": [
+    "linuxgsm-sm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-adminpsw",
+   "meaning": "",
+   "example": "-adminpsw=''",
+   "default": "''",
+   "sources": [
+    "linuxgsm-sm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MaxPlayers",
+   "meaning": "",
+   "example": "-MaxPlayers=50",
+   "default": "50",
+   "sources": [
+    "linuxgsm-sm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-initbackup",
+   "meaning": "",
+   "example": "-initbackup",
+   "default": "",
+   "sources": [
+    "linuxgsm-sm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-backupinterval",
+   "meaning": "",
+   "example": "-backupinterval=15",
+   "default": "15",
+   "sources": [
+    "linuxgsm-sm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-UTF8Output",
+   "meaning": "",
+   "example": "-UTF8Output",
+   "default": "",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-forcepassthrough",
+   "meaning": "",
+   "example": "-forcepassthrough",
+   "default": "",
+   "sources": [
+    "linuxgsm-sm",
+    "amp-soulmask"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-sm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-server",
+   "meaning": "",
+   "example": "-server",
+   "default": "",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RconPort",
+   "meaning": "",
+   "example": "-RconPort=",
+   "default": "",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RconAddr",
+   "meaning": "",
+   "example": "-RconAddr=",
+   "default": "",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-mod",
+   "meaning": "",
+   "example": "-mod=\\\"\\\"",
+   "default": "\\\"\\\"",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-FullStdOutLogOutput",
+   "meaning": "",
+   "example": "-FullStdOutLogOutput",
+   "default": "",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-PSW=\"",
+   "meaning": "Sets the password to join the server. Default is no password",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-adminpsw=\"",
+   "meaning": "Sets the administrator password for the [GM panel](https://soulmask.fandom.com/wiki/Private_Server)",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RconPSW=\"",
+   "meaning": "Sets the password to connect to RCON. Default is no password, meaning RCON is disabled",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MaxPlayers=\"",
+   "meaning": "Sets the maximum number of players allowed on the server at one time",
+   "example": "",
+   "default": "50",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-backup=\"",
+   "meaning": "Sets the interval for writing the game database to disk",
+   "example": "",
+   "default": "900",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-saving=\"",
+   "meaning": "Sets the interval for writing game objects to the database",
+   "example": "",
+   "default": "600",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-backupinterval=\"",
+   "meaning": "Sets the interval for automatically backing up the world save",
+   "example": "",
+   "default": "10",
+   "sources": [
+    "amp-soulmask"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [],
+ "logs": [
+  {
+   "path": "WS/WS/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-sm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-sm",
+   "title": "LinuxGSM smserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/smserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-soulmask",
+   "title": "CubeCoders AMP template soulmask",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/soulmask.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

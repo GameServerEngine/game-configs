@@ -1,0 +1,570 @@
+{
+ "schema": 1,
+ "game_key": "minecraft_bedrock",
+ "name": "Minecraft Bedrock",
+ "panel_configs": [
+  "minecraft_bedrock.xml"
+ ],
+ "aliases": [],
+ "engine": "bedrock",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-mcb"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Signalling",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-mcb"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 19132,
+   "protocol": "tcp+udp",
+   "purpose": "Server IPv4 Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic. NetherNet uses it for the TCP signaling handshake, RakNet for UDP gameplay",
+   "sources": [
+    "amp-minecraft-bedrock"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 19133,
+   "protocol": "udp",
+   "purpose": "Server IPv6 Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for IPv6 game traffic. RakNet only - NetherNet ignores it and opens a dual-stack socket on the IPv4 port instead",
+   "sources": [
+    "amp-minecraft-bedrock"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 19134,
+   "protocol": "udp",
+   "purpose": "NetherNet UDP Transport Ports",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "UDP port pool NetherNet allocates client connections from. Only bound while clients are connected, and ignored when Transport is RakNet",
+   "sources": [
+    "amp-minecraft-bedrock"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 19144,
+   "protocol": "udp",
+   "purpose": "Debugger Port",
+   "offset_from_game_port": 12,
+   "set_by": "",
+   "notes": "Port for inbound debugger traffic",
+   "sources": [
+    "amp-minecraft-bedrock"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [],
+ "config_files": [
+  {
+   "path": "server.properties",
+   "purpose": "Main server configuration",
+   "settings": [
+    {
+     "key": "server-name=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "gamemode=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "force-gamemode=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "difficulty=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "allow-cheats=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "max-players=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "online-mode=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "allow-list=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-port=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-portv6=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "enable-lan-visibility=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "view-distance=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "tick-distance=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "player-idle-timeout=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "max-threads=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "level-name=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "level-seed=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "level-type=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "default-player-permission-level=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "texturepack-required=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "content-log-file-enabled=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "compression-threshold=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "compression-algorithm=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "player-position-acceptance-threshold=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "player-movement-action-direction-threshold=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-authoritative-block-breaking-pick-range-scalar=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "chat-restriction=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "disable-player-interaction=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "client-side-chunk-generation-enabled=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "block-network-ids-are-hashes=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "disable-persona=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "disable-custom-skins=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-build-radius-ratio=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "allow-outbound-script-debugging=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "allow-inbound-script-debugging=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "force-inbound-debug-port=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-debugger-auto-attach=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-debugger-auto-attach-connect-address=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "transport=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-udp-ports=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "allow-player-joining=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "content-log-console-output-enabled=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "content-log-level=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-authoritative-movement-strict=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-authoritative-dismount-strict=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-authoritative-entity-interactions-strict=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "disable-client-vibrant-visuals=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-debugger-listen-address=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-debugger-auto-attach-timeout=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-debugger-passcode=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-enable=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-enable-exception-handling=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-enable-shutdown=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-hang-exception=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-hang-threshold=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-spike-threshold=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-slow-threshold=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-memory-warning=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "script-watchdog-memory-limit=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "diagnostics-capture-auto-start=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "diagnostics-capture-max-files=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "diagnostics-capture-max-file-size=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "enable-editor-network-metrics=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "sentry-rate-limit-window=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "sentry-max-events-per-window=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "persistent-ticking-area-max-count=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "persistent-ticking-area-max-chunks=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "transient-ticking-area-max-chunks=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "server-authoritative-block-breaking=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "emit-server-telemetry=",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "linuxgsm-mcb",
+    "amp-minecraft-bedrock"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-mcb",
+   "title": "LinuxGSM mcbserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/mcbserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-minecraft-bedrock",
+   "title": "CubeCoders AMP template minecraft-bedrock",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/minecraft-bedrock.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "game_key": "openttd",
+ "name": "OpenTTD",
+ "panel_configs": [
+  "openttd.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 1536610,
+  "client_app_id": 1536610
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 3979,
+   "protocol": "tcp+udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 3977,
+   "protocol": "tcp",
+   "purpose": "Server Admin Port",
+   "offset_from_game_port": -2,
+   "set_by": "",
+   "notes": "Port for server admin interface",
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-D",
+   "meaning": "",
+   "example": "-D :",
+   "default": ":",
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-c",
+   "meaning": "",
+   "example": "-c config/openttd.cfg",
+   "default": "config/openttd.cfg",
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-g \"",
+   "meaning": "Sets the savename of a game to load on server start. Both saved games and scenarios can be loaded. If no game savename is specified, a new game is started. If desired, set this value to \"config/save/autosave/exit.sav\" to load the default autosave after the server has started and autosaved once",
+   "example": "",
+   "default": "970327061",
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-t \"",
+   "meaning": "Sets the starting year for the game. 1925 appears to be the earliest year",
+   "example": "",
+   "default": "1950",
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "config/openttd.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "config/private.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "config/secrets.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-openttd"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-openttd",
+   "title": "CubeCoders AMP template openttd",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/openttd.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

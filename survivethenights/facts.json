@@ -1,0 +1,230 @@
+{
+ "schema": 1,
+ "game_key": "survivethenights",
+ "name": "Survive the Nights",
+ "panel_configs": [
+  "survivethenights.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 1502300,
+  "client_app_id": 541300
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-stn"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-stn"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7950,
+   "protocol": "udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for main game traffic",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7951,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-mc",
+   "meaning": "",
+   "example": "-mc 20",
+   "default": "20",
+   "sources": [
+    "linuxgsm-stn"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-r",
+   "meaning": "",
+   "example": "-r 0",
+   "default": "0",
+   "sources": [
+    "linuxgsm-stn"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-config",
+   "meaning": "",
+   "example": "-config \"Config\"",
+   "default": "\"Config\"",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-host",
+   "meaning": "",
+   "example": "-host",
+   "default": "",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port",
+   "default": "",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-FullStdOutLogOutput",
+   "meaning": "",
+   "example": "-FullStdOutLogOutput",
+   "default": "",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MaxConnections",
+   "meaning": "Sets the maximum number of players that may connect to the server at one time",
+   "example": "",
+   "default": "10",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-useSteamRelays",
+   "meaning": "If set, the server will use the Steam relay network for players to connect",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-useUpnp",
+   "meaning": "If set, the server will use UPnP on compatible routers",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-survive-the-nights"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Config/ServerConfig.txt",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-stn"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-stn",
+   "title": "LinuxGSM stnserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/stnserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-survive-the-nights",
+   "title": "CubeCoders AMP template survive-the-nights",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/survive-the-nights.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

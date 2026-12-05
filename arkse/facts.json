@@ -1,0 +1,1214 @@
+{
+ "schema": 1,
+ "game_key": "arkse",
+ "name": "ARK: Survival Evolved",
+ "panel_configs": [
+  "arkse.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal4",
+ "steam": {
+  "server_app_id": 376030,
+  "client_app_id": 346110
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Port for game traffic",
+   "sources": [
+    "linuxgsm-ark",
+    "amp-ark-se"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7778,
+   "protocol": "udp",
+   "purpose": "RAW UDP Socket",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for Steam P2P protocol traffic",
+   "sources": [
+    "linuxgsm-ark",
+    "amp-ark-se"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -QueryPort",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "linuxgsm-ark",
+    "amp-ark-se"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ark"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27020,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "${defaultmap}?AltSaveDirectoryName",
+   "meaning": "",
+   "example": "TheIsland?AltSaveDirectoryName=TheIsland",
+   "default": "",
+   "sources": [
+    "linuxgsm-ark"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-ark"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7777",
+   "default": "7777",
+   "sources": [
+    "linuxgsm-ark"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-ark"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-AutoManagedMods",
+   "meaning": "",
+   "example": "-AutoManagedMods",
+   "default": "",
+   "sources": [
+    "linuxgsm-ark"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Crossplay",
+   "meaning": "",
+   "example": "-Crossplay",
+   "default": "",
+   "sources": [
+    "linuxgsm-ark"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-PublicIPForEpic",
+   "meaning": "",
+   "example": "-PublicIPForEpic=",
+   "default": "",
+   "sources": [
+    "linuxgsm-ark",
+    "amp-ark-se"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "?listen?Port",
+   "meaning": "",
+   "example": "?listen?Port=?QueryPort=?RCONEnabled=True?RCONServerGameLogBuffer=600?RCONPort=?ServerAdminPassword=?SessionName=\"\"?MultiHome=?",
+   "default": "",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ActiveEvent",
+   "meaning": "",
+   "example": "-ActiveEvent=",
+   "default": "",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-culture",
+   "meaning": "",
+   "example": "-culture=",
+   "default": "",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-servergamelog",
+   "meaning": "",
+   "example": "-servergamelog",
+   "default": "",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "GameModIds",
+   "meaning": "Comma-separated and ordered list of IDs of mods to load (map mods will not load unless named as a \"Custom\" map under Custom Map Name). ONE LINE ONLY! Mod files must be in ShooterGame/Content/Mods (either manually or via Mod Management Mode)",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ServerPassword",
+   "meaning": "Sets the password for players to join the server. Don't include a question mark",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "SpectatorPassword",
+   "meaning": "Sets the password for non-admin spectators on the server. Don't include a question mark",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MaxPlayers",
+   "meaning": "Sets the maximum number of players allowed on the server",
+   "example": "",
+   "default": "70",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AdminLogging",
+   "meaning": "If set, all admin commands used will be logged to in-game chat",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "KickIdlePlayersPeriod",
+   "meaning": "Sets the time period after which characters that have not moved or interacted will be kicked (if Kick Idle Players is enabled)",
+   "example": "",
+   "default": "3600",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AutoSavePeriodMinutes",
+   "meaning": "Sets the interval for automatic saves. 0 = constant saving, 9000000 = effectively disabled",
+   "example": "",
+   "default": "15.0",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "serverPVE",
+   "meaning": "If set, PvE will be enabled, and PvP disabled",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventOfflinePvP",
+   "meaning": "If set, the Offline Raiding Prevention option will be enabled in PvP mode, preventing damage to a player's structures and creatures while the player is offline. For tribe creatures and structures, all tribe members must be offline",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventOfflinePvPInterval",
+   "meaning": "Sets the time period after which an logged off player will be considered offline for the Offline Raiding Prevention option",
+   "example": "",
+   "default": "60.0",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "serverHardcore",
+   "meaning": "If set, enables hardcore mode, meaning player characters revert to level 1 upon death",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DifficultyOffset",
+   "meaning": "As an alternative to using \"Override Official Difficulty\", this setting sets the difficulty offset, which is used to calculate the [difficulty level](https://ark.wiki.gg/wiki/Difficulty)",
+   "example": "",
+   "default": "0.200000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ServerCrosshair",
+   "meaning": "If set, each player will be shown a crosshair",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "serverForceNoHud",
+   "meaning": "If set, the HUD (head-up display) will always be disabled",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ShowMapPlayerLocation",
+   "meaning": "If set, shows each player their own precise position when they view their map",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AllowThirdPersonPlayer",
+   "meaning": "If set, third person view is enabled",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ShowFloatingDamageText",
+   "meaning": "If set, damage caused is shown in a RPG style pop-up text",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventSpawnAnimations",
+   "meaning": "If set, player characters spawn and respawn without the wake-up animation",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventMateBoost",
+   "meaning": "If set, disables creature mate boosting",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AllowHitMarkers",
+   "meaning": "If set, enables optional hit markers for ranged attacks",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MaxTamedDinos",
+   "meaning": "Sets the maximum number of tamed creatures on the server. This is a global cap",
+   "example": "",
+   "default": "4000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MaxPersonalTamedDinos",
+   "meaning": "Sets the maximum number of tamed creatures that a tribe is allowed to have",
+   "example": "",
+   "default": "500",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MaxTributeDinos",
+   "meaning": "Sets the maximum number of slots for uploaded creatures",
+   "example": "",
+   "default": "20",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "TheMaxStructuresInRange",
+   "meaning": "Sets the maximum number of structures that can be constructed within a certain range",
+   "example": "",
+   "default": "10500",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MaxTributeItems",
+   "meaning": "Sets the maximum number of slots for uploaded items and resources",
+   "example": "",
+   "default": "50",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventTribeAlliances",
+   "meaning": "If set, tribes will be prevented from creating alliances",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "EnablePVPGamma",
+   "meaning": "If set, allows gamma changes in PvP mode",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DisablePVEGamma",
+   "meaning": "If set, prevents gamma changes in PvE mode",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AlwaysNotifyPlayerLeft",
+   "meaning": "If set, players will always be notified if someone leaves the server",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "globalVoiceChat",
+   "meaning": "If set, voice chat will be enabled globally",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ProximityChat",
+   "meaning": "If set, only players near each other can see each other's chat messages",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AllowFlyerCarryPvE",
+   "meaning": "If set, flyers will be permitted to pick up other creatures and players when mounted by a player in PvE mode",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ServerAutoForceRespawnWildDinosInterval",
+   "meaning": "Sets the period to force respawns of wild creatures to prevent certain types (like the Basilo and Spino) from becoming depopulated on long running servers, as well as removing any lingering event creatures. 0 = disabled",
+   "example": "",
+   "default": "604800",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DisableDinoDecayPvE",
+   "meaning": "If set, the gradual (7 days) decay (or unclaiming) of creature ownership will be disabled in PvE mode. Otherwise, every creature can be claimed by any player",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PvPDinoDecay",
+   "meaning": "If set, the gradual decay (or unclaiming) of creature ownership will be enabled in PvP mode",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventDiseases",
+   "meaning": "If set, diseases will be completely disabled on the server",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "NonPermanentDiseases",
+   "meaning": "If set, diseases will not be permanent (they will be lost on respawn)",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AllowAnyoneBabyImprintCuddle",
+   "meaning": "If set, enables anyone to \"take care\" of baby creatures (cuddle etc), not just whomever imprinted on it",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DisableImprintDinoBuff",
+   "meaning": "If set, disables the creature imprinting player Stat Bonus (where whomever specifically imprinted on the creature, and raised it to have an imprinting quality, gets extra damage/resistance buff)",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DestroyUnconnectedWaterPipes",
+   "meaning": "If set, water pipes will be destroyed automatically after two real-time days, if unconnected to any non-pipe (directly or indirectly) and no allied player is nearby",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MinimumDinoReuploadInterval",
+   "meaning": "Sets the cooldown period between allowed creature re-uploads",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AutoDestroyDecayedDinos",
+   "meaning": "If set, claimable decayed creatures will be auto-destroyed on load, rather than remaining around as claimable",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "UseOptimizedHarvestingHealth",
+   "meaning": "If set, optimizes the server performance when using a higher Harvest Amount Multiplier, by reducing the bias towards yielding rarer items",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ForceFlyerExplosives",
+   "meaning": "If set, allows flyers to fly with C4 attached to them. Otherwise, except for Quetzal and Wyvern, they can't fly",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AllowMultipleAttachedC4",
+   "meaning": "If enabled, more than one C4 can be attached per creature",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AllowFlyingStaminaRecovery",
+   "meaning": "If set, flyers can recover stamina when a player is standing on them instead of riding",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DisableWeatherFog",
+   "meaning": "If set, fog is disabled",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "RandomSupplyCratePoints",
+   "meaning": "If enabled, supply drops will be in random locations. NOTE: This setting is known to cause artifacts to become inaccessible on the Ragnarok map",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "CrossARKAllowForeignDinoDownloads",
+   "meaning": "If set, enables tribute download of non-native creatures on the Aberration map",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DayCycleSpeedScale",
+   "meaning": "Sets the scaling factor for the server day/night cycle. The default value 1 sets the same speed as a singleplayer game, ie 1 minute real time = approx 28 minutes server time. A scale of 0.035 would set a day/night cycle of approx 24 hours real time",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DayTimeSpeedScale",
+   "meaning": "Sets the scaling factor for the length of each server day, relative to the length of each night. Lowering this value increases the day length",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "NightTimeSpeedScale",
+   "meaning": "Sets the scaling factor for the length of each server night, relative to the length of each day. Lowering this value increases the night length",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "XPMultiplier",
+   "meaning": "Sets the scaling factor for experience (XP) received by players, tribes and creatures for various actions. The default value 1 provides the same experience as a singleplayer game. Higher values increase XP amounts awarded, lower values decrease it",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PlayerCharacterFoodDrainMultiplier",
+   "meaning": "Sets the scaling factor for player characters' food consumption. Higher values increase food consumption (player characters get hungry faster)",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PlayerCharacterWaterDrainMultiplier",
+   "meaning": "Sets the scaling factor for player characters' water consumption. Higher values increase water consumption (player characters get thirsty faster)",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PlayerCharacterHealthRecoveryMultiplier",
+   "meaning": "Sets the scaling factor for player characters' health recovery. Higher values increase the recovery rate (player characters heal faster)",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PlayerCharacterStaminaDrainMultiplier",
+   "meaning": "Sets the scaling factor for player characters' stamina consumption. Higher values increase stamina consumption (player characters get tired faster)",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PlayerDamageMultiplier",
+   "meaning": "Sets the scaling factor for the damage that players cause with their attacks. The default value 1 causes normal damage. Higher values increase damage, lower values decrease it",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PlayerResistanceMultiplier",
+   "meaning": "Sets the scaling factor for players' damage resistance when attacked. The default value 1 causes normal damage. Higher values decrease resistance, increasing damage per attack. Lower values increase it, reducing damage per attack",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DinoCharacterFoodDrainMultiplier",
+   "meaning": "Sets the scaling factor for creatures' food consumption. Higher values increase food consumption (creatures get hungry faster)",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DinoCharacterHealthRecoveryMultiplier",
+   "meaning": "Sets the scaling factor for creatures' health recovery. Higher values increase the recovery rate (creatures heal faster)",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DinoCharacterStaminaDrainMultiplier",
+   "meaning": "Sets the scaling factor for creatures' stamina consumption. Higher values increase stamina consumption (creatures get tired faster)",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DinoDamageMultiplier",
+   "meaning": "Sets the scaling factor for the damage that wild creatures cause with their attacks. The default value 1 causes normal damage. Higher values increase damage, lower values decrease it",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DinoResistanceMultiplier",
+   "meaning": "Sets the scaling factor for wild creatures' damage resistance when attacked. The default value 1 causes normal damage. Higher values decrease resistance, increasing damage per attack. Lower values increase it, reducing damage per attack",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DinoCountMultiplier",
+   "meaning": "Sets the scaling factor for creature spawns. Higher values increase the number of creatures spawned throughout the server",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PvEDinoDecayPeriodMultiplier",
+   "meaning": "Set the scaling factor for the unclaiming speed of creatures in PvE mode",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "StructureDamageMultiplier",
+   "meaning": "Sets the scaling factor for the damage that structures (spikewalls) cause with their attacks. The default value 1 causes normal damage. Higher values increase damage, lower values decrease it",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "StructureResistanceMultiplier",
+   "meaning": "Sets the scaling factor for structures' damage resistance when attacked. The default value 1 causes normal damage. Higher values decrease resistance, increasing damage per attack. Lower values increase it, reducing damage per attack",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PvEStructureDecayPeriodMultiplier",
+   "meaning": "Sets the scaling factor for the decay rate of player structures in PvE mode",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PerPlatformMaxStructuresMultiplier",
+   "meaning": "Sets the scaling factor for the maximum number of structures placeable on platform saddles and rafts. NOTE: high values may lead to lag",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AutoDestroyOldStructuresMultiplier",
+   "meaning": "Sets the scaling factor, relative to the period for allowing claims, to automatically destroy structures if there has been no near tribe player during that time",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "HarvestAmountMultiplier",
+   "meaning": "Sets the scaling factor for yields from all harvesting activities (chopping down trees, picking berries, carving carcasses, mining rocks, etc). Higher values increase the amount harvested with each strike",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "HarvestHealthMultiplier",
+   "meaning": "Sets the scaling factor for the \"health\" of harvestable items (trees, rocks, carcasses, etc). Higher values increase the number of strikes needed to destroy them, increasing harvest yields",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ResourcesRespawnPeriodMultiplier",
+   "meaning": "Sets the scaling factor for the resource node respawn rate (trees, rocks, bushes, etc). Lower values cause nodes to respawn more frequently",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "TamingSpeedMultiplier",
+   "meaning": "Sets the scaling factor for creature taming speed. Higher values make taming faster",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "OxygenSwimSpeedStatMultiplier",
+   "meaning": "Sets the scaling factor for swim speed, relative to the level spent in oxygen",
+   "example": "",
+   "default": "1.000000",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "OnlyAutoDestroyCoreStructures",
+   "meaning": "If set, any non-core/non-foundation structures will not be auto destroyed (assuming Auto Destroy Structures is enabled), except if a floor they are on is auto destroyed",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "OnlyDecayUnsnappedCoreStructures",
+   "meaning": "If set, only unsnapped core structures will decay (be auto destroyed). Useful for eliminating lone pillar/foundation spam on servers in PvP mode",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "DisableStructureDecayPvE",
+   "meaning": "If set, the gradual (7 days) decay of player structures will be disabled in PvE mode",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PvPStructureDecay",
+   "meaning": "If set, the gradual decay of structures will be enabled in PvP mode",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "FastDecayUnsnappedCoreStructures",
+   "meaning": "If set, unsnapped foundations/pillars will decay at 5x speed",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PersonalTamedDinosSaddleStructureCost",
+   "meaning": "Sets the number of \"tamed creature slots\" a platform saddle will use",
+   "example": "",
+   "default": "19",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "OverrideStructurePlatformPrevention",
+   "meaning": "If set, turret and spike structures will be buildable and functional on platform saddles",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "EnableExtraStructurePreventionVolumes",
+   "meaning": "If set, completely disables building in specific resource-rich areas, in particular setup on The Island around the major mountains",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AllowCrateSpawnsOnTopOfStructures",
+   "meaning": "If set, from-the-air supply crates can appear on top of structures, rather than being prevented by structures",
+   "example": "",
+   "default": "True",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PvEAllowStructuresAtSupplyDrops",
+   "meaning": "If set, building near supply drop points will be allowed in PvE mode",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "noTributeDownloads",
+   "meaning": "If set, prevents the download of characters from a cluster to the server",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventDownloadSurvivors",
+   "meaning": "If set, prevents the download of survivors from a cluster to the server",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventDownloadItems",
+   "meaning": "If set, prevents the download of items from a cluster to the server",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventDownloadDinos",
+   "meaning": "If set, prevents the download of tamed creatures from a cluster to the server",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventUploadSurvivors",
+   "meaning": "If set, prevents the upload of survivors from the server to a cluster",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventUploadItems",
+   "meaning": "If set, prevents the upload of items from the server to a cluster",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreventUploadDinos",
+   "meaning": "If set, prevents the upload of tamed creatures from the server to a cluster",
+   "example": "",
+   "default": "False",
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "ShooterGame/Saved/Config/LinuxServer/GameUserSettings.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-ark",
+    "amp-ark-se"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "path": "ShooterGame/Saved/Config/LinuxServer/Game.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "ShooterGame/Saved/Config/WindowsServer/GameUserSettings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "ShooterGame/Saved/Config/WindowsServer/Game.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-ark-se"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "ShooterGame/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ark"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ark",
+   "title": "LinuxGSM arkserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/arkserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-ark-se",
+   "title": "CubeCoders AMP template ark-se",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/ark-se.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,206 @@
+{
+ "schema": 1,
+ "game_key": "hytale",
+ "name": "Hytale",
+ "panel_configs": [
+  "hytale.xml"
+ ],
+ "aliases": [],
+ "engine": "hytale",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 5520,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "linuxgsm-hyt",
+    "amp-hytale"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "--bind",
+   "meaning": "",
+   "example": "--bind 0.0.0.0:5520",
+   "default": "0.0.0.0:5520",
+   "sources": [
+    "linuxgsm-hyt",
+    "amp-hytale"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-XmsM",
+   "meaning": "",
+   "example": "-XmsM",
+   "default": "",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-XmxM",
+   "meaning": "",
+   "example": "-XmxM",
+   "default": "",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Dterminal.jline",
+   "meaning": "",
+   "example": "-Dterminal.jline=false",
+   "default": "false",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Dterminal.ansi",
+   "meaning": "",
+   "example": "-Dterminal.ansi=true",
+   "default": "true",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-jar",
+   "meaning": "",
+   "example": "-jar",
+   "default": "",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--assets",
+   "meaning": "",
+   "example": "--assets ../Assets.zip",
+   "default": "../Assets.zip",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--backup-dir",
+   "meaning": "",
+   "example": "--backup-dir \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--auth-mode",
+   "meaning": "Sets the server's authentication mode. 'Offline' mode allows players to connect without authentication",
+   "example": "",
+   "default": "authenticated",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--backup-frequency",
+   "meaning": "Sets the backup interval for the server's automatic backup system, if enabled",
+   "example": "",
+   "default": "30",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--backup-max-count",
+   "meaning": "Sets the maximum number of backups to keep when automatic backups are enabled. Older backups will be deleted when this limit is reached",
+   "example": "",
+   "default": "5",
+   "sources": [
+    "amp-hytale"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Server/config.json",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-hyt",
+    "amp-hytale"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Server/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-hyt"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-hyt",
+   "title": "LinuxGSM hytserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/hytserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-hytale",
+   "title": "CubeCoders AMP template hytale",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/hytale.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

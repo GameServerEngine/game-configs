@@ -1,0 +1,218 @@
+{
+ "schema": 1,
+ "game_key": "terraria",
+ "name": "Terraria",
+ "panel_configs": [
+  "terraria.xml"
+ ],
+ "aliases": [],
+ "engine": "terraria",
+ "steam": {
+  "server_app_id": 105600,
+  "client_app_id": 105600
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7777,
+   "protocol": "tcp",
+   "purpose": "Main Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-config",
+   "meaning": "",
+   "example": "-config /terrariaserver.txt",
+   "default": "/terrariaserver.txt",
+   "sources": [
+    "linuxgsm-terraria",
+    "amp-terraria"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-server",
+   "meaning": "",
+   "example": "-server",
+   "default": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-players",
+   "meaning": "",
+   "example": "-players",
+   "default": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port",
+   "default": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-seed",
+   "meaning": "Which world seed to use when generating a new world",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-autocreate",
+   "meaning": "Set the Size of the World",
+   "example": "",
+   "default": "3",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-worldname",
+   "meaning": "How to name the new world if one is generated. Make sure the World name under Terraria Server Settings matches this name if you want to load it in subsequent starts.",
+   "example": "",
+   "default": "world",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-world",
+   "meaning": "Which world to load on boot",
+   "example": "",
+   "default": "Worlds/world.wld",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-disableannouncementbox",
+   "meaning": "Enable/Disable the text announcements Announcement Box makes when pulsed from wire.",
+   "example": "",
+   "default": "-disableannouncementbox",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-announcementboxrange",
+   "meaning": "Sets the announcement box text messaging range in pixels, -1 for serverwide announcements.",
+   "example": "",
+   "default": "-1",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "serverconfig.txt",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "terrariaserverconfig.txt",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-terraria",
+   "title": "LinuxGSM terrariaserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/terrariaserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-terraria",
+   "title": "CubeCoders AMP template terraria",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/terraria.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

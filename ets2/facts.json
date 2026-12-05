@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "game_key": "ets2",
+ "name": "Euro Truck Simulator 2",
+ "panel_configs": [
+  "ets2.xml"
+ ],
+ "aliases": [],
+ "engine": "prism3d",
+ "steam": {
+  "server_app_id": 1948160,
+  "client_app_id": 227300
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Main Server Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-euro-truck-simulator-2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query Dedicated Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-euro-truck-simulator-2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-nosingle",
+   "meaning": "",
+   "example": "-nosingle",
+   "default": "",
+   "sources": [
+    "linuxgsm-ets2",
+    "amp-euro-truck-simulator-2"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Euro Truck Simulator 2/server_config.sii",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-euro-truck-simulator-2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ets2",
+   "title": "LinuxGSM ets2server default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ets2server/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-euro-truck-simulator-2",
+   "title": "CubeCoders AMP template euro-truck-simulator-2",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/euro-truck-simulator-2.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

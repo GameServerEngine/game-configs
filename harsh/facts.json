@@ -1,0 +1,384 @@
+{
+ "schema": 1,
+ "game_key": "harsh",
+ "name": "Operation Harsh Doorstop",
+ "panel_configs": [
+  "harsh.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal4",
+ "steam": {
+  "server_app_id": 950900,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ohd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27005,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -QueryPort",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "linuxgsm-ohd",
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7778,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": 1,
+   "set_by": "start parameter -RconPort",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ohd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7779,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "${defaultmap}?MaxPlayers",
+   "meaning": "",
+   "example": "AAS-TestMap?MaxPlayers=16",
+   "default": "",
+   "sources": [
+    "linuxgsm-ohd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-ohd",
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7777",
+   "default": "7777",
+   "sources": [
+    "linuxgsm-ohd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=27005",
+   "default": "27005",
+   "sources": [
+    "linuxgsm-ohd",
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-RconPort",
+   "meaning": "",
+   "example": "-RconPort=7778",
+   "default": "7778",
+   "sources": [
+    "linuxgsm-ohd",
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-SteamServerName",
+   "meaning": "",
+   "example": "-SteamServerName='LinuxGSM'",
+   "default": "'LinuxGSM'",
+   "sources": [
+    "linuxgsm-ohd",
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-ohd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "HarshDoorstop",
+   "meaning": "",
+   "example": "HarshDoorstop ?",
+   "default": "?",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-EnableRCON",
+   "meaning": "",
+   "example": "-EnableRCON",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RCONIP",
+   "meaning": "",
+   "example": "-RCONIP=",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RCONPassword",
+   "meaning": "",
+   "example": "-RCONPassword=",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-FullStdOutLogOutput",
+   "meaning": "",
+   "example": "-FullStdOutLogOutput",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "game",
+   "meaning": "Sets the path to a modded gamemode for the server to run",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "Password",
+   "meaning": "Sets the password for players to join the server. Don't include a question mark",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MaxPlayers",
+   "meaning": "Sets the maximum number of players able to join the server at one time",
+   "example": "",
+   "default": "16",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MinPlayers",
+   "meaning": "Sets the minimum number of players required to start a match",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AutoAssignHuman",
+   "meaning": "Sets the team (if any) that human-controlled players will be forcibly assigned and locked into (cannot switch teams). This is useful for co-op servers",
+   "example": "",
+   "default": "255",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "BluforFaction",
+   "meaning": "Sets the BluFor team faction. Select \"Map Default\" to use the default faction for the loaded map. If \"Custom\" is selected, Custom BluFor Faction must also be set",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "BluforNumTickets",
+   "meaning": "Sets the starting number of BluFor team tickets",
+   "example": "",
+   "default": "500",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "BluforNumBots",
+   "meaning": "Sets the number of BluFor team bots",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "OpforFaction",
+   "meaning": "Sets the OpFor team faction. Select \"Map Default\" to use the default faction for the loaded map. If \"Custom\" is selected, Custom OpFor Faction must also be set",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "OpforNumTickets",
+   "meaning": "Sets the starting number of OpFor team tickets",
+   "example": "",
+   "default": "500",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "OpforNumBots",
+   "meaning": "Sets the number of OpFor team bots",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "HarshDoorstop/Saved/Config/LinuxServer/Game.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-ohd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "HarshDoorstop/Saved/Config/WindowsServer/Game.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-operation-harsh-doorstop"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "HarshDoorstop/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ohd"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ohd",
+   "title": "LinuxGSM ohdserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ohdserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-operation-harsh-doorstop",
+   "title": "CubeCoders AMP template operation-harsh-doorstop",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/operation-harsh-doorstop.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

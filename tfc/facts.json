@@ -1,0 +1,277 @@
+{
+ "schema": 1,
+ "game_key": "tfc",
+ "name": "Team Fortress Classic",
+ "panel_configs": [
+  "tfc.xml"
+ ],
+ "aliases": [],
+ "engine": "goldsrc",
+ "steam": {
+  "server_app_id": 90,
+  "client_app_id": 20
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "port",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "linuxgsm-tfc",
+    "amp-team-fortress-classic"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27005,
+   "protocol": "unknown",
+   "purpose": "clientport",
+   "offset_from_game_port": -10,
+   "set_by": "start parameter +clientport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-tfc"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-game",
+   "meaning": "",
+   "example": "-game tfc",
+   "default": "tfc",
+   "sources": [
+    "linuxgsm-tfc",
+    "amp-team-fortress-classic"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-strictportbind",
+   "meaning": "",
+   "example": "-strictportbind",
+   "default": "",
+   "sources": [
+    "linuxgsm-tfc"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+ip",
+   "meaning": "",
+   "example": "+ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-tfc",
+    "amp-team-fortress-classic"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-tfc",
+    "amp-team-fortress-classic"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+clientport",
+   "meaning": "",
+   "example": "+clientport 27005",
+   "default": "27005",
+   "sources": [
+    "linuxgsm-tfc"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map dustbowl",
+   "default": "dustbowl",
+   "sources": [
+    "linuxgsm-tfc"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+servercfgfile",
+   "meaning": "",
+   "example": "+servercfgfile tfcserver.cfg",
+   "default": "tfcserver.cfg",
+   "sources": [
+    "linuxgsm-tfc"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-maxplayers",
+   "meaning": "",
+   "example": "-maxplayers 16",
+   "default": "16",
+   "sources": [
+    "linuxgsm-tfc"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-console",
+   "meaning": "",
+   "example": "-console",
+   "default": "",
+   "sources": [
+    "amp-team-fortress-classic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-sys_ticrate",
+   "meaning": "",
+   "example": "-sys_ticrate=",
+   "default": "",
+   "sources": [
+    "amp-team-fortress-classic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nobreakpad",
+   "meaning": "",
+   "example": "-nobreakpad",
+   "default": "",
+   "sources": [
+    "amp-team-fortress-classic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+rcon_password",
+   "meaning": "",
+   "example": "+rcon_password \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-team-fortress-classic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+log",
+   "meaning": "",
+   "example": "+log on",
+   "default": "on",
+   "sources": [
+    "amp-team-fortress-classic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map \"",
+   "meaning": "Sets the map to start the server with. If \"Custom\" is selected, Custom Initial Map must also be specified",
+   "example": "",
+   "default": "2fort",
+   "sources": [
+    "amp-team-fortress-classic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+maxplayers \"",
+   "meaning": "Sets the maximum number of players allowed on the server at one time",
+   "example": "",
+   "default": "24",
+   "sources": [
+    "amp-team-fortress-classic"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "tfc/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-tfc",
+    "amp-team-fortress-classic"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "path": "tfc/motd.txt",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-team-fortress-classic"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "tfc/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-tfc"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-tfc",
+   "title": "LinuxGSM tfcserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/tfcserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-team-fortress-classic",
+   "title": "CubeCoders AMP template team-fortress-classic",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/team-fortress-classic.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,208 @@
+{
+ "schema": 1,
+ "game_key": "vrising",
+ "name": "V Rising",
+ "panel_configs": [
+  "vrising.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 1829350,
+  "client_app_id": 1604030
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 9876,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Server Game Port",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9877,
+   "protocol": "udp",
+   "purpose": "Steam Query Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Steam Query Port",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9090,
+   "protocol": "tcp",
+   "purpose": "API Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "API Port",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 25575,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "RCON Connection Port",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-persistentDataPath",
+   "meaning": "",
+   "example": "-persistentDataPath \"save-data\"",
+   "default": "\"save-data\"",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-lanMode",
+   "meaning": "",
+   "example": "-lanMode",
+   "default": "",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a /bin/bash",
+   "default": "/bin/bash",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-c",
+   "meaning": "",
+   "example": "-c \"if [[ -x /usr/bin/wine ]]; then exec /usr/bin/wine \\\"",
+   "default": "\"if [[ -x /usr/bin/wine ]]; then exec /usr/bin/wine \\\"",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-x",
+   "meaning": "",
+   "example": "-x \\\".proton/proton\\\"",
+   "default": "\\\".proton/proton\\\"",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-lowerFPSWhenEmpty \"",
+   "meaning": "Run the server at a lower framerate target when no players are logged in. Requires v1.0 or higher.",
+   "example": "",
+   "default": "true",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-lowerFPSWhenEmptyValue \"",
+   "meaning": "Set the framerate target for when Lower FPS When Empty is active. Requires v1.0 or higher.",
+   "example": "",
+   "default": "15",
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "save-data/Settings/ServerHostSettings.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "save-data/Settings/ServerGameSettings.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "doorstop_config.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "BepInEx/config/BepInEx.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-v-rising"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-v-rising",
+   "title": "CubeCoders AMP template v-rising",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/v-rising.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

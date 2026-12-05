@@ -1,0 +1,258 @@
+{
+ "schema": 1,
+ "game_key": "teamspeak3",
+ "name": "TeamSpeak 3",
+ "panel_configs": [
+  "teamspeak3.xml"
+ ],
+ "aliases": [],
+ "engine": "null",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Voice",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query (SSH)",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query (http)",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query (https)",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "File Transfer",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Telnet",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9987,
+   "protocol": "udp",
+   "purpose": "Voice Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for voice communications",
+   "sources": [
+    "amp-teamspeak3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 30033,
+   "protocol": "tcp",
+   "purpose": "File Transfer Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for file transfers",
+   "sources": [
+    "amp-teamspeak3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 10011,
+   "protocol": "tcp",
+   "purpose": "Telnet Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for Telnet administration",
+   "sources": [
+    "amp-teamspeak3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 10022,
+   "protocol": "tcp",
+   "purpose": "SSH Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for SSH administration",
+   "sources": [
+    "amp-teamspeak3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 10080,
+   "protocol": "tcp",
+   "purpose": "HTTP Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for HTTP administration",
+   "sources": [
+    "amp-teamspeak3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 10443,
+   "protocol": "tcp",
+   "purpose": "HTTPS Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for HTTPS administration",
+   "sources": [
+    "amp-teamspeak3"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "inifile",
+   "meaning": "",
+   "example": "inifile=/ts3server.ini",
+   "default": "",
+   "sources": [
+    "linuxgsm-ts3",
+    "amp-teamspeak3"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "ts3server.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "teamspeak3-server_win64/teamspeak3server.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-teamspeak3"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ts3"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ts3",
+   "title": "LinuxGSM ts3server default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ts3server/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-teamspeak3",
+   "title": "CubeCoders AMP template teamspeak3",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/teamspeak3.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

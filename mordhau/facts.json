@@ -1,0 +1,226 @@
+{
+ "schema": 1,
+ "game_key": "mordhau",
+ "name": "Mordhau",
+ "panel_configs": [
+  "mordhau.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal4",
+ "steam": {
+  "server_app_id": 629800,
+  "client_app_id": 629760
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "linuxgsm-mh",
+    "amp-mordhau"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -QueryPort",
+   "notes": "Port used for Steam query traffic",
+   "sources": [
+    "linuxgsm-mh",
+    "amp-mordhau"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 15000,
+   "protocol": "udp",
+   "purpose": "Beacon",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -BeaconPort",
+   "notes": "Port used for connecting players",
+   "sources": [
+    "linuxgsm-mh",
+    "amp-mordhau"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7778,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port used for RCON traffic",
+   "sources": [
+    "amp-mordhau"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "Mordhau",
+   "meaning": "",
+   "example": "Mordhau FFA_ThePit",
+   "default": "FFA_ThePit",
+   "sources": [
+    "linuxgsm-mh",
+    "amp-mordhau"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-mh"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7777",
+   "default": "7777",
+   "sources": [
+    "linuxgsm-mh",
+    "amp-mordhau"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-BeaconPort",
+   "meaning": "",
+   "example": "-BeaconPort=15000",
+   "default": "15000",
+   "sources": [
+    "linuxgsm-mh",
+    "amp-mordhau"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-mh",
+    "amp-mordhau"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-GameIni",
+   "meaning": "",
+   "example": "-GameIni=/Mordhau/Saved/Config/LinuxServer/Game.ini",
+   "default": "/Mordhau/Saved/Config/LinuxServer/Game.ini",
+   "sources": [
+    "linuxgsm-mh"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-mh"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RconPort",
+   "meaning": "",
+   "example": "-RconPort=",
+   "default": "",
+   "sources": [
+    "amp-mordhau"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Mordhau/Saved/Config/LinuxServer/Game.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-mh",
+    "amp-mordhau"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "path": "Mordhau/Saved/Config/WindowsServer/Game.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-mordhau"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Mordhau/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-mh"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-mh",
+   "title": "LinuxGSM mhserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/mhserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-mordhau",
+   "title": "CubeCoders AMP template mordhau",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/mordhau.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

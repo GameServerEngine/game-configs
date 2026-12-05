@@ -1,0 +1,294 @@
+{
+ "schema": 1,
+ "game_key": "corekeeper",
+ "name": "Core Keeper",
+ "panel_configs": [
+  "corekeeper.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 1963720,
+  "client_app_id": 1621690
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 1234,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ck"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 1235,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ck"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "linuxgsm-ck",
+    "amp-core-keeper"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-ip",
+   "meaning": "",
+   "example": "-ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-ck",
+    "amp-core-keeper"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 1234",
+   "default": "1234",
+   "sources": [
+    "linuxgsm-ck",
+    "amp-core-keeper"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-datapath",
+   "meaning": "",
+   "example": "-datapath /gamedata/ckserver",
+   "default": "/gamedata/ckserver",
+   "sources": [
+    "linuxgsm-ck",
+    "amp-core-keeper"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-logfile",
+   "meaning": "",
+   "example": "-logfile /logs/ckserver-game.log",
+   "default": "/logs/ckserver-game.log",
+   "sources": [
+    "linuxgsm-ck",
+    "amp-core-keeper"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a ./CoreKeeperServer",
+   "default": "./CoreKeeperServer",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-gameid \"",
+   "meaning": "Sets the Game ID for the server. Needs to be at least 15 (maximum 28) characters and alphanumeric, excluding Y,y,x,0,O. Empty or not valid means a new Game ID will be generated at server start",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-world \"",
+   "meaning": "Sets the index of the world to be loaded from the worlds folder",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-worldname \"",
+   "meaning": "Sets the name to use for the server",
+   "example": "",
+   "default": "Core Keeper Server Powered by AMP",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-worldseed \"",
+   "meaning": "Sets the seed to use to generate a new world. Empty = random seed",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-hashedworldseed \"",
+   "meaning": "Sets an already hashed seed to use to generate a new world. Useful if the original seed has been lost, and only the hashed seed of a particular world is known. Ignored if World Seed is set",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-worldmode \"",
+   "meaning": "Sets the world mode for the world. Changing between Creative and non-Creative worlds after the world has been created is not supported",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-password \"",
+   "meaning": "Sets the password to join the server, when 'Direct Port Connection' is used as the Connection Mode. Maximum 28 characters. Empty or not valid means a new random password will be generated at server start",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-maxplayers \"",
+   "meaning": "Sets the maximum number of players that will be allowed to connect to the server",
+   "example": "",
+   "default": "8",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-season \"",
+   "meaning": "Sets the current season on the server",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-allowonlyplatform \"",
+   "meaning": "Sets whether to allow only players from a specific platform to connect to the server, effectively disabling crossplay. Has no effect unless 'Direct Port Connection' is used as the Connection Mode",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-core-keeper"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "gamedata/ckserver/ServerConfig.json",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-ck"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ck"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ck",
+   "title": "LinuxGSM ckserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ckserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-core-keeper",
+   "title": "CubeCoders AMP template core-keeper",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/core-keeper.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

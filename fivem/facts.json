@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "game_key": "fivem",
+ "name": "FiveM",
+ "panel_configs": [
+  "fivem.xml"
+ ],
+ "aliases": [],
+ "engine": "cfx",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": 271590
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-fivem"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 30120,
+   "protocol": "tcp+udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-fivem"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec server.cfg",
+   "default": "server.cfg",
+   "sources": [
+    "linuxgsm-fivem",
+    "amp-fivem"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set gamename",
+   "default": "gamename",
+   "sources": [
+    "amp-fivem"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--library-path",
+   "meaning": "",
+   "example": "--library-path \"server/alpine/usr/lib/v8/:server/alpine/lib/:server/alpine/usr/lib/\"",
+   "default": "\"server/alpine/usr/lib/v8/:server/alpine/lib/:server/alpine/usr/lib/\"",
+   "sources": [
+    "amp-fivem"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--",
+   "meaning": "",
+   "example": "-- \"server/alpine/opt/cfx-server/FXServer\"",
+   "default": "\"server/alpine/opt/cfx-server/FXServer\"",
+   "sources": [
+    "amp-fivem"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-fivem"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "server-data/server.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-fivem"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-fivem",
+   "title": "LinuxGSM fivemserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/fivemserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-fivem",
+   "title": "CubeCoders AMP template fivem",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/fivem.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

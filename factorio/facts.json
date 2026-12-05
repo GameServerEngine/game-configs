@@ -1,0 +1,270 @@
+{
+ "schema": 1,
+ "game_key": "factorio",
+ "name": "factorio",
+ "panel_configs": [
+  "factorio.xml"
+ ],
+ "aliases": [],
+ "engine": "factorio",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": 427520
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 34197,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter --port",
+   "notes": "Port for game traffic",
+   "sources": [
+    "linuxgsm-fctr",
+    "amp-factorio"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 34198,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": 1,
+   "set_by": "start parameter --rcon-port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-fctr"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7777,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "--bind",
+   "meaning": "",
+   "example": "--bind 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-fctr",
+    "amp-factorio"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--start-server-load-latest",
+   "meaning": "",
+   "example": "--start-server-load-latest",
+   "default": "",
+   "sources": [
+    "linuxgsm-fctr"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--server-settings",
+   "meaning": "",
+   "example": "--server-settings /data/fctrserver.json",
+   "default": "/data/fctrserver.json",
+   "sources": [
+    "linuxgsm-fctr",
+    "amp-factorio"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--port",
+   "meaning": "",
+   "example": "--port 34197",
+   "default": "34197",
+   "sources": [
+    "linuxgsm-fctr"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--rcon-port",
+   "meaning": "",
+   "example": "--rcon-port 34198",
+   "default": "34198",
+   "sources": [
+    "linuxgsm-fctr",
+    "amp-factorio"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--rcon-password",
+   "meaning": "",
+   "example": "--rcon-password CHANGE_ME",
+   "default": "CHANGE_ME",
+   "sources": [
+    "linuxgsm-fctr",
+    "amp-factorio"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--mod-directory",
+   "meaning": "",
+   "example": "--mod-directory mods",
+   "default": "mods",
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--server-whitelist",
+   "meaning": "",
+   "example": "--server-whitelist data/server-whitelist.json",
+   "default": "data/server-whitelist.json",
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--server-banlist",
+   "meaning": "",
+   "example": "--server-banlist data/server-banlist.json",
+   "default": "data/server-banlist.json",
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--server-adminlist",
+   "meaning": "",
+   "example": "--server-adminlist server-adminlist.json",
+   "default": "server-adminlist.json",
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--console-log",
+   "meaning": "",
+   "example": "--console-log log.out",
+   "default": "log.out",
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--use-server-whitelist",
+   "meaning": "If enabled, only whitelisted players can connect. The whitelist can be configured in 'data/server-whitelist.json'. Must be in valid JSON format: [\"Player1\",\"Player2\"]",
+   "example": "",
+   "default": "false",
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--use-authserver-bans",
+   "meaning": "If enabled, the server will verify that connecting players are not banned from multiplayer and inform Factorio.com about ban/unban commands",
+   "example": "",
+   "default": "false",
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "data/server-settings.json",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-fctr",
+    "amp-factorio"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "path": "data/map-gen-settings.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "data/map-settings.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "config-path.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-factorio"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-fctr",
+   "title": "LinuxGSM fctrserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/fctrserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-factorio",
+   "title": "CubeCoders AMP template factorio",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/factorio.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

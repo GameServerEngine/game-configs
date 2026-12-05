@@ -1,0 +1,139 @@
+{
+ "schema": 1,
+ "game_key": "teeworlds",
+ "name": "Teeworlds",
+ "panel_configs": [
+  "teeworlds.xml"
+ ],
+ "aliases": [],
+ "engine": "teeworlds",
+ "steam": {
+  "server_app_id": 380840,
+  "client_app_id": 380840
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-tw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-tw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8303,
+   "protocol": "udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for main game traffic",
+   "sources": [
+    "amp-teeworlds"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8304,
+   "protocol": "tcp",
+   "purpose": "Console Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for external console traffic",
+   "sources": [
+    "amp-teeworlds"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-f",
+   "meaning": "",
+   "example": "-f twserver.cfg",
+   "default": "twserver.cfg",
+   "sources": [
+    "linuxgsm-tw",
+    "amp-teeworlds"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "tw/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-tw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "user/serverconfig.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-teeworlds"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-tw",
+   "title": "LinuxGSM twserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/twserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-teeworlds",
+   "title": "CubeCoders AMP template teeworlds",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/teeworlds.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

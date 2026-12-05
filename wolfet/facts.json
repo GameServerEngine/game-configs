@@ -1,0 +1,200 @@
+{
+ "schema": 1,
+ "game_key": "wolfet",
+ "name": "Wolfenstein: Enemy Territory",
+ "panel_configs": [
+  "wolfet.xml"
+ ],
+ "aliases": [],
+ "engine": "idtech3",
+ "steam": {
+  "server_app_id": 1873030,
+  "client_app_id": 1873030
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-wet"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-wet"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27960,
+   "protocol": "udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "amp-wolfenstein-et"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set sv_punkbuster",
+   "default": "sv_punkbuster",
+   "sources": [
+    "linuxgsm-wet",
+    "amp-wolfenstein-et"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec wetserver.cfg",
+   "default": "wetserver.cfg",
+   "sources": [
+    "linuxgsm-wet",
+    "amp-wolfenstein-et"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "\"./etded.exe\"",
+   "meaning": "",
+   "example": "\"./etded.exe\"",
+   "default": "",
+   "sources": [
+    "amp-wolfenstein-et"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set dedicated \"",
+   "meaning": "If enabled, the server will start as an internet server. Otherwise it will start as a LAN server",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-wolfenstein-et"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set com_hunkMegs \"",
+   "meaning": "Sets the amount of memory allocated for players and items",
+   "example": "",
+   "default": "72",
+   "sources": [
+    "amp-wolfenstein-et"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set sv_punkbuster \"",
+   "meaning": "If set, the Punkbuster anti-cheat system will be enabled",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-wolfenstein-et"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set logfile \"",
+   "meaning": "Sets the mode for logging to etmain/etserver.log",
+   "example": "",
+   "default": "1",
+   "sources": [
+    "amp-wolfenstein-et"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set g_logsync \"",
+   "meaning": "If set, the writing of server logs will be synchronised rather than buffered",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-wolfenstein-et"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "etmain/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-wet",
+    "amp-wolfenstein-et"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-wet"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-wet",
+   "title": "LinuxGSM wetserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/wetserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-wolfenstein-et",
+   "title": "CubeCoders AMP template wolfenstein-et",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/wolfenstein-et.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

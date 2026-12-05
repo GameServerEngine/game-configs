@@ -1,0 +1,178 @@
+{
+ "schema": 1,
+ "game_key": "redorchestra2",
+ "name": "Red Orchestra 2",
+ "panel_configs": [
+  "redorchestra2.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 212542,
+  "client_app_id": 35450
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8080,
+   "protocol": "tcp",
+   "purpose": "Web Admin Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for the web admin panel",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "?MaxPlayers",
+   "meaning": "",
+   "example": "?MaxPlayers=",
+   "default": "",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=",
+   "default": "",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=",
+   "default": "",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=",
+   "default": "",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-unattended",
+   "meaning": "",
+   "example": "-unattended",
+   "default": "",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-forcelogflush",
+   "meaning": "",
+   "example": "-forcelogflush",
+   "default": "",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "ROGame/Config/ROGame.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "ROGame/Config/ROWeb.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-red-orchestra2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-red-orchestra2",
+   "title": "CubeCoders AMP template red-orchestra2",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/red-orchestra2.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

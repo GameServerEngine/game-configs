@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "game_key": "americantrucksim",
+ "name": "American Truck Simulator",
+ "panel_configs": [
+  "americantrucksim.xml"
+ ],
+ "aliases": [],
+ "engine": "prism3d",
+ "steam": {
+  "server_app_id": 2239530,
+  "client_app_id": 270880
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Main Server Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-american-truck-simulator"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query Dedicated Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-american-truck-simulator"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-nosingle",
+   "meaning": "",
+   "example": "-nosingle",
+   "default": "",
+   "sources": [
+    "linuxgsm-ats",
+    "amp-american-truck-simulator"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "American Truck Simulator/server_config.sii",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-american-truck-simulator"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ats",
+   "title": "LinuxGSM atsserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/atsserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-american-truck-simulator",
+   "title": "CubeCoders AMP template american-truck-simulator",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/american-truck-simulator.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

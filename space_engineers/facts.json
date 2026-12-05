@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "game_key": "space_engineers",
+ "name": "Space Engineers",
+ "panel_configs": [
+  "space_engineers.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 298740,
+  "client_app_id": 244850
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-space-engineers-generic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8766,
+   "protocol": "udp",
+   "purpose": "Steam Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for Steam communications",
+   "sources": [
+    "amp-space-engineers-generic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 8777,
+   "protocol": "tcp+udp",
+   "purpose": "Remote API Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used to access the API",
+   "sources": [
+    "amp-space-engineers-generic"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-noconsole",
+   "meaning": "",
+   "example": "-noconsole",
+   "default": "",
+   "sources": [
+    "amp-space-engineers-generic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-path",
+   "meaning": "",
+   "example": "-path \"servers\"",
+   "default": "\"servers\"",
+   "sources": [
+    "amp-space-engineers-generic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "\"./SpaceEngineersDedicated.exe\"",
+   "meaning": "",
+   "example": "\"./SpaceEngineersDedicated.exe\"",
+   "default": "",
+   "sources": [
+    "amp-space-engineers-generic"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "servers/SpaceEngineers-Dedicated.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-space-engineers-generic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "servers/Saves/{{WorldName}}/Sandbox_config.sbc",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-space-engineers-generic"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-space-engineers-generic",
+   "title": "CubeCoders AMP template space-engineers-generic",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/space-engineers-generic.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

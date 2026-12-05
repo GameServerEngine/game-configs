@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "game_key": "enshrouded",
+ "name": "Enshrouded",
+ "panel_configs": [
+  "enshrouded.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 2278520,
+  "client_app_id": 1203620
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 15637,
+   "protocol": "tcp+udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for query traffic",
+   "sources": [
+    "amp-enshrouded"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-c",
+   "meaning": "",
+   "example": "-c \"if [[ -x /usr/bin/wine ]]; then exec /usr/bin/wine \\\"",
+   "default": "\"if [[ -x /usr/bin/wine ]]; then exec /usr/bin/wine \\\"",
+   "sources": [
+    "amp-enshrouded"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-x",
+   "meaning": "",
+   "example": "-x \\\".proton/proton\\\"",
+   "default": "\\\".proton/proton\\\"",
+   "sources": [
+    "amp-enshrouded"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "enshrouded_server.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-enshrouded"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-enshrouded",
+   "title": "CubeCoders AMP template enshrouded",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/enshrouded.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,159 @@
+{
+ "schema": 1,
+ "game_key": "sonsoftheforest",
+ "name": "Sons Of The Forest",
+ "panel_configs": [
+  "sonsoftheforest.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 2465200,
+  "client_app_id": 1326470
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 8766,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "UDP port used for gameplay netcode (Bolt).",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Steam Query Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "UDP port used by Steam to list the server and enable the discovery services.",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9700,
+   "protocol": "udp",
+   "purpose": "Blob Sync Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "BlobSyncPort UDP port used by the BlobSync system to initialize game systems and exchange data.",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-dedicatedserver.IpAddress",
+   "meaning": "",
+   "example": "-dedicatedserver.IpAddress \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-dedicatedserver.GamePort",
+   "meaning": "",
+   "example": "-dedicatedserver.GamePort \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-dedicatedserver.QueryPort",
+   "meaning": "",
+   "example": "-dedicatedserver.QueryPort \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-dedicatedserver.BlobSyncPort",
+   "meaning": "",
+   "example": "-dedicatedserver.BlobSyncPort \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-userdatapath",
+   "meaning": "",
+   "example": "-userdatapath \"saves\"",
+   "default": "\"saves\"",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "saves/dedicatedserver.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-sons-of-the-forest"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-sons-of-the-forest",
+   "title": "CubeCoders AMP template sons-of-the-forest",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/sons-of-the-forest.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

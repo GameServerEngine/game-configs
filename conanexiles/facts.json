@@ -1,0 +1,304 @@
+{
+ "schema": 1,
+ "game_key": "conanexiles",
+ "name": "Conan Exiles",
+ "panel_configs": [
+  "conanexiles.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal5",
+ "steam": {
+  "server_app_id": 443030,
+  "client_app_id": 440900
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Port for game traffic and client mod downloads",
+   "sources": [
+    "linuxgsm-ce",
+    "amp-conan-exiles"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7778,
+   "protocol": "udp",
+   "purpose": "Raw UDP",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for pinger traffic from server browser to determine availability",
+   "sources": [
+    "linuxgsm-ce",
+    "amp-conan-exiles"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "start parameter -QueryPort",
+   "notes": "Port for query traffic",
+   "sources": [
+    "linuxgsm-ce",
+    "amp-conan-exiles"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 25575,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "ConanSandbox",
+   "meaning": "",
+   "example": "ConanSandbox",
+   "default": "",
+   "sources": [
+    "linuxgsm-ce"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-ce"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MULTIHOME",
+   "meaning": "",
+   "example": "-MULTIHOME=0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-ce"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7777",
+   "default": "7777",
+   "sources": [
+    "linuxgsm-ce",
+    "amp-conan-exiles"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-ce",
+    "amp-conan-exiles"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-ServerName",
+   "meaning": "",
+   "example": "-ServerName='LinuxGSM'",
+   "default": "'LinuxGSM'",
+   "sources": [
+    "linuxgsm-ce"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MaxPlayers",
+   "meaning": "",
+   "example": "-MaxPlayers=40",
+   "default": "40",
+   "sources": [
+    "linuxgsm-ce",
+    "amp-conan-exiles"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-FullStdOutLogOutput",
+   "meaning": "",
+   "example": "-FullStdOutLogOutput",
+   "default": "",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RconPort",
+   "meaning": "",
+   "example": "-RconPort=",
+   "default": "",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RconEnabled",
+   "meaning": "",
+   "example": "-RconEnabled=1",
+   "default": "1",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-RconPassword",
+   "meaning": "",
+   "example": "-RconPassword=\"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ServerName=\"",
+   "meaning": "Name of the server shown in the server browser.",
+   "example": "",
+   "default": "Conan Exiles Server - Powered by AMP",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ServerPassword=\"",
+   "meaning": "Password to connect to the server. Default is no password.",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "ConanSandbox/Saved/Config/WindowsServer/ServerSettings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "ConanSandbox/Saved/Config/WindowsServer/Game.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "ConanSandbox/Saved/Config/WindowsServer/Engine.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-conan-exiles"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "ConanSandbox/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ce"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ce",
+   "title": "LinuxGSM ceserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ceserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-conan-exiles",
+   "title": "CubeCoders AMP template conan-exiles",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/conan-exiles.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "game_key": "xonotic",
+ "name": "Xonotic",
+ "panel_configs": [
+  "xonotic.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal3",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-xnt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-xnt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26000,
+   "protocol": "udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for both game and RCON traffic",
+   "sources": [
+    "amp-xonotic"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-userdir",
+   "meaning": "",
+   "example": "-userdir /xntserver",
+   "default": "/xntserver",
+   "sources": [
+    "linuxgsm-xnt",
+    "amp-xonotic"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+serverconfig",
+   "meaning": "",
+   "example": "+serverconfig server.cfg",
+   "default": "server.cfg",
+   "sources": [
+    "amp-xonotic"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-dedicated",
+   "meaning": "",
+   "example": "-dedicated",
+   "default": "",
+   "sources": [
+    "amp-xonotic"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "xntserver/data/${systemdir}/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-xnt"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "ServerData/data/server.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-xonotic"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-xnt",
+   "title": "LinuxGSM xntserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/xntserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-xonotic",
+   "title": "CubeCoders AMP template xonotic",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/xonotic.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}
