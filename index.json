@@ -1,0 +1,5450 @@
+[
+ {
+  "game_key": "7daystodie",
+  "name": "7 Days to Die",
+  "schema": 1,
+  "sha256": "20b2126bf4c294b939cb9e7b62c3b8f2ac26b3c0a8009044f965fbaf66b697b1",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 13,
+   "parameters": 7,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 7,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "Smashball",
+  "name": "Smashball",
+  "schema": 1,
+  "sha256": "f376d7afb10d6af177534b42fae05352ea2ab2ae881f72e5718caa4de95c60b3",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "Synergy",
+  "name": "Synergy",
+  "schema": 1,
+  "sha256": "7f05b280686e5e3c312854b81558e3a06aac091a8a8dea0e5bdd16dfaf4c641a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 15,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 19,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "abioticfactor",
+  "name": "Abiotic Factor",
+  "schema": 1,
+  "sha256": "cc8743a4831c2cc1486dae3d7e8bcaad30d6239102704ae0090299c599f25d3f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 18,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 22,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "acc",
+  "name": "Assetto Corsa Competizione",
+  "schema": 1,
+  "sha256": "56eee528f977982a2d929036f1ec6b2f72d9297d3c0893028eb08bccaee4407a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 1,
+   "config_files": 4,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "action_source",
+  "name": "Action: Source",
+  "schema": 1,
+  "sha256": "8e810d1c72f0bd56fa5460a2af36490fbd3b0dc1375ce90d517878beb5c261de",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 9,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "aliensvspredator",
+  "name": "Aliens vs Predator",
+  "schema": 1,
+  "sha256": "22dbc8375986ccc628a8e7a2cd24db89cb4d7c36a9ec5f1deca091ef638766d7",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "americantrucksim",
+  "name": "American Truck Simulator",
+  "schema": 1,
+  "sha256": "9b782a43dbd69e7dc16067c5fccb553e171e76364948c1a0eff5aab9a9cb1895",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "aoc",
+  "name": "Age of Chivalry",
+  "schema": 1,
+  "sha256": "83049fe65c8342e9dd7d6ba74633d676b9241f4ebcddd4d40eaf3583d1273b09",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "arkascended",
+  "name": "ARK: Survival Ascended",
+  "schema": 1,
+  "sha256": "5c0d5a950cfb6ee301e95a5fa5167681f9a71a47fad5034ccba57966b3d27d8e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 27,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 32,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "arkse",
+  "name": "ARK: Survival Evolved",
+  "schema": 1,
+  "sha256": "dae0aa853e14d73843a42f146290a90480bdb9b41180d8d3ccd88ed6d94ae8bf",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 104,
+   "config_files": 4,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 110,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "arma-reforger",
+  "name": "Arma Reforger",
+  "schema": 1,
+  "sha256": "69c17ebff17f3bd4caf35b96831036a982511727641505e9c2a70230e224c262",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 12,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 4,
+    "one_source": 16,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "arma2",
+  "name": "Arma2",
+  "schema": 1,
+  "sha256": "3286e86ac61c500f2287871624ee3ed3a68ebc1a182ebb973683b8d5a8e318de",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 8,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "arma2oa",
+  "name": "Arma2 Operation Arrowhead",
+  "schema": 1,
+  "sha256": "765d3e44a0459157be387793f9a74dc2734501acdc1773b137574a64d37f8872",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "arma2oa_mod_dayzmod",
+  "name": "Arma2 Operation Arrowhead - DayZ Mod",
+  "schema": 1,
+  "sha256": "c8ab1b0a5ef65b8c16202d91f0982c1435ebd48ed726ae032ef4ea661796bc80",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "arma2oa_mod_epochmod",
+  "name": "Arma2 Operation Arrowhead - DayZ Epoch",
+  "schema": 1,
+  "sha256": "9897c54bb5e0c0a32d42f5601e3a9c4401091d34746c06eb982bafeb64404867",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "arma3",
+  "name": "Arma 3",
+  "schema": 1,
+  "sha256": "2ad4d94bd0607bd26a4587348e3f2455ebaaa8009955f15cdfb7e0a9a7313dbb",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 12,
+   "config_files": 3,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "assettocorsa",
+  "name": "Assetto Corsa",
+  "schema": 1,
+  "sha256": "ee6017765e14e34127b1171a2e0ea3ce8564dd2271e847bfb700e9b61bd2ca5d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 7,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 9,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "astroneer",
+  "name": "ASTRONEER",
+  "schema": 1,
+  "sha256": "e12fcadf26499d83b9ab540ed326ac9d456af6442a67d8e5b2427b455b5f4b01",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 4,
+   "config_files": 3,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 9,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "atlas",
+  "name": "Atlas",
+  "schema": 1,
+  "sha256": "967e0a25235942be334acca6e274478222f8911a769957e02ac17451c4050564",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "avorion",
+  "name": "Avorion",
+  "schema": 1,
+  "sha256": "60d4311e525af56e91b372087b4af153a5ceda30ed842ed9b3cf071d3d2c020b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 7,
+   "parameters": 21,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 6,
+    "one_source": 25,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ballisticoverkill",
+  "name": "Ballistic Overkill",
+  "schema": 1,
+  "sha256": "1312aaf94687139e9abd7170443230bc3650714268457408afa3fc3c83e3e8dc",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 9,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "barotrauma",
+  "name": "Barotrauma",
+  "schema": 1,
+  "sha256": "6934a734267b72493e148235b617c0b8c1d717980dde8b0b8b16c0d006a4dd54",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 0,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 3,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "basedefense",
+  "name": "Base Defense",
+  "schema": 1,
+  "sha256": "8a527dcb2c21ebd46baa66d4073dbf21eddca99b19a82ed52d10d111af36e55d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 8,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "battlefronteternal",
+  "name": "Battlefront Eternal",
+  "schema": 1,
+  "sha256": "5f051e11acce3ff00ecbb5a638b985480f004396de8b2083f8187160fb9d154e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "bf1942",
+  "name": "Battlefield 1942",
+  "schema": 1,
+  "sha256": "f56b97f3c18b24e055d68dfee46b5dff0226017b5618341fa98153b814e6ed4b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "bf2",
+  "name": "Battlefield 2",
+  "schema": 1,
+  "sha256": "f06f2f1f9486fd68a671c9863badaa27a51e8bf35676d1a763cea8893275e8f6",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "bfbc2",
+  "name": "Battlefield Bad Company 2",
+  "schema": 1,
+  "sha256": "ab800962f094027a5e10cd82abd4a47ab483e893c6b75cbe10ea6e49066e9c24",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "bfvietnam",
+  "name": "Battlefield: Vietnam",
+  "schema": 1,
+  "sha256": "fb0c9796c3ac1980abd97091966c2675ab5dbab22c9b5cd9d489fdd59167141e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "bigbrotherbot",
+  "name": "Big Brother Bot",
+  "schema": 1,
+  "sha256": "f84b56b1179a23becc37e575263662d39bf21f2c418dc5edca506445598c7dcc",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "blackmesa_dm",
+  "name": "Black Mesa: Deathmatch",
+  "schema": 1,
+  "sha256": "8fc6f882ec8e751988262032a90eda887add6ad7bd1026a0b9d4860ae72f8e51",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 10,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "bladesymphony",
+  "name": "Blade Symphony",
+  "schema": 1,
+  "sha256": "5b73bdc4526d26dbc0719146c17b96b566e0ed49bb6f55d5303ad3ed66c51a37",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 11,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 16,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "bloodfrontier",
+  "name": "Blood Frontier",
+  "schema": 1,
+  "sha256": "37ee136c568e1c3ee90abb06596a7b87896f1e503b66ba2c8f2ebf444a397ffa",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "brainbread",
+  "name": "BrainBread",
+  "schema": 1,
+  "sha256": "c2a87ec038b1d2946f346e03b2731eed18144ef7b0ca9216b29a6a71a250d01b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 8,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "brainbread2",
+  "name": "BrainBread 2",
+  "schema": 1,
+  "sha256": "d023cdc3720c88888a3b177cbbbcdf71e7323e0fd5217a7f179506db3d578ccc",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 10,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "callofduty",
+  "name": "Call of Duty",
+  "schema": 1,
+  "sha256": "387f76fc3be07d8a1a6109228bbd52e2229f90fec8c43dd9486b3613fc31ab75",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "callofduty2",
+  "name": "Call of Duty 2",
+  "schema": 1,
+  "sha256": "458b9ac50ed59a10ba8ed3d848d83ef37a2d2e1af8b4a0bae4855e5f41370165",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "callofduty4mw",
+  "name": "Call of Duty 4: Modern Warfare",
+  "schema": 1,
+  "sha256": "d45b32fd81947c435b8624118bf06488d579a708af5fff59a3dde8e8fa6cbe02",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 5,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 9,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "callofdutymw2",
+  "name": "Call of Duty: Modern Warfare 2 (IW4x)",
+  "schema": 1,
+  "sha256": "94d0a1d7583f1f25ca0c7219c71cebe4e6eb6241c4a06a31d4a14abad6103e86",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 9,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "callofdutymw3",
+  "name": "Call of Duty: Modern Warfare 3",
+  "schema": 1,
+  "sha256": "5d05ef6eb1f1bdf51ca89d3c1bebcc562035f48f8172cfcee3d14cfc713e94ce",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 6,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "callofdutyuo",
+  "name": "Call of Duty: United Offensive",
+  "schema": 1,
+  "sha256": "4d528ddbf513cd4e1bda27b771accd75a28b13881a451cc0fe609b31e2767b36",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "callofdutywaw",
+  "name": "Call of Duty: World at War",
+  "schema": 1,
+  "sha256": "2c4946a8fb296be6f6f0687c0246ec3eb644f76ca05c2139d5847287d78c232f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 5,
+   "config_files": 3,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "chivalry_mw",
+  "name": "Chivalry: Medieval Warfare",
+  "schema": 1,
+  "sha256": "98c8712c366fc25cb126ad1c64be370f6dfa0feab2dede2d1eb324b9a449601d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 11,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 7,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "citadelfwf",
+  "name": "Citadel: Forged with Fire",
+  "schema": 1,
+  "sha256": "5b56f840a8ac8f1c42201c5b1a075a03ff2e8b4e35a40a5c9195abc6e166db4b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "cod_bo",
+  "name": "CoD: Black Ops",
+  "schema": 1,
+  "sha256": "14e25c297bae1fb195559f893e22b23c58d340cca615ad8c66a93d5bf5fa93ee",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "codenamecure",
+  "name": "Codename CURE",
+  "schema": 1,
+  "sha256": "ea8b9557bdda5fb3bcf4e6892b4275d36688ece10da66171dc459431e36d5a9f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 9,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "colonysurvival",
+  "name": "Colony Survival",
+  "schema": 1,
+  "sha256": "cd5613213e8f061cdfe5496e2c197afb3068427833bc238f4d1c52e7c82b320c",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 17,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 22,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "conanexiles",
+  "name": "Conan Exiles",
+  "schema": 1,
+  "sha256": "1998a61196657e9ad2d04e1828cde35055d8f7b1a7a3796149c39a935f0e8146",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 15,
+   "config_files": 3,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 6,
+    "one_source": 18,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "corekeeper",
+  "name": "Core Keeper",
+  "schema": 1,
+  "sha256": "69765f48b0aaf2919cacf3f7b49e83de713937034a928aba4ea667c3f8a948e0",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 16,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 7,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "counterstrike_source",
+  "name": "Counter Strike Source",
+  "schema": 1,
+  "sha256": "292c8aa8e33401bea0cd0a9ac0411272b1fed89bf5e97c69bcd57309d1660522",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 17,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 12,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "craftopia",
+  "name": "Craftopia",
+  "schema": 1,
+  "sha256": "332ed2c102ee77aef50f3ce3d0ebf133b1a2d9e7d4ad632ab1b32ee2cd2b7ada",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 4,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 4,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "cs2",
+  "name": "Counter-Strike 2",
+  "schema": 1,
+  "sha256": "e13392ea30f7703449c0d32e0f3cf5e617315d1dfd374657573c582cd48c012a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 24,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 6,
+    "one_source": 22,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "cs2d",
+  "name": "CS2D",
+  "schema": 1,
+  "sha256": "07e1967f50ac2ac6c112215797a7f064ae819ccb573fcc89af5ddb47bae04197",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "csgo",
+  "name": "Counter Strike Global Offensive",
+  "schema": 1,
+  "sha256": "5b338e1a2c52dd9715d79beef10d879fe36145728ab3aaacf1131bc02a1618b8",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 26,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 17,
+    "one_source": 17,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "cspro_mod",
+  "name": "CSPromod",
+  "schema": 1,
+  "sha256": "ba46bfa253cdc062ec55b791d067024b591267d209442dbb4bfa9421620175eb",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "cstrike",
+  "name": "Counter-Strike",
+  "schema": 1,
+  "sha256": "32ac10a952e1c71de9e2b6837e26b5e46b1e658949308f1c112f8b893deb928e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 15,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "cswon",
+  "name": "Counter-Strike: WON2",
+  "schema": 1,
+  "sha256": "9000c89f59a3f45076256cc1d97a0c33b5b225f5f7a07061489ac8e3c64da516",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 10,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "czero",
+  "name": "Counter-Strike Condition Zero",
+  "schema": 1,
+  "sha256": "d52528ff58a218585eaa7129df5c60e89aaaadad8510cc1f44d9ba1b899c6949",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 15,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "dayofdragons",
+  "name": "Day of Dragons",
+  "schema": 1,
+  "sha256": "be4ec1378f0e697db34258e7acb2a70bfdcf7553235dcbb09b44b539f3707013",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 8,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 6,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "dayz",
+  "name": "DayZ",
+  "schema": 1,
+  "sha256": "1fc9c64c42e845005a19e8a1c86d5286f4845382432444d921f1a084e27f36ea",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 12,
+   "config_files": 6,
+   "logs": 4,
+   "players": 6,
+   "admin": 8,
+   "known_problems": 3,
+   "scripting": 6,
+   "sources": 9,
+   "verified": {
+    "tested": 16,
+    "two_sources": 6,
+    "one_source": 24,
+    "unverified": 1
+   }
+  }
+ },
+ {
+  "game_key": "dmc",
+  "name": "Death Match Classic",
+  "schema": 1,
+  "sha256": "9ccbc739fb65af8e3233409dadf7770b0cf452aa3d85562c8738081c50aeedbf",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 15,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 16,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "dod",
+  "name": "Day of Defeat",
+  "schema": 1,
+  "sha256": "1a8346596d0a01b8b3c861e22ae303b674d0120a7ee23f94877e877d131ca3ec",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 15,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "dods",
+  "name": "Day of Defeat Source",
+  "schema": 1,
+  "sha256": "06522557a65b55d6267328db38e6cfa53baa10662f513e38681d43adb7d11d3d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 16,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "doi",
+  "name": "Day of Infamy",
+  "schema": 1,
+  "sha256": "4277bb35b3d7f1522774a6fd8916ec4724a071511f9e9debf4533c7acac79619",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 12,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 17,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "dontstarvetogether",
+  "name": "Dont Starve Together",
+  "schema": 1,
+  "sha256": "9cf4c7c8e411a0dc7287d4fecfedf6d4e394287bbbcd32a2fdef3a424238baf5",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 8,
+   "parameters": 5,
+   "config_files": 3,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "doubleaction",
+  "name": "Double Action: Boogaloo",
+  "schema": 1,
+  "sha256": "34dc1049738a9778c29648534405f7238eed297bacfe2c6595289853073172f4",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 8,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 13,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "dystopia",
+  "name": "Dystopia",
+  "schema": 1,
+  "sha256": "4aee88fe24dde28f7038803f4e8c82db6eb3f79cfabf8835f943e0155f18ecdd",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 17,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 12,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "eco",
+  "name": "Eco",
+  "schema": 1,
+  "sha256": "c062aa3f91d440064c8317497b3a78852ef5fafc3ff86c0aae36d953115acd0d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 8,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 9,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "empires",
+  "name": "Empires Mod",
+  "schema": 1,
+  "sha256": "e19218d0af0548f667b3b7b14434680a16b2d1fd3bbf23cb744687f433922e71",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 10,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "empyriongs",
+  "name": "Empyrion",
+  "schema": 1,
+  "sha256": "ec329c3e3a2d9c98b358f287000aab042cb37b0b82555d00c44a274eb61f10f8",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 5,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 9,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "enshrouded",
+  "name": "Enshrouded",
+  "schema": 1,
+  "sha256": "a8d5088b154ba78394a8cedadfdf05185fc26acfd893e9e1f7a72b7acd4efc90",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 4,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "esmod",
+  "name": "Eternal-Silence",
+  "schema": 1,
+  "sha256": "4cb89ae0bb206a10c3cfe32c10466c2650ef6e374f34a21b89f51d5fbc6f1f1b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "etlegacy",
+  "name": "ET: Legacy",
+  "schema": 1,
+  "sha256": "7762fb8cad721350cb64854485f1d8513a080587f329a480a91ebe4dc1e11c87",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 6,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ets2",
+  "name": "Euro Truck Simulator 2",
+  "schema": 1,
+  "sha256": "c6f11133df8351ad91454c7bcc4f69f25483bf8edd28106515669d6251b6560c",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "factorio",
+  "name": "factorio",
+  "schema": 1,
+  "sha256": "af64778413c3ff023642caaa6406fa6c8b5345490c07dc599917f56a329530ef",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 13,
+   "config_files": 4,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 6,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "feedthebeast",
+  "name": "Feed The Beast Server",
+  "schema": 1,
+  "sha256": "5d6cb9561486e0a7943427303811a4f78c1391364b8983f38f3eb004da1d6ffc",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "fgms",
+  "name": "FlightGear Multiplayer Server",
+  "schema": 1,
+  "sha256": "4997b681d6cec49f4add7f4478c9b14173639c394db1622180e82d3ff3c6838c",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "fistful_of_frags",
+  "name": "Fistful of Frags",
+  "schema": 1,
+  "sha256": "657374f90a39814483baf9d1592ad2da8e459587b331e50b6e654d2a752d0d3d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 17,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "fivem",
+  "name": "FiveM",
+  "schema": 1,
+  "sha256": "c62a3af38d4c70bc76f53ab49cd00f4ff3556ed138276f3c96b0b65faa0897c7",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 4,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "freecol",
+  "name": "FreeCol",
+  "schema": 1,
+  "sha256": "18778d24175fb2bbedee1f85fe09440e041d17b03fa77c619506565699d6f3eb",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "garrysmod",
+  "name": "Garrys Mod",
+  "schema": 1,
+  "sha256": "0fe2a9d4fb3277a61ee5e7c1bfd6a966ae53d109326bcc89b56e78a8791ba64e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 20,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 14,
+    "one_source": 13,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "gearbox",
+  "name": "Gearbox",
+  "schema": 1,
+  "sha256": "2c26fa920b91b6ca04f731738f5655ec6a7406c178b80c0ffbea7129af43144f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "groundbranch",
+  "name": "GROUND BRANCH",
+  "schema": 1,
+  "sha256": "0af6a6a28aaaf238173b1cf24657464dcda86fea412dcddd698c044b56c196f4",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 18,
+   "config_files": 4,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 23,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "halo_ce",
+  "name": "Halo CE",
+  "schema": 1,
+  "sha256": "8e99e6106dc1e1013931dcb2a232d64e101ba56871b4d3ce901035822db3a060",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 3,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "harsh",
+  "name": "Operation Harsh Doorstop",
+  "schema": 1,
+  "sha256": "605cc4ebbe548eb463aa52bea8ec1338578ae967d8cae20bbf9f828aacad961c",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 24,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 6,
+    "one_source": 25,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hidden_source",
+  "name": "Hidden: Source",
+  "schema": 1,
+  "sha256": "427c5841582a70c0851dcec90156583681c81e22bee69297275a38d31ff28713",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hl2dm",
+  "name": "Half-Life 2: Deathmatch",
+  "schema": 1,
+  "sha256": "1b8ae02c58841bb3bba3ed4d450f26eba56992b24a237c17e1050386585fdcc6",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 17,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hldm",
+  "name": "Half Life: Death Match",
+  "schema": 1,
+  "sha256": "87005e46c3397e24b52cbd3762804463407d0644853e9a9efe50d171c90df259",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 8,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hldm_mod_actionhalflife",
+  "name": "Half Life: Death Match - Action Half-Life",
+  "schema": 1,
+  "sha256": "ac45bbe2cb2d2cd5a03d623f534a0fa2d175ab5ba8f1b8b90106795efcff0225",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hldm_mod_naturalselection",
+  "name": "Half Life: Death Match - Natural Selection",
+  "schema": 1,
+  "sha256": "e94fb3673445ca8310a2c59dabec3fff0e4e06d72b8748f7cffb905609b9dd19",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hldm_mod_thespecialists",
+  "name": "Half Life: Death Match - The Specialists",
+  "schema": 1,
+  "sha256": "ae90edafd427b1433d921a7c1939b7bc99ab5307582e881dc2caaff48efac052",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hldm_mod_vampireslayer",
+  "name": "Half Life: Death Match - Vampire Slayer",
+  "schema": 1,
+  "sha256": "94c1c5b35eae469aed51d543db9c862b49d6d0c2b8494db450f478fd45ace77b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hldm_source",
+  "name": "Half-Life Deathmatch: Source",
+  "schema": 1,
+  "sha256": "e63e3584d835caa84871fb686300762f73453034b58c0d0c84bd8b937e75c5ba",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 16,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hltv",
+  "name": "HLTV",
+  "schema": 1,
+  "sha256": "ba84b320c2a569c9d750c939426b93eebb469cbb10137179d0df71b7862f4ac6",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hlwon",
+  "name": "Half-Life: WON2",
+  "schema": 1,
+  "sha256": "af4fe7daf36e00ee025f2c9365aed04d47775e80e8ac120447923bc4a77743df",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 10,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "homefront",
+  "name": "Homefront",
+  "schema": 1,
+  "sha256": "70552637b3cf4db47e88cfe01695cd0ca6b89abc8e0be0900c771e469efb9455",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "humanitz",
+  "name": "HumanitZ",
+  "schema": 1,
+  "sha256": "07e4ef9cefa9fa86f83d87b20ca6c036d9a75033e51daa46c01d18904caffde5",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 7,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 9,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hurtworld",
+  "name": "Hurtworld",
+  "schema": 1,
+  "sha256": "aeb4e9ab3f4d2aa645bd479e6ad7e6b1bc9130996d137e0b3a9ffac56f183630",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 27,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 6,
+    "one_source": 24,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hypercharge",
+  "name": "HYPERCHARGE: Unboxed",
+  "schema": 1,
+  "sha256": "47f1b46bd9d8e864e741e0133c9ec3d1cf58adb3805ed30848236327d1fd6733",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 4,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "hytale",
+  "name": "Hytale",
+  "schema": 1,
+  "sha256": "7bf72b2d54cff540379398a3a952a55edf2863220e4ded64aa547063a14466f0",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 11,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 13,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "icarus",
+  "name": "Icarus",
+  "schema": 1,
+  "sha256": "d1422e2546a53667eb0a1d432fe4f55af649d491037755c82c43df6b5b09c1cd",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 10,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 13,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "il2",
+  "name": "IL-2 Sturmovik",
+  "schema": 1,
+  "sha256": "d3bfc9a7fe1f2435db0a2ce6bbb4b6ae7c40f1e60ca900a6e8c159ff5d617ea5",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 1,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "insurgency",
+  "name": "Insurgency",
+  "schema": 1,
+  "sha256": "06d3aaf0389d9c88e6ec99327f29e44ea25131d32f1e5851b8c0d668677ebe5e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 20,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 9,
+    "one_source": 19,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "insurgencymic",
+  "name": "Insurgency: Modern Infantry Combat",
+  "schema": 1,
+  "sha256": "e649d9e5dc6d94b768bdc930d5770fecd9bf394d53aa6953830270336a14545a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "insurgencysandstorm",
+  "name": "Insurgency: Sandstorm",
+  "schema": 1,
+  "sha256": "90e7532f14e2dd06fa70eb8a4132542829c2fac9db19feb43380f5f9fd45535f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 15,
+   "config_files": 3,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 10,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "iosoccer",
+  "name": "IOSoccer",
+  "schema": 1,
+  "sha256": "e21d0980e8e83bc4fd61f64b43a2308b1812158198bf9080b6108dfc11ba99e7",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 9,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ivmp",
+  "name": "IV Multiplayer",
+  "schema": 1,
+  "sha256": "6cb7dba5f456144cb9ef6979b7d074e9c9fe82539c08b2c74605ec0c2edb3ca2",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "jabronibrawl3",
+  "name": "Jabroni Brawl: Episode 3",
+  "schema": 1,
+  "sha256": "3201f421d055de03368af1538b33532b6e3de911e756155f0b09153c41bbebf4",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 9,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "jcmp",
+  "name": "Just Cause 2 Multiplayer (Windows)",
+  "schema": 1,
+  "sha256": "6ac03cc411365d0aad85580c1e6daf8559447aa977cd40f049e35adf9bd7047a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "jediknight2",
+  "name": "Jedi Knight 2",
+  "schema": 1,
+  "sha256": "d1e078b13f5b456ca3a9cc269a1addc5c3986baff54a6c77de6b33e1e9d87a05",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "jediknightja",
+  "name": "Jedi Knight: Jedi Academy",
+  "schema": 1,
+  "sha256": "1dba0c88f3340be03bb548bd1e6f213c1404eb88ab31ecb0add42209fa56489a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "justcause3mp",
+  "name": "Just Cause 3 Multiplayer",
+  "schema": 1,
+  "sha256": "e11c9f0543e329c862d3b74cfda386fb0c17165a6013a930e6881f668af20219",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "killingfloor",
+  "name": "Killing Floor",
+  "schema": 1,
+  "sha256": "623a86ca9b3833658cfc4b268527bf110dcb70ac50e4b0ec89fb712dfd187469",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 15,
+   "parameters": 6,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 4,
+    "one_source": 19,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "killingfloor2",
+  "name": "Killing Floor 2",
+  "schema": 1,
+  "sha256": "6ae134d30809aa06c84f147b990e446c7a617323dd0d2269834f816d676ad85d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 6,
+   "config_files": 4,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 13,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "left4dead",
+  "name": "Left 4 Dead",
+  "schema": 1,
+  "sha256": "ce557420e496d45736fdc071a77275ae92e84dd580f055ecb50a6e36dd0ea173",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 16,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 7,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "left4dead2",
+  "name": "Left 4 Dead 2",
+  "schema": 1,
+  "sha256": "109d4ca55ee61d14b27189289ea8a37cbccc2c30326e4bf39f82ddb46a37cdb2",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 17,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 7,
+    "one_source": 16,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "lifeisfeudal",
+  "name": "Life is Feudal",
+  "schema": 1,
+  "sha256": "a40fdb8e8d257abdabc87a5ee7dd3e0e44fa4097c1b18f85e9455a85de9f66f1",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "luanti",
+  "name": "Luanti",
+  "schema": 1,
+  "sha256": "f8d2e8d42baac06983bd707be4ecc5a858d24ce5653a5e01bf477f342e8bda40",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 7,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "mafia2online",
+  "name": "Mafia 2 Online",
+  "schema": 1,
+  "sha256": "e057cf89957b46d4d4f0a17f3808f08865bbd1b2df97c86aed2036c1c722047c",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "mcvietnam",
+  "name": "Military Conflict: Vietnam",
+  "schema": 1,
+  "sha256": "e0a89cd0b1c7c17799c181c806d755984e7e78c03e44f0e331516778c07b66a0",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 20,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 12,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "medievalengineers",
+  "name": "Medieval Engineers",
+  "schema": 1,
+  "sha256": "d116d289074fc9c686e261dba9e01495e4026fa59d1e31b76fa425cbd568be46",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "minecraft",
+  "name": "Minecraft",
+  "schema": 1,
+  "sha256": "0c05089f5a68b27327b3d87dfc6a0ccc99b803acc92a85cc342f269f6b3d6d10",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "minecraft_bedrock",
+  "name": "Minecraft Bedrock",
+  "schema": 1,
+  "sha256": "e6117935b6dfd0334ff6f723e503b0089230a54899cbd1632b9454cf95749970",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 0,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "miscreated",
+  "name": "Miscreated",
+  "schema": 1,
+  "sha256": "6e0cf502255fef6546728ddd553db5890af8800188b2482ba5b61cf5c47cc8f3",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 7,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "mohaa",
+  "name": "Medal Of Honor: Allied Assault (Windows)",
+  "schema": 1,
+  "sha256": "db4a2a6c92ac6902aabc9944ebe0c18f2c6d91657b12933a4cb5cc72332eaa1d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "mohbr",
+  "name": "Medal Of Honor: Breakthrough (Windows)",
+  "schema": 1,
+  "sha256": "26365e8f4593b17025ea53fdb8c0319ea97ec03528963fc14222fcb8243db057",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "mohsp",
+  "name": "Medal Of Honor: Spearhead (Windows)",
+  "schema": 1,
+  "sha256": "28ec2d106ea154f07ba9000ebf0c465bd95f126001abb4611ca35cdf81d15c67",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "mohspdemo",
+  "name": "Medal Of Honor: Spearhead Demo Server (Windows)",
+  "schema": 1,
+  "sha256": "b2b2ebeea6fd75962dd78d87cf19ee126abd730735108aebdc5cd5ca9d5f0e86",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "mordhau",
+  "name": "Mordhau",
+  "schema": 1,
+  "sha256": "c8eedcc7eefc5c15419b102685f18de9656ccafda93117092bb74b2097bf654a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 8,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 8,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "mount-and-blade_warband",
+  "name": "Mount and Blade Warband",
+  "schema": 1,
+  "sha256": "4150f73007efc1adb9ffbeec93cfee7268da8062723ca5c7e34a6eaa55f87a35",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 3,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "multitheftauto",
+  "name": "Multi Theft Auto",
+  "schema": 1,
+  "sha256": "269313d75675c1ab04dfb15420ef6e086ce2e56673441970b06968a00b954d0b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 0,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "murmur",
+  "name": "Murmur [Mumble server]",
+  "schema": 1,
+  "sha256": "b85206ec63e9c61a888a78a65713269fe879e43aad65f618fa22b68064a1f036",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "natural_selection_2",
+  "name": "Natural Selection 2",
+  "schema": 1,
+  "sha256": "e6f62a123769304de8b2e09f967e5bb64038e8376d7e2fae9e13faaf894c74b8",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 26,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 7,
+    "one_source": 27,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "necesse",
+  "name": "Necesse",
+  "schema": 1,
+  "sha256": "a96c07df8e8d03d7c5431427d324728d8895e86677b6f95890ab179dd631c286",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 8,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "nexuiz",
+  "name": "Nexuiz",
+  "schema": 1,
+  "sha256": "5a0bc60a843faabfea7b7a1d5613a4419b2e066e41b9bdabcbd8025ec8ea0de8",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 1,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "nexuiz_32",
+  "name": "Nexuiz",
+  "schema": 1,
+  "sha256": "99c3d33e215adab86f15e57cb833ad5a1ba864015aaa4ccc2f17005fcfa76d6a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 1,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "nmrih",
+  "name": "No More Room In Hell",
+  "schema": 1,
+  "sha256": "4f1f8b11f4b2453772d8e3dfb75fa7510d0cf6c5acb1ec09c6c2c347042c7ec8",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 17,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ns2combat",
+  "name": "NS2: Combat",
+  "schema": 1,
+  "sha256": "ab3594c8ad307627c2c3194892f3d3049a9e8f1173c293599ad052d696d328c0",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 12,
+   "config_files": 0,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 15,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "nuclear_dawn",
+  "name": "Nuclear Dawn",
+  "schema": 1,
+  "sha256": "618861003f8984680d64bab49382568fbe639de250d04ccdec30d384aa4cae2a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 16,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ootow",
+  "name": "Outlaws of the Old West",
+  "schema": 1,
+  "sha256": "776bdd4b20a87cb120422c30dae1b1e7a6e057524cf8adb811b21763ac7df978",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "openra_ra",
+  "name": "OpenRA: Red Alert",
+  "schema": 1,
+  "sha256": "e2fcf4bace3c1485de96ce686042adc425ade8efc14e2c97631f8f0e43a7bb79",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 2,
+   "config_files": 0,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 4,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "openttd",
+  "name": "OpenTTD",
+  "schema": 1,
+  "sha256": "d18fbab9981d5d26dc5f05c37e41f8d2569d2902f27350e9dd3f178af818b15f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 4,
+   "config_files": 3,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 9,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "palworld",
+  "name": "Palworld",
+  "schema": 1,
+  "sha256": "e4198274d8227761cc80d838f72531019ed10ff405f42a6dba8f2669560c0142",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 7,
+   "parameters": 10,
+   "config_files": 6,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 19,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "papermc",
+  "name": "PaperMC (Minecraft)",
+  "schema": 1,
+  "sha256": "7aa3b202e1367be790bdfb20290e91be95263f7a24f6d31cdaa29a480f80da6d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "pavlov",
+  "name": "Pavlov VR",
+  "schema": 1,
+  "sha256": "2c35426dd141ab712bee90405bb39652a2e0309bf44e9fed3b96d86c06209913",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 6,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "pixark",
+  "name": "PixARK",
+  "schema": 1,
+  "sha256": "3d20bc2fa67d96dcbb87f55c79d81015ec908c343153e32d4d98397490a6d228",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 17,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 21,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "projectcars",
+  "name": "Project CARS",
+  "schema": 1,
+  "sha256": "e54786840a922665c2b82995a4d9258a96486b7ec930d3318b8dc0afcbc64724",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 7,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "projectcars2",
+  "name": "Project CARS 2",
+  "schema": 1,
+  "sha256": "e2aec2e3ee1b9e086d1155f188f21e0c3fb3e77540bd7ce2e280d89226068b49",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "projectzomboid",
+  "name": "Project Zomboid",
+  "schema": 1,
+  "sha256": "f6162003f64b7d08790b018e55eeb1314285515c1360467c38b6bb8427462a66",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 16,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 23,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "pvkii",
+  "name": "Pirates, Vikings and Knights II",
+  "schema": 1,
+  "sha256": "b7f94dc509377d45a8b66166a6d4afc754422f31c937c296bbd396c81a481059",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 9,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "quake2",
+  "name": "Quake 2",
+  "schema": 1,
+  "sha256": "ea72ae378be51518c02faca05bd225a8f950c7727af7d9c18beac8b634fc7cf9",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "quake3",
+  "name": "Quake 3",
+  "schema": 1,
+  "sha256": "e24931ec91df2bdf4e67ffe6059d9b0b0ebdaf3087be47ddd8e1bd1da12e6df9",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 5,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 4,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "quake4",
+  "name": "Quake 4",
+  "schema": 1,
+  "sha256": "08fe3daaf35baa2f1e243f76254d3fda2a6bbbb87f339ddc6adac75c8c973403",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 3,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "quakelive",
+  "name": "Quake Live",
+  "schema": 1,
+  "sha256": "9ca480c7f9a13b3927613a9987edae56623ca279e11be27fff47def374b1b0f4",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 7,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "quakeworld",
+  "name": "QuakeWorld",
+  "schema": 1,
+  "sha256": "ce9ea3f0f5c98fbea11ba695c4deb31f96cabd3e31bcae9f3c0f3cf1a1b7bea0",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "redorchestra",
+  "name": "Red Orchestra: Ostfront 41-45",
+  "schema": 1,
+  "sha256": "696efe82edcf4dd3fb96ccf4c347338f9d3aa93a17562164b8f07c2c0615af49",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 8,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "redorchestra2",
+  "name": "Red Orchestra 2",
+  "schema": 1,
+  "sha256": "67628a151fa2f989a82d9554cb1403067019b418f0f9c0d222b6b1c33802ae0f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 7,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "reignofkings",
+  "name": "Reign of Kings",
+  "schema": 1,
+  "sha256": "3df3ae65ffc673160ebb2e988a5ec115dcdb66e73fdb133714f60248484a5792",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 4,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ricochet",
+  "name": "Ricochet",
+  "schema": 1,
+  "sha256": "b8018385269cab023bb4f33585bea00cf5d89549e67470402ccfe967adfbd468",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 15,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 16,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "risingstrorm2",
+  "name": "Rising Storm 2: Vietnam",
+  "schema": 1,
+  "sha256": "c1bced224ceb0cf19db00e7425597e438b75ee7de518cedf7ce42e65626f4347",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 8,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "risingworld",
+  "name": "Rising World",
+  "schema": 1,
+  "sha256": "63beec02a944265f9fee7081482ca8e39b7bddce1fbb170408b387c28aa63296",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 7,
+   "parameters": 5,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ror",
+  "name": "Rigs of Rods",
+  "schema": 1,
+  "sha256": "227acbd35d5442aa6142dc5c1d010ba663bc5b762fc031cae5e4f0e9383e4728",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "rs_dragonwilds",
+  "name": "RuneScape: Dragonwilds",
+  "schema": 1,
+  "sha256": "f06147d240c247eec7ee3f4012051af2c41f758e1442f8d30c1f42c96e89daef",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 6,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "runningwithrifles",
+  "name": "Running With Rifles",
+  "schema": 1,
+  "sha256": "f7e3e576ab60928cb38536834175ae2455e0cd97f3a1913522f3da0a74e0ef59",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 4,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "rust",
+  "name": "Rust",
+  "schema": 1,
+  "sha256": "ad29e5bcd8b77fa2652fb2e91e3aa3575ba1161805304afc29d2acd4059943eb",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 22,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 27,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "sanandreasmp",
+  "name": "San Andreas Multiplayer",
+  "schema": 1,
+  "sha256": "3dcb70a5cd3e30db38fbd9e57f0064ebbf44070e512b47cc14e9f6fee0cec859",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 0,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 3,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "satisfactory",
+  "name": "Satisfactory",
+  "schema": 1,
+  "sha256": "f191dc353419dfca7b57e08d4f103d8e531d4fc2cf521c6f0219845a52a6dd60",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 21,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 21,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "scpsl",
+  "name": "SCP: Secret Laboratory",
+  "schema": 1,
+  "sha256": "9c08a3a0cabb1b177662bff2a64126b6891c33557f548baad3c97ca142cb190b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 7,
+   "config_files": 4,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 13,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "serious_sam_hd_TFE",
+  "name": "Serious Sam HD The First Encounter",
+  "schema": 1,
+  "sha256": "265f46359f626cba40e0a68a173e6dc650d5add4afa347e48b8ac0060571d723",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "serious_sam_hd_TSE",
+  "name": "Serious Sam HD The Second Encounter",
+  "schema": 1,
+  "sha256": "2a071f6668e04e1bf085d69c3e78731009839e28073036187af122f13403c7f7",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "shootmania_storm",
+  "name": "ShootMania Storm",
+  "schema": 1,
+  "sha256": "bc9aa63a78441965984f7e3a80a1c513ceb78d4966d475a7ee03b02a9bdf3e3a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "shoutcast",
+  "name": "Shoutcast server",
+  "schema": 1,
+  "sha256": "149e0b9d8a73a7f7e5622ffecd0c2240f63211a50676c61bdeb02abd22909851",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "shoutcast_bot",
+  "name": "Shoutcast server Bot",
+  "schema": 1,
+  "sha256": "fa9a9df086aed56391eb90fd12012a4942015fa4347163b281f4033a462d1b1a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "sinusbot",
+  "name": "SinusBot for TS 3 and Discord",
+  "schema": 1,
+  "sha256": "fdfe42e61a4c3d79587377c8c0b15f3d7493eb75822973109f4c0968e7c0fa5a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 3,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "smokin_guns",
+  "name": "Smokin Guns",
+  "schema": 1,
+  "sha256": "85406b04c0445a0b8a1b32b1742779b393b63bffba8abc5687c4e5e0f1ddf8bb",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "sniperelitev2",
+  "name": "Sniper Elite V2",
+  "schema": 1,
+  "sha256": "52f27a7f72934419ce380576e0447be940d08429aced666cf70ed5b41f99196b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "sof2",
+  "name": "Soldier of Fortune 2: Gold Edition",
+  "schema": 1,
+  "sha256": "08053a4069863ca5eadb4a9f72c7482f00d240aa73f1dd3d721b577f18a51755",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "soldat",
+  "name": "Soldat",
+  "schema": 1,
+  "sha256": "fc59ba081be7d61006b374a1b380fd00e58c3c7387c11959c68a6f4c9f165420",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 7,
+   "parameters": 6,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "sonsoftheforest",
+  "name": "Sons Of The Forest",
+  "schema": 1,
+  "sha256": "db0b45e8a84d0e538acfcedb2a378fd0153b50da1ffa4e409e01dd970d3b8377",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 6,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "soulmask",
+  "name": "Soulmask",
+  "schema": 1,
+  "sha256": "bb176a8e6a15f5f972da106762dd04ebb2095450b5a4841999a2f4c0b4c9c373",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 27,
+   "config_files": 0,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 22,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "space_engineers",
+  "name": "Space Engineers",
+  "schema": 1,
+  "sha256": "7fa87584c69e373f4ff927aac937ea6cf9d37b1d4be167934c80eab12dcf3f82",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 3,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "spigotmc",
+  "name": "Spigot Server",
+  "schema": 1,
+  "sha256": "79367c4d06471c875f2943af3b6da47452a3d5a7d1e75d8dc25dd9aba282b270",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "spunkybot",
+  "name": "SpunkyBot",
+  "schema": 1,
+  "sha256": "583b06286313348177af1584711c17da9422a50e4677b473fb880f2ee8662d55",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "squad",
+  "name": "Squad",
+  "schema": 1,
+  "sha256": "495f2293114841f041c1159a11d84836d6adc36815474f23ead7b41a93191f3f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 6,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 4,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "squad44",
+  "name": "Squad 44",
+  "schema": 1,
+  "sha256": "79f6f4e0011dea330ab4e10d764c6e3814fafc2012c0571ed8e733b5c4e3dcb1",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 5,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "starbound",
+  "name": "Starbound",
+  "schema": 1,
+  "sha256": "ed0ed6442de0a9e12f8d4d9e2acc2faeb27b811be97c0c7d7b5f5f524cb380d3",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 0,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "stationeers",
+  "name": "Stationeers",
+  "schema": 1,
+  "sha256": "3caab9896399a0ff2c1b24bc8f6ba107039586ea2d456c441341710cfd9e8c0f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 15,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 21,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "stickybots",
+  "name": "StickyBots",
+  "schema": 1,
+  "sha256": "1a0bec8c421b581c89b3c209a9d2199b3109c8a0dd1cd3d37c52b375253883ee",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 5,
+   "config_files": 0,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "stormworks",
+  "name": "Stormworks: Build and Rescue",
+  "schema": 1,
+  "sha256": "6f518fc36742714d991463a8823a7a819b2603037100d94a9ce98ff9ce03393b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "survivethenights",
+  "name": "Survive the Nights",
+  "schema": 1,
+  "sha256": "5bf6996a5b39b4ddaee142e7804e8847f9cefc9a4805910bb91e0ed5aebc0e98",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 11,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "svencoop",
+  "name": "Sven Co-op",
+  "schema": 1,
+  "sha256": "1d4d650c4dbb97280c9c3f29642c095449e351b42ae2dd43e30a438caa8e4b53",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 16,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 16,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "teamspeak2",
+  "name": "TeamSpeak 2",
+  "schema": 1,
+  "sha256": "8b4c2da9e91ed47dd8a9106daca7095753a5fcdb14133e7ee58a1366898bbd7c",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "teamspeak3",
+  "name": "TeamSpeak 3",
+  "schema": 1,
+  "sha256": "e7b801e2261eb3b09edfa7683f0c2ac26f46f09beffc1e81720246abe597d7f3",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 14,
+   "parameters": 1,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 16,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "teeworlds",
+  "name": "Teeworlds",
+  "schema": 1,
+  "sha256": "13eed46dcc335b7dbd3fea2c00c9536e591aa4fd5089fda7e37a79988be9de27",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 1,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 1,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "terraria",
+  "name": "Terraria",
+  "schema": 1,
+  "sha256": "350cf48e6acc274ffdfa0655d01571209b1ded5f5588daa894016105eeaaa155",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 10,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 14,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "tf2",
+  "name": "Team Fortress 2",
+  "schema": 1,
+  "sha256": "d3fddb59cc1f754766c0af8d715d9870501f5ff6bd553144312db2b610632f02",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 18,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 12,
+    "one_source": 13,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "tf2classified",
+  "name": "Team Fortress 2 Classified",
+  "schema": 1,
+  "sha256": "ccdc2cbfaf30ac8046b67e3500739a09affb2c3b9edfa7f5ce3812a5bb9480a4",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 18,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 13,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "tfc",
+  "name": "Team Fortress Classic",
+  "schema": 1,
+  "sha256": "af7e9a7fb6aa81801355b7c65958e48e4aa28297bf2095011f6c3668e9e18a6e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 15,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 16,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "theforest",
+  "name": "The Forest",
+  "schema": 1,
+  "sha256": "dfdd18458160954b7237342b3c8fe9c89c94a6f3ece8679eeb5781f878877437",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 5,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "thefront",
+  "name": "The Front",
+  "schema": 1,
+  "sha256": "388cd83361339a6e36779e4e845740e502bfa1033e1495d856106ee77f9ee3e0",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 43,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 23,
+    "one_source": 26,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "theisle",
+  "name": "The Isle",
+  "schema": 1,
+  "sha256": "3e5c5f73311cf6bf923371a046da47e3bede2696b8a2e25731f5be7540ee378b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 4,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "towerunite",
+  "name": "Tower Unite",
+  "schema": 1,
+  "sha256": "54daa4247391e6e727c516c3a511938e20f3111ecf1cf73bbb11c36cd6a1c30d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 9,
+   "config_files": 3,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 13,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "trackmanianations",
+  "name": "TrackMania Nations",
+  "schema": 1,
+  "sha256": "f5e0f658c00b383c38190cf395fcc9f7d245c5a974b9cb96bd9c935bdd77a921",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "trackmanianf",
+  "name": "TrackMania Nations Forever",
+  "schema": 1,
+  "sha256": "00674a351390bf3b6fa93b91d267469888eb4082bf34fa27102ce996290d765e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "unreal_tournament",
+  "name": "Unreal Tournament",
+  "schema": 1,
+  "sha256": "c8eb3f1688bcdb344edd383c0112f3e3301f89a14c3026194672b8bb6c43ac81",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 2,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 4,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "unturned",
+  "name": "Unturned",
+  "schema": 1,
+  "sha256": "dd78c90f524c3e8851c57ce46bf36706b4af666c8dfcdee718c46a11794df692",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 5,
+   "parameters": 12,
+   "config_files": 5,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 4,
+    "one_source": 18,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "urban_terror_4",
+  "name": "Urban Terror 4",
+  "schema": 1,
+  "sha256": "046f031955c912f9e94fb21ed16548d8ecf3fc4620505eeb11e29b5ce2623a99",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 3,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 5,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ut2004",
+  "name": "Unreal Tournament 2004",
+  "schema": 1,
+  "sha256": "19630834bc8a231a0b9a28254a207740549b0bbbcdc58af1453a6f0715ffe057",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 8,
+   "parameters": 4,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 5,
+    "one_source": 8,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ut3",
+  "name": "Unreal Tournament 3",
+  "schema": 1,
+  "sha256": "4dc54068ca5d7fb9fb6e824af5edc28cf52a8f0b7fb5482e9204c6ef76d52342",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 9,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ut4",
+  "name": "Unreal Tournament (UT4 pre-alpha)",
+  "schema": 1,
+  "sha256": "de5d1aee1fbd4134032102add124e39b67c4a786f5cd798a0197c4ab7d6f4c5b",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "valheim",
+  "name": "Valheim",
+  "schema": 1,
+  "sha256": "c008bd73567dc81035e48fe44496967dfd688e97841fd37b7aac0c8412379265",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 17,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 13,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "vbox",
+  "name": "VirtualBox",
+  "schema": 1,
+  "sha256": "c6fd99b6ad1e4e4156f888131d80cc7d2f75790b9abed0874a6d28c4ad85556d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "velocity",
+  "name": "Velocity Proxy (Minecraft)",
+  "schema": 1,
+  "sha256": "afd7b863720c077addf6f83c306f100a60f7ff8559b088b754259a8e241c0253",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 1,
+   "parameters": 0,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 3,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "ventrilo",
+  "name": "Ventrilo",
+  "schema": 1,
+  "sha256": "6e27c1cc909d8b9f66ca37b98efb61de1e764808b9a966c1fe1b53d1f3fb340e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "vicecitymp",
+  "name": "Vice City Multiplayer",
+  "schema": 1,
+  "sha256": "77351069914716a5f16b84d8869eff7164b29aba04d000eeac58fc2d7cf44b80",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "vintagestory",
+  "name": "Vintage Story",
+  "schema": 1,
+  "sha256": "3174bda71661b452342c500ce1feb99d95516eefe9c02ed124535ec18065730a",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 3,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "vrising",
+  "name": "V Rising",
+  "schema": 1,
+  "sha256": "5ad247b36bdabe6cebdaca2e1f2074ea377bd2719ad7d2a76d8264b03f0dd607",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 6,
+   "parameters": 7,
+   "config_files": 4,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 17,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "warfork",
+  "name": "Warfork",
+  "schema": 1,
+  "sha256": "e1c64836d08c2f6a424a2cd95f03245d7d481d0802b9ece45991220351f172b5",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 5,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 3,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 10,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "warsow",
+  "name": "Warsow",
+  "schema": 1,
+  "sha256": "5760e50e22343f0bb59bf9560141385776ecab9470498d272ae3c6f3b7a82658",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 2,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 2,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "waterfall",
+  "name": "Waterfall Proxy (Minecraft)",
+  "schema": 1,
+  "sha256": "bf638461698d7fb4af98c49762d6b2027e64c72b71cef981e6f729d69279396d",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 1,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "windev_proof_listener",
+  "name": "WinDev Proof Listener (test only)",
+  "schema": 1,
+  "sha256": "c2eb08eb9aeb209b3175e983fed6f683a1ece774b7f113044747095499e46617",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 0,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "wolfet",
+  "name": "Wolfenstein: Enemy Territory",
+  "schema": 1,
+  "sha256": "dd21439d172d8d6a838b025d364d75b56e22d2173fb5e6e927c0bb20743ff0d7",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 8,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 3,
+    "one_source": 11,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "wolfrtcw_1.4",
+  "name": "Wolfenstein: Return To Castle Wolfenstein 1.4",
+  "schema": 1,
+  "sha256": "86982154e558cb476a9051dda3d021b6c43e14bdf0ee5726a754229f4d7101b4",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 0,
+   "parameters": 0,
+   "config_files": 0,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 1,
+   "verified": {
+    "tested": 0,
+    "two_sources": 0,
+    "one_source": 0,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "wreckfest",
+  "name": "Wreckfest",
+  "schema": 1,
+  "sha256": "0401431489cc6f4b5730f2259504dfeb95d4a457c4fa46af45ea258c41ef3e46",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 3,
+   "parameters": 4,
+   "config_files": 1,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 2,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 6,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "wurmu",
+  "name": "Wurm Unlimited",
+  "schema": 1,
+  "sha256": "e9d7f50830246293db7a20aa4aa4364fd0010f581bd8941fc4294443366f514e",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 14,
+   "config_files": 2,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 19,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "xonotic",
+  "name": "Xonotic",
+  "schema": 1,
+  "sha256": "bff9ea66b99828389f037a8ae3675cb529dc6a152c6f94de4d3e9d7abb4146ea",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 3,
+   "config_files": 2,
+   "logs": 0,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 2,
+    "one_source": 7,
+    "unverified": 0
+   }
+  }
+ },
+ {
+  "game_key": "zps",
+  "name": "Zombie Panic! Source",
+  "schema": 1,
+  "sha256": "2dcdf394e4799947fbc871d0f15a43c89acba9d17573352524f7b2fcb483d29f",
+  "updated": "2026-12-04",
+  "coverage": {
+   "ports": 4,
+   "parameters": 17,
+   "config_files": 1,
+   "logs": 1,
+   "players": 0,
+   "admin": 0,
+   "known_problems": 0,
+   "scripting": 0,
+   "sources": 4,
+   "verified": {
+    "tested": 0,
+    "two_sources": 11,
+    "one_source": 12,
+    "unverified": 0
+   }
+  }
+ }
+]

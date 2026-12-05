@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "game_key": "sof2",
+ "name": "Soldier of Fortune 2: Gold Edition",
+ "panel_configs": [
+  "sof2.xml"
+ ],
+ "aliases": [],
+ "engine": "idtech3",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 20100,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter net_port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sof2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 20100,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sof2",
+    "gamedig-sof2"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set sv_punkbuster",
+   "default": "sv_punkbuster",
+   "sources": [
+    "linuxgsm-sof2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec sof2server.cfg",
+   "default": "sof2server.cfg",
+   "sources": [
+    "linuxgsm-sof2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map mp_shop",
+   "default": "mp_shop",
+   "sources": [
+    "linuxgsm-sof2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "base/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-sof2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-sof2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-sof2",
+   "title": "LinuxGSM sof2server default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/sof2server/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-sof2",
+   "title": "GameQ protocol class Sof2.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Sof2.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-sof2",
+   "title": "node-gamedig lib/games.js entry sof2",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "sof2",
+  "lgsl_type": "",
+  "gamedig_id": "sof2",
+  "query_protocol": "quake3",
+  "default_query_port": 20100,
+  "query_offset": 0,
+  "seen": {
+   "gameq-sof2": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "quake3"
+   },
+   "gamedig-sof2": {
+    "game_port": null,
+    "query_port": 20100,
+    "offset": null,
+    "protocol": "quake3"
+   }
+  },
+  "sources": [
+   "gameq-sof2",
+   "gamedig-sof2"
+  ],
+  "verified": "one_source"
+ }
+}

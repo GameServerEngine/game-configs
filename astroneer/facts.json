@@ -1,0 +1,173 @@
+{
+ "schema": 1,
+ "game_key": "astroneer",
+ "name": "ASTRONEER",
+ "panel_configs": [
+  "astroneer.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 728470,
+  "client_app_id": 361420
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 1234,
+   "protocol": "tcp",
+   "purpose": "Console Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for raw TCP socket RCON traffic",
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "Port",
+   "meaning": "",
+   "example": "Port=",
+   "default": "",
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-c",
+   "meaning": "",
+   "example": "-c \"if [[ -x /usr/bin/wine ]]; then exec /usr/bin/wine \\\"",
+   "default": "\"if [[ -x /usr/bin/wine ]]; then exec /usr/bin/wine \\\"",
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-x",
+   "meaning": "",
+   "example": "-x \\\".proton/proton\\\"",
+   "default": "\\\".proton/proton\\\"",
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Astro/Saved/Config/WindowsServer/AstroServerSettings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Astro/Saved/Config/WindowsServer/GameUserSettings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Astro/Saved/Config/WindowsServer/Engine.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-astroneer"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-astroneer",
+   "title": "CubeCoders AMP template astroneer",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/astroneer.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

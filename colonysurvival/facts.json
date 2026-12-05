@@ -1,0 +1,370 @@
+{
+ "schema": 1,
+ "game_key": "colonysurvival",
+ "name": "Colony Survival",
+ "panel_configs": [
+  "colonysurvival.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 748090,
+  "client_app_id": 366090
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-col"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-col"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Steam",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-col"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27004,
+   "protocol": "tcp+udp",
+   "purpose": "Game and RCON Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for main game and RCON traffic",
+   "sources": [
+    "amp-colony-survival",
+    "gamedig-colonysurvival"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27005,
+   "protocol": "tcp",
+   "purpose": "Steam Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for Steam traffic",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27004,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-colonysurvival"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "linuxgsm-col",
+    "amp-colony-survival"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-nographics",
+   "meaning": "",
+   "example": "-nographics",
+   "default": "",
+   "sources": [
+    "linuxgsm-col",
+    "amp-colony-survival"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+server.config",
+   "meaning": "",
+   "example": "+server.config /gamedata/settings/colserver.json",
+   "default": "/gamedata/settings/colserver.json",
+   "sources": [
+    "linuxgsm-col"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.gameport",
+   "meaning": "",
+   "example": "+server.gameport",
+   "default": "",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.steamport",
+   "meaning": "",
+   "example": "+server.steamport",
+   "default": "",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.ip",
+   "meaning": "",
+   "example": "+server.ip",
+   "default": "",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a ./colonyserver.x86_64",
+   "default": "./colonyserver.x86_64",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.world \"",
+   "meaning": "Sets the name of the world to load or create",
+   "example": "",
+   "default": "World",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.name \"",
+   "meaning": "Sets the name of the server that will appear in the server browser",
+   "example": "",
+   "default": "AMP Powered Colony Survival Server",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.networktype \"",
+   "meaning": "Sets the connection mode for the server",
+   "example": "",
+   "default": "SteamOnline",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.password \"",
+   "meaning": "Sets the password required for players to join the server. Default is no password",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.rconpassword \"",
+   "meaning": "Sets the password required to connect to the server's RCON. Default is no password (RCON not enabled)",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.maxplayers \"",
+   "meaning": "Sets the maximum number of players that may connect to the server at one time",
+   "example": "",
+   "default": "10",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.usevac \"",
+   "meaning": "If set, Valve Anti-Cheat (VAC) will be enabled on the server",
+   "example": "",
+   "default": "false",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.seed \"",
+   "meaning": "Sets the seed for generating a new world. Default is a random seed",
+   "example": "",
+   "default": "{{randomdigits(8)}}",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.daydifficulty \"",
+   "meaning": "Sets the day difficulty level for monsters when generating a new world",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.nightdifficulty \"",
+   "meaning": "Sets the night difficulty level for monsters when generating a new world",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-colony-survival"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "gamedata/settings/colserver.json",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-col"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "gamedata/logs/server",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-col"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-col",
+   "title": "LinuxGSM colserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/colserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-colony-survival",
+   "title": "CubeCoders AMP template colony-survival",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/colony-survival.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-source",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-colonysurvival",
+   "title": "node-gamedig lib/games.js entry colonysurvival",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "source",
+  "gamedig_id": "colonysurvival",
+  "query_protocol": "valve",
+  "default_query_port": 27004,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-colonysurvival": {
+    "game_port": 27004,
+    "query_port": 27004,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-source",
+   "gamedig-colonysurvival"
+  ],
+  "verified": "two_sources"
+ }
+}

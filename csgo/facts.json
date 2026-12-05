@@ -1,0 +1,475 @@
+{
+ "schema": 1,
+ "game_key": "csgo",
+ "name": "Counter Strike Global Offensive",
+ "panel_configs": [
+  "csgo.xml"
+ ],
+ "aliases": [],
+ "engine": "source",
+ "steam": {
+  "server_app_id": 740,
+  "client_app_id": 4465480
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go",
+    "gamedig-csgo"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27020,
+   "protocol": "udp",
+   "purpose": "SourceTV",
+   "offset_from_game_port": 5,
+   "set_by": "start parameter +tv_port",
+   "notes": "Port for SourceTV traffic",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27005,
+   "protocol": "udp",
+   "purpose": "Client",
+   "offset_from_game_port": -10,
+   "set_by": "start parameter +clientport",
+   "notes": "Port for client traffic",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-csgo"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-game",
+   "meaning": "",
+   "example": "-game csgo",
+   "default": "csgo",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-usercon",
+   "meaning": "",
+   "example": "-usercon",
+   "default": "",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-strictportbind",
+   "meaning": "",
+   "example": "-strictportbind",
+   "default": "",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ip",
+   "meaning": "",
+   "example": "-ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+clientport",
+   "meaning": "",
+   "example": "+clientport 27005",
+   "default": "27005",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+tv_port",
+   "meaning": "",
+   "example": "+tv_port 27020",
+   "default": "27020",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+sv_setsteamaccount",
+   "meaning": "Sets the [Steam Game Server Login Token](https://steamcommunity.com/dev/managegameservers) for the server, to allow it to be listed in the server browser. Use app ID 4465480 when generating the token",
+   "example": "+sv_setsteamaccount ",
+   "default": "",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-tickrate",
+   "meaning": "",
+   "example": "-tickrate 64",
+   "default": "64",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map de_mirage",
+   "default": "de_mirage",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+servercfgfile",
+   "meaning": "",
+   "example": "+servercfgfile csgoserver.cfg",
+   "default": "csgoserver.cfg",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-maxplayers_override",
+   "meaning": "",
+   "example": "-maxplayers_override 16",
+   "default": "16",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+mapgroup",
+   "meaning": "",
+   "example": "+mapgroup mg_active",
+   "default": "mg_active",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+game_type",
+   "meaning": "",
+   "example": "+game_type 0",
+   "default": "0",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+game_mode",
+   "meaning": "",
+   "example": "+game_mode 0",
+   "default": "0",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_game_mode_flags",
+   "meaning": "",
+   "example": "+sv_game_mode_flags 0",
+   "default": "0",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+sv_skirmish_id",
+   "meaning": "",
+   "example": "+sv_skirmish_id 0",
+   "default": "0",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+host_workshop_collection",
+   "meaning": "",
+   "example": "+host_workshop_collection ",
+   "default": "",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+workshop_start_map",
+   "meaning": "",
+   "example": "+workshop_start_map ",
+   "default": "",
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-authkey",
+   "meaning": "",
+   "example": "-authkey ",
+   "default": "\"\"",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-nobreakpad",
+   "meaning": "",
+   "example": "-nobreakpad",
+   "default": "",
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-console",
+   "meaning": "",
+   "example": "-console",
+   "default": "",
+   "sources": [
+    "amp-counter-strike-go"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_logfile",
+   "meaning": "",
+   "example": "+sv_logfile 1",
+   "default": "1",
+   "sources": [
+    "amp-counter-strike-go"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec server.cfg",
+   "default": "server.cfg",
+   "sources": [
+    "amp-counter-strike-go"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+log",
+   "meaning": "",
+   "example": "+log on",
+   "default": "on",
+   "sources": [
+    "amp-counter-strike-go"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_pure",
+   "meaning": "Sets whether clients are only allowed to use certain files",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-counter-strike-go"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "csgo/cfg/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-csgo",
+    "amp-counter-strike-go"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "csgo/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-csgo"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-csgo",
+   "title": "LinuxGSM csgoserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/csgoserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-counter-strike-go",
+   "title": "CubeCoders AMP template counter-strike-go",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/counter-strike-go.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-source",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-csgo",
+   "title": "node-gamedig lib/games.js entry csgo",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "source",
+  "gamedig_id": "csgo",
+  "query_protocol": "valve",
+  "default_query_port": 27015,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-csgo": {
+    "game_port": 27015,
+    "query_port": 27015,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-source",
+   "gamedig-csgo"
+  ],
+  "verified": "two_sources"
+ }
+}

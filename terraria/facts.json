@@ -1,0 +1,274 @@
+{
+ "schema": 1,
+ "game_key": "terraria",
+ "name": "Terraria",
+ "panel_configs": [
+  "terraria.xml"
+ ],
+ "aliases": [],
+ "engine": "terraria",
+ "steam": {
+  "server_app_id": 105600,
+  "client_app_id": 105600
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7777,
+   "protocol": "tcp",
+   "purpose": "Main Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "amp-terraria",
+    "gamedig-terrariatshock"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7878,
+   "protocol": "tcp",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 101,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-terrariatshock"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-config",
+   "meaning": "",
+   "example": "-config /terrariaserver.txt",
+   "default": "/terrariaserver.txt",
+   "sources": [
+    "linuxgsm-terraria",
+    "amp-terraria"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-server",
+   "meaning": "",
+   "example": "-server",
+   "default": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-players",
+   "meaning": "",
+   "example": "-players",
+   "default": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port",
+   "default": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-seed",
+   "meaning": "Which world seed to use when generating a new world",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-autocreate",
+   "meaning": "Set the Size of the World",
+   "example": "",
+   "default": "3",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-worldname",
+   "meaning": "How to name the new world if one is generated. Make sure the World name under Terraria Server Settings matches this name if you want to load it in subsequent starts.",
+   "example": "",
+   "default": "world",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-world",
+   "meaning": "Which world to load on boot",
+   "example": "",
+   "default": "Worlds/world.wld",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-disableannouncementbox",
+   "meaning": "Enable/Disable the text announcements Announcement Box makes when pulsed from wire.",
+   "example": "",
+   "default": "-disableannouncementbox",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-announcementboxrange",
+   "meaning": "Sets the announcement box text messaging range in pixels, -1 for serverwide announcements.",
+   "example": "",
+   "default": "-1",
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "serverconfig.txt",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-terraria"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "terrariaserverconfig.txt",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-terraria"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-terraria",
+   "title": "LinuxGSM terrariaserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/terrariaserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-terraria",
+   "title": "CubeCoders AMP template terraria",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/terraria.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-terraria",
+   "title": "GameQ protocol class Terraria.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Terraria.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-terrariatshock",
+   "title": "node-gamedig lib/games.js entry terrariatshock",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "terraria",
+  "lgsl_type": "",
+  "gamedig_id": "terrariatshock",
+  "query_protocol": "tshock",
+  "default_query_port": 7878,
+  "query_offset": 101,
+  "seen": {
+   "gameq-terraria": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 101,
+    "protocol": "tshock"
+   },
+   "gamedig-terrariatshock": {
+    "game_port": 7777,
+    "query_port": 7878,
+    "offset": 101,
+    "protocol": "terraria"
+   }
+  },
+  "sources": [
+   "gameq-terraria",
+   "gamedig-terrariatshock"
+  ],
+  "verified": "two_sources"
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "schema": 1,
+ "game_key": "assettocorsa",
+ "name": "Assetto Corsa",
+ "panel_configs": [
+  "assettocorsa.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 302550,
+  "client_app_id": 244210
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ac"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ac"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "HTTP",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ac"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9600,
+   "protocol": "tcp+udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-assetto-corsa"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9601,
+   "protocol": "tcp",
+   "purpose": "HTTP Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for lobby info",
+   "sources": [
+    "amp-assetto-corsa"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9610,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-assettocorsa"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9610,
+   "protocol": "udp",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-assettocorsa"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-c",
+   "meaning": "",
+   "example": "-c /cfg/acserver.cfg",
+   "default": "/cfg/acserver.cfg",
+   "sources": [
+    "linuxgsm-ac"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "cfg/server_cfg.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-ac",
+    "amp-assetto-corsa"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-ac"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ac",
+   "title": "LinuxGSM acserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/acserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-assetto-corsa",
+   "title": "CubeCoders AMP template assetto-corsa",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/assetto-corsa.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-assettocorsa",
+   "title": "node-gamedig lib/games.js entry assettocorsa",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "assettocorsa",
+  "query_protocol": "source",
+  "default_query_port": 9610,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-assettocorsa": {
+    "game_port": 9610,
+    "query_port": 9610,
+    "offset": 0,
+    "protocol": "assettocorsa"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-assettocorsa"
+  ],
+  "verified": "two_sources"
+ }
+}

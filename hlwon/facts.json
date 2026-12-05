@@ -1,0 +1,225 @@
+{
+ "schema": 1,
+ "game_key": "hlwon",
+ "name": "Half-Life: WON2",
+ "panel_configs": [
+  "hlwon.xml"
+ ],
+ "aliases": [],
+ "engine": "goldsrc",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "port",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27005,
+   "protocol": "unknown",
+   "purpose": "clientport",
+   "offset_from_game_port": -10,
+   "set_by": "start parameter +clientport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-game",
+   "meaning": "",
+   "example": "-game valve",
+   "default": "valve",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-binary",
+   "meaning": "",
+   "example": "-binary ./hlds_i686",
+   "default": "./hlds_i686",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-noipx",
+   "meaning": "",
+   "example": "-noipx",
+   "default": "",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-insecure",
+   "meaning": "",
+   "example": "-insecure",
+   "default": "",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+ip",
+   "meaning": "",
+   "example": "+ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+clientport",
+   "meaning": "",
+   "example": "+clientport 27005",
+   "default": "27005",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map crossfire",
+   "default": "crossfire",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+servercfgfile",
+   "meaning": "",
+   "example": "+servercfgfile hlwonserver.cfg",
+   "default": "hlwonserver.cfg",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-maxplayers",
+   "meaning": "",
+   "example": "-maxplayers 16",
+   "default": "16",
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "valve/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "valve/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-hlwon"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-hlwon",
+   "title": "LinuxGSM hlwonserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/hlwonserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-halflifewon",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "halflifewon",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-halflifewon": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-halflifewon"
+  ],
+  "verified": "one_source"
+ }
+}

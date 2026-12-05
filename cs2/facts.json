@@ -1,0 +1,396 @@
+{
+ "schema": 1,
+ "game_key": "cs2",
+ "name": "Counter-Strike 2",
+ "panel_configs": [
+  "cs2.xml"
+ ],
+ "aliases": [],
+ "engine": "source2",
+ "steam": {
+  "server_app_id": 730,
+  "client_app_id": 730
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "linuxgsm-cs2",
+    "amp-counter-strike2",
+    "gamedig-counterstrike2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-cs2",
+    "gamedig-counterstrike2"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-dedicated",
+   "meaning": "",
+   "example": "-dedicated",
+   "default": "",
+   "sources": [
+    "linuxgsm-cs2",
+    "amp-counter-strike2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-ip",
+   "meaning": "",
+   "example": "-ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-cs2",
+    "amp-counter-strike2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-cs2",
+    "amp-counter-strike2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-maxplayers",
+   "meaning": "",
+   "example": "-maxplayers 16",
+   "default": "16",
+   "sources": [
+    "linuxgsm-cs2",
+    "amp-counter-strike2"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-authkey",
+   "meaning": "",
+   "example": "-authkey ",
+   "default": "",
+   "sources": [
+    "linuxgsm-cs2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec cs2server.cfg",
+   "default": "cs2server.cfg",
+   "sources": [
+    "linuxgsm-cs2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_setsteamaccount",
+   "meaning": "",
+   "example": "+sv_setsteamaccount ",
+   "default": "",
+   "sources": [
+    "linuxgsm-cs2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-usercon",
+   "meaning": "",
+   "example": "-usercon",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-serverlogging",
+   "meaning": "",
+   "example": "-serverlogging",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nobreakpad",
+   "meaning": "",
+   "example": "-nobreakpad",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_logfile",
+   "meaning": "",
+   "example": "+sv_logfile 1",
+   "default": "1",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+rcon_password",
+   "meaning": "",
+   "example": "+rcon_password \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+hostname \"",
+   "meaning": "Sets the name of the server that appears in the server list",
+   "example": "",
+   "default": "AMP Powered Counter-Strike 2 Server",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_tags \"",
+   "meaning": "Comma-separated list of server tags that give additional information about the server in the server browser",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_lan \"",
+   "meaning": "If enabled, the server will operate as a LAN server: no heartbeat, no authentication, and no non-class C addresses",
+   "example": "",
+   "default": "false",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_setsteamaccount \"",
+   "meaning": "Sets the [Steam Game Server Login Token](https://steamcommunity.com/dev/managegameservers) for the server, to allow it to be listed in the server browser. Use app ID 730 when generating the token",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_password \"",
+   "meaning": "Sets the password required to connect to the server. Default is no password",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map \"",
+   "meaning": "Sets the map to start the server with. If \"Custom\" is selected, Custom Initial Map must also be specified",
+   "example": "",
+   "default": "de_dust2",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+mapgroup \"",
+   "meaning": "Sets the map group to load to enable map rotation. The map group must be defined in 'game/csgo/gamemodes_server.txt'. See [example](https://github.com/kus/cs2-modded-server/blob/master/game/csgo/gamemodes_server.txt). Alternatively specify a Workshop Collection ID which includes the maps required for rotation, and use a plugin to load them",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+host_workshop_map \"",
+   "meaning": "Sets the ID of a [Steam workshop map](https://steamcommunity.com/workshop/browse/?appid=730&browsesort=trend&section=readytouseitems) to download and load on the server. This will override the Initial Map setting (however the Initial Map setting must still be set to a valid map for the server to start)",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+host_workshop_collection \"",
+   "meaning": "Sets the ID of a [Steam workshop collection](https://steamcommunity.com/workshop/browse/?appid=730&browsesort=trend&section=collections) to download and load on the server. After starting the server on a valid Initial Map, switch to a collection map manually by using the command 'ds_workshop_changelevel', or automatically by using a plugin. List the collection maps with 'ds_workshop_listmaps'",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_workshop_allow_other_maps \"",
+   "meaning": "If set, and when the server is hosting a workshop collection, players will be able to play another workshop map on the server when it is empty and then rotate their map cycle into the server collection",
+   "example": "",
+   "default": "false",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_pure \"",
+   "meaning": "Sets whether clients are only allowed to use certain files",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_cheats \"",
+   "meaning": "If set, cheat convars will be allowed to be used on the server",
+   "example": "",
+   "default": "false",
+   "sources": [
+    "amp-counter-strike2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "game/csgo/cfg/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-cs2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "game/csgo/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-cs2"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-cs2",
+   "title": "LinuxGSM cs2server default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/cs2server/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-counter-strike2",
+   "title": "CubeCoders AMP template counter-strike2",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/counter-strike2.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-source",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-counterstrike2",
+   "title": "node-gamedig lib/games.js entry counterstrike2",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "source",
+  "gamedig_id": "counterstrike2",
+  "query_protocol": "valve",
+  "default_query_port": 27015,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-counterstrike2": {
+    "game_port": 27015,
+    "query_port": 27015,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-source",
+   "gamedig-counterstrike2"
+  ],
+  "verified": "two_sources"
+ }
+}

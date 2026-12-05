@@ -1,0 +1,317 @@
+{
+ "schema": 1,
+ "game_key": "dod",
+ "name": "Day of Defeat",
+ "panel_configs": [
+  "dod.xml"
+ ],
+ "aliases": [],
+ "engine": "goldsrc",
+ "steam": {
+  "server_app_id": 90,
+  "client_app_id": 30
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "port",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "linuxgsm-dod",
+    "amp-day-of-defeat",
+    "gamedig-dod"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27005,
+   "protocol": "unknown",
+   "purpose": "clientport",
+   "offset_from_game_port": -10,
+   "set_by": "start parameter +clientport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-dod"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-dod"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-game",
+   "meaning": "",
+   "example": "-game dod",
+   "default": "dod",
+   "sources": [
+    "linuxgsm-dod",
+    "amp-day-of-defeat"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-strictportbind",
+   "meaning": "",
+   "example": "-strictportbind",
+   "default": "",
+   "sources": [
+    "linuxgsm-dod"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+ip",
+   "meaning": "",
+   "example": "+ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-dod",
+    "amp-day-of-defeat"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-dod",
+    "amp-day-of-defeat"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+clientport",
+   "meaning": "",
+   "example": "+clientport 27005",
+   "default": "27005",
+   "sources": [
+    "linuxgsm-dod"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map dod_Anzio",
+   "default": "dod_Anzio",
+   "sources": [
+    "linuxgsm-dod"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+servercfgfile",
+   "meaning": "",
+   "example": "+servercfgfile dodserver.cfg",
+   "default": "dodserver.cfg",
+   "sources": [
+    "linuxgsm-dod"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-maxplayers",
+   "meaning": "",
+   "example": "-maxplayers 16",
+   "default": "16",
+   "sources": [
+    "linuxgsm-dod"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-console",
+   "meaning": "",
+   "example": "-console",
+   "default": "",
+   "sources": [
+    "amp-day-of-defeat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-sys_ticrate",
+   "meaning": "",
+   "example": "-sys_ticrate=",
+   "default": "",
+   "sources": [
+    "amp-day-of-defeat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nobreakpad",
+   "meaning": "",
+   "example": "-nobreakpad",
+   "default": "",
+   "sources": [
+    "amp-day-of-defeat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+rcon_password",
+   "meaning": "",
+   "example": "+rcon_password \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-day-of-defeat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+log",
+   "meaning": "",
+   "example": "+log on",
+   "default": "on",
+   "sources": [
+    "amp-day-of-defeat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map \"",
+   "meaning": "Sets the map to start the server with. If \"Custom\" is selected, Custom Initial Map must also be specified",
+   "example": "",
+   "default": "dod_anzio",
+   "sources": [
+    "amp-day-of-defeat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+maxplayers \"",
+   "meaning": "Sets the maximum number of players allowed on the server at one time",
+   "example": "",
+   "default": "24",
+   "sources": [
+    "amp-day-of-defeat"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "dod/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-dod",
+    "amp-day-of-defeat"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "dod/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-dod"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-dod",
+   "title": "LinuxGSM dodserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/dodserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-day-of-defeat",
+   "title": "CubeCoders AMP template day-of-defeat",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/day-of-defeat.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-halflife",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-dod",
+   "title": "node-gamedig lib/games.js entry dod",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "halflife",
+  "gamedig_id": "dod",
+  "query_protocol": "valve",
+  "default_query_port": 27015,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-halflife": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-dod": {
+    "game_port": 27015,
+    "query_port": 27015,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-halflife",
+   "gamedig-dod"
+  ],
+  "verified": "two_sources"
+ }
+}

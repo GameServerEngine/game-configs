@@ -1,0 +1,167 @@
+{
+ "schema": 1,
+ "game_key": "luanti",
+ "name": "Luanti",
+ "panel_configs": [
+  "luanti.xml"
+ ],
+ "aliases": [],
+ "engine": "luanti",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 30000,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter --port",
+   "notes": "Port for game traffic",
+   "sources": [
+    "linuxgsm-luanti",
+    "amp-luanti"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "--config",
+   "meaning": "",
+   "example": "--config /luantiserver.cfg",
+   "default": "/luantiserver.cfg",
+   "sources": [
+    "linuxgsm-luanti",
+    "amp-luanti"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--world",
+   "meaning": "",
+   "example": "--world /worlds/world",
+   "default": "/worlds/world",
+   "sources": [
+    "linuxgsm-luanti",
+    "amp-luanti"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--gameid",
+   "meaning": "Sets the game ID to load when the server is started, based on those included in the 'games' directory. See this [selection](https://content.luanti.org) of games to pick from and download",
+   "example": "--gameid minetest",
+   "default": "minetest",
+   "sources": [
+    "linuxgsm-luanti",
+    "amp-luanti"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--port",
+   "meaning": "",
+   "example": "--port 30000",
+   "default": "30000",
+   "sources": [
+    "linuxgsm-luanti",
+    "amp-luanti"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "--logfile",
+   "meaning": "",
+   "example": "--logfile /server/luantiserver-game.log",
+   "default": "/server/luantiserver-game.log",
+   "sources": [
+    "linuxgsm-luanti"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--terminal",
+   "meaning": "",
+   "example": "--terminal",
+   "default": "",
+   "sources": [
+    "linuxgsm-luanti"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--server",
+   "meaning": "",
+   "example": "--server",
+   "default": "",
+   "sources": [
+    "amp-luanti"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "minetest.conf.example",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-luanti"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "minetest.conf",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-luanti"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-luanti",
+   "title": "LinuxGSM luantiserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/luantiserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-luanti",
+   "title": "CubeCoders AMP template luanti",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/luanti.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04"
+}

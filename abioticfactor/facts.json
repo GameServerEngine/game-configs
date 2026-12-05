@@ -1,0 +1,332 @@
+{
+ "schema": 1,
+ "game_key": "abioticfactor",
+ "name": "Abiotic Factor",
+ "panel_configs": [
+  "abioticfactor.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 2857200,
+  "client_app_id": 427410
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for main game traffic",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for query traffic",
+   "sources": [
+    "amp-abiotic-factor",
+    "gamedig-abioticfactor"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-abioticfactor"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "AbioticFactor",
+   "meaning": "",
+   "example": "AbioticFactor",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-FullStdOutLogOutput",
+   "meaning": "",
+   "example": "-FullStdOutLogOutput",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-SteamServerName",
+   "meaning": "",
+   "example": "-SteamServerName=\"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-SandboxIniPath",
+   "meaning": "",
+   "example": "-SandboxIniPath=Config/WindowsServer/SandboxSettings.ini",
+   "default": "Config/WindowsServer/SandboxSettings.ini",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "\"./AbioticFactor/Binaries/Win64/AbioticFactorServer-Win64-Shipping.exe\"",
+   "meaning": "",
+   "example": "\"./AbioticFactor/Binaries/Win64/AbioticFactorServer-Win64-Shipping.exe\"",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-WorldSaveName",
+   "meaning": "Sets the name of the world save folder to load, or to create if it does not exist",
+   "example": "",
+   "default": "Cascade",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ServerPassword",
+   "meaning": "Sets the password for players to join the server. Default is no password",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-AdminPassword",
+   "meaning": "Sets the password for players to become a whitelisted admin in-game. Default is no password (disabled). Recommended for console users, as manual admin whitelisting is only supported for Steam",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MaxServerPlayers",
+   "meaning": "Sets the maximum number of players that may connect to the server at one time",
+   "example": "",
+   "default": "6",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-PlatformLimited",
+   "meaning": "Sets whether to allow crossplay or to limit the server to a specific platform",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Mods",
+   "meaning": "Sets the list of mods the server will run with, separated by semicolons (e.g. 6472275;6472552;6456360). Mod IDs can be found at [mod.io](https://mod.io/g/abiotic-factor). Unlisted dependencies of a mod are downloaded automatically only if a Modio Token is set. Otherwise, it is up to you to make sure your list of mods will work correctly",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ModioToken",
+   "meaning": "Sets the mod.io personal access token, created from your account [here](https://mod.io/me/access#tokens). Without a token, the server will re-download the mods every time it starts. WARNING: Do not share your mod.io token with anyone",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ModInstallTimeout",
+   "meaning": "Sets how long to wait for mod downloads to finish before failing. Default is 900 seconds",
+   "example": "",
+   "default": "900",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ModsDir",
+   "meaning": "Sets a specific folder for the mod download location. Requires a Modio Token to work. Default is AbioticFactor\\Saved\\mod.io",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-SideloadModsPath",
+   "meaning": "For advanced users only. Sets the mods folder used by Sideload Mods. Default is AbioticFactor\\Mods. NOTE: This feature was added for game server providers, so troubleshooting support for it will be limited",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "AbioticFactor/Saved/Config/WindowsServer/SandboxSettings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "AbioticFactor/Binaries/Win64/ue4ss/UE4SS-settings.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-abiotic-factor"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-abiotic-factor",
+   "title": "CubeCoders AMP template abiotic-factor",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/abiotic-factor.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-abioticfactor",
+   "title": "node-gamedig lib/games.js entry abioticfactor",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "abioticfactor",
+  "query_protocol": "source",
+  "default_query_port": 27015,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-abioticfactor": {
+    "game_port": 27015,
+    "query_port": 27015,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-abioticfactor"
+  ],
+  "verified": "two_sources"
+ }
+}

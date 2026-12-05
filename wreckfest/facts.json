@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "game_key": "wreckfest",
+ "name": "Wreckfest",
+ "panel_configs": [
+  "wreckfest.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 361580,
+  "client_app_id": 228380
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 33540,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for main game traffic",
+   "sources": [
+    "amp-wreckfest",
+    "lgsl-wreckfest"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "tcp+udp",
+   "purpose": "Steam Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for extended server info",
+   "sources": [
+    "amp-wreckfest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": -6524,
+   "set_by": "",
+   "notes": "Port for server query",
+   "sources": [
+    "amp-wreckfest",
+    "lgsl-wreckfest"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-s",
+   "meaning": "",
+   "example": "-s server_config=server_config.cfg",
+   "default": "server_config=server_config.cfg",
+   "sources": [
+    "amp-wreckfest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--save-dir",
+   "meaning": "",
+   "example": "--save-dir=saved",
+   "default": "saved",
+   "sources": [
+    "amp-wreckfest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-server_set",
+   "meaning": "",
+   "example": "-server_set game_port=",
+   "default": "game_port=",
+   "sources": [
+    "amp-wreckfest"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-wreckfest"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "server_config.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-wreckfest"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-wreckfest",
+   "title": "CubeCoders AMP template wreckfest",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/wreckfest.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-wreckfest",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "wreckfest",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 27016,
+  "query_offset": -6524,
+  "seen": {
+   "lgsl-wreckfest": {
+    "game_port": 33540,
+    "query_port": 27016,
+    "offset": -6524,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-wreckfest"
+  ],
+  "verified": "one_source"
+ }
+}

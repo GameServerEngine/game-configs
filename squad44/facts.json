@@ -1,0 +1,235 @@
+{
+ "schema": 1,
+ "game_key": "squad44",
+ "name": "Squad 44",
+ "panel_configs": [
+  "squad44.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal4",
+ "steam": {
+  "server_app_id": 746200,
+  "client_app_id": 736220
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 10027,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-squad44"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 10037,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 10,
+   "set_by": "start parameter -QueryPort",
+   "notes": "",
+   "sources": [
+    "linuxgsm-squad44"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-squad44"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-post-scriptum"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27025,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for query traffic",
+   "sources": [
+    "amp-post-scriptum"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 25575,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-post-scriptum"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-squad44",
+    "amp-post-scriptum"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=10027",
+   "default": "10027",
+   "sources": [
+    "linuxgsm-squad44"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=10037",
+   "default": "10037",
+   "sources": [
+    "linuxgsm-squad44"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-squad44",
+    "amp-post-scriptum"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-fullcrashdump",
+   "meaning": "",
+   "example": "-fullcrashdump",
+   "default": "",
+   "sources": [
+    "amp-post-scriptum"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "PostScriptum/ServerConfig/Server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-squad44",
+    "amp-post-scriptum"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "PostScriptum/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-squad44"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-squad44",
+   "title": "LinuxGSM squad44server default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/squad44server/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-post-scriptum",
+   "title": "CubeCoders AMP template post-scriptum",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/post-scriptum.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

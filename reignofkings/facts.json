@@ -1,0 +1,196 @@
+{
+ "schema": 1,
+ "game_key": "reignofkings",
+ "name": "Reign of Kings",
+ "panel_configs": [
+  "reignofkings.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 381690,
+  "client_app_id": 344760
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7350,
+   "protocol": "tcp+udp",
+   "purpose": "Game and Ping Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game and ping traffic",
+   "sources": [
+    "amp-reign-of-kings",
+    "lgsl-reignofkings"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27015,
+   "protocol": "tcp+udp",
+   "purpose": "Auth and RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for steam auth and RCON traffic",
+   "sources": [
+    "amp-reign-of-kings"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 19665,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-reignofkings"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "amp-reign-of-kings"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nographics",
+   "meaning": "",
+   "example": "-nographics",
+   "default": "",
+   "sources": [
+    "amp-reign-of-kings"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-silent-crashes",
+   "meaning": "",
+   "example": "-silent-crashes",
+   "default": "",
+   "sources": [
+    "amp-reign-of-kings"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-reign-of-kings"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Configuration/ServerSettings.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-reign-of-kings"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "Configuration/ConsoleSettings.cfg",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "enableRCon",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "rConPassword",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "rConPort",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-reign-of-kings"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-reign-of-kings",
+   "title": "CubeCoders AMP template reign-of-kings",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/reign-of-kings.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-reignofkings",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "reignofkings",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 27015,
+  "query_offset": 19665,
+  "seen": {
+   "lgsl-reignofkings": {
+    "game_port": 7350,
+    "query_port": 27015,
+    "offset": 19665,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-reignofkings"
+  ],
+  "verified": "one_source"
+ }
+}

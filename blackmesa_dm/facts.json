@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "game_key": "blackmesa_dm",
+ "name": "Black Mesa: Deathmatch",
+ "panel_configs": [
+  "blackmesa_dm.xml"
+ ],
+ "aliases": [],
+ "engine": "source",
+ "steam": {
+  "server_app_id": 346680,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "port",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27005,
+   "protocol": "unknown",
+   "purpose": "clientport",
+   "offset_from_game_port": -10,
+   "set_by": "start parameter +clientport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27020,
+   "protocol": "unknown",
+   "purpose": "sourcetvport",
+   "offset_from_game_port": 5,
+   "set_by": "start parameter +tv_port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-game",
+   "meaning": "",
+   "example": "-game bms",
+   "default": "bms",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-strictportbind",
+   "meaning": "",
+   "example": "-strictportbind",
+   "default": "",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ip",
+   "meaning": "",
+   "example": "-ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+clientport",
+   "meaning": "",
+   "example": "+clientport 27005",
+   "default": "27005",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+tv_port",
+   "meaning": "",
+   "example": "+tv_port 27020",
+   "default": "27020",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_setsteamaccount",
+   "meaning": "",
+   "example": "+sv_setsteamaccount ",
+   "default": "",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map dm_bounce",
+   "default": "dm_bounce",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+servercfgfile",
+   "meaning": "",
+   "example": "+servercfgfile bmdmserver.cfg",
+   "default": "bmdmserver.cfg",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-maxplayers",
+   "meaning": "",
+   "example": "-maxplayers 16",
+   "default": "16",
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "bms/cfg/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "bms/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-bmdm"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-bmdm",
+   "title": "LinuxGSM bmdmserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/bmdmserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-source",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "source",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-source"
+  ],
+  "verified": "one_source"
+ }
+}

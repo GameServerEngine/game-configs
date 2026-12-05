@@ -1,0 +1,373 @@
+{
+ "schema": 1,
+ "game_key": "rust",
+ "name": "Rust",
+ "panel_configs": [
+  "rust.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 258550,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 28015,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter +server.port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-rust",
+    "gamedig-rust"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 28017,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 2,
+   "set_by": "start parameter +server.queryport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 28016,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": 1,
+   "set_by": "start parameter +rcon.port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 28082,
+   "protocol": "tcp",
+   "purpose": "App",
+   "offset_from_game_port": null,
+   "set_by": "start parameter +app.port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 28015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-rust"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+app.listenip",
+   "meaning": "",
+   "example": "+app.listenip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+app.port",
+   "meaning": "",
+   "example": "+app.port 28082",
+   "default": "28082",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.ip",
+   "meaning": "",
+   "example": "+server.ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.port",
+   "meaning": "",
+   "example": "+server.port 28015",
+   "default": "28015",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.queryport",
+   "meaning": "",
+   "example": "+server.queryport 28017",
+   "default": "28017",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.tickrate",
+   "meaning": "",
+   "example": "+server.tickrate 30",
+   "default": "30",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.hostname",
+   "meaning": "",
+   "example": "+server.hostname \\\"LinuxGSM\\\"",
+   "default": "\\\"LinuxGSM\\\"",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.identity",
+   "meaning": "",
+   "example": "+server.identity \\\"rustserver\\\"",
+   "default": "\\\"rustserver\\\"",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.gamemode",
+   "meaning": "",
+   "example": "+server.gamemode vanilla",
+   "default": "vanilla",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.level",
+   "meaning": "",
+   "example": "+server.level \\\"Procedural Map\\\"",
+   "default": "\\\"Procedural Map\\\"",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.seed",
+   "meaning": "",
+   "example": "+server.seed ",
+   "default": "",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.salt",
+   "meaning": "",
+   "example": "+server.salt ",
+   "default": "",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.maxplayers",
+   "meaning": "",
+   "example": "+server.maxplayers 50",
+   "default": "50",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.worldsize",
+   "meaning": "",
+   "example": "+server.worldsize 3000",
+   "default": "3000",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.saveinterval",
+   "meaning": "",
+   "example": "+server.saveinterval 300",
+   "default": "300",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+rcon.web",
+   "meaning": "",
+   "example": "+rcon.web 1",
+   "default": "1",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+rcon.ip",
+   "meaning": "",
+   "example": "+rcon.ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+rcon.port",
+   "meaning": "",
+   "example": "+rcon.port 28016",
+   "default": "28016",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+rcon.password",
+   "meaning": "",
+   "example": "+rcon.password \\\"CHANGE_ME\\\"",
+   "default": "\\\"CHANGE_ME\\\"",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+server.tags",
+   "meaning": "",
+   "example": "+server.tags ",
+   "default": "",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-logfile",
+   "meaning": "",
+   "example": "-logfile /server/rustserver-game.log",
+   "default": "/server/rustserver-game.log",
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "server/rustserver/cfg/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-rust"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-rust",
+   "title": "LinuxGSM rustserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/rustserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-rust",
+   "title": "node-gamedig lib/games.js entry rust",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "",
+  "gamedig_id": "rust",
+  "query_protocol": "valve",
+  "default_query_port": 28015,
+  "query_offset": 0,
+  "seen": {
+   "gamedig-rust": {
+    "game_port": 28015,
+    "query_port": 28015,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gamedig-rust"
+  ],
+  "verified": "one_source"
+ }
+}

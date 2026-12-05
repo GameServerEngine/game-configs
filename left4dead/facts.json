@@ -1,0 +1,340 @@
+{
+ "schema": 1,
+ "game_key": "left4dead",
+ "name": "Left 4 Dead",
+ "panel_configs": [
+  "left4dead.xml"
+ ],
+ "aliases": [],
+ "engine": "source",
+ "steam": {
+  "server_app_id": 222840,
+  "client_app_id": 500
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "port",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "linuxgsm-l4d",
+    "amp-left-4-dead",
+    "gamedig-l4d"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 27005,
+   "protocol": "unknown",
+   "purpose": "clientport",
+   "offset_from_game_port": -10,
+   "set_by": "start parameter +clientport",
+   "notes": "",
+   "sources": [
+    "linuxgsm-l4d"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27020,
+   "protocol": "udp",
+   "purpose": "SourceTV Port",
+   "offset_from_game_port": 5,
+   "set_by": "",
+   "notes": "Port for SourceTV traffic",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-l4d"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-game",
+   "meaning": "",
+   "example": "-game left4dead",
+   "default": "left4dead",
+   "sources": [
+    "linuxgsm-l4d",
+    "amp-left-4-dead"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-strictportbind",
+   "meaning": "",
+   "example": "-strictportbind",
+   "default": "",
+   "sources": [
+    "linuxgsm-l4d"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ip",
+   "meaning": "",
+   "example": "-ip 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-l4d",
+    "amp-left-4-dead"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27015",
+   "default": "27015",
+   "sources": [
+    "linuxgsm-l4d",
+    "amp-left-4-dead"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+clientport",
+   "meaning": "",
+   "example": "+clientport 27005",
+   "default": "27005",
+   "sources": [
+    "linuxgsm-l4d"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map",
+   "meaning": "",
+   "example": "+map l4d_hospital01_apartment",
+   "default": "l4d_hospital01_apartment",
+   "sources": [
+    "linuxgsm-l4d",
+    "amp-left-4-dead"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-maxplayers",
+   "meaning": "",
+   "example": "-maxplayers 8",
+   "default": "8",
+   "sources": [
+    "linuxgsm-l4d",
+    "amp-left-4-dead"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-console",
+   "meaning": "",
+   "example": "-console",
+   "default": "",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-usercon",
+   "meaning": "",
+   "example": "-usercon",
+   "default": "",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nobreakpad",
+   "meaning": "",
+   "example": "-nobreakpad",
+   "default": "",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+tv_port",
+   "meaning": "",
+   "example": "+tv_port",
+   "default": "",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_logfile",
+   "meaning": "",
+   "example": "+sv_logfile 1",
+   "default": "1",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec server.cfg",
+   "default": "server.cfg",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+log",
+   "meaning": "",
+   "example": "+log on",
+   "default": "on",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_setsteamaccount",
+   "meaning": "Sets the [Steam Game Server Login Token](https://steamcommunity.com/dev/managegameservers) for the server, to allow it to be listed in the server browser. Use app ID 500 when generating the token",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_pure",
+   "meaning": "Sets whether clients are only allowed to use certain files",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-left-4-dead"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "left4dead/cfg/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-l4d",
+    "amp-left-4-dead"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "left4dead/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-l4d"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-l4d",
+   "title": "LinuxGSM l4dserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/l4dserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-left-4-dead",
+   "title": "CubeCoders AMP template left-4-dead",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/left-4-dead.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-source",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-l4d",
+   "title": "node-gamedig lib/games.js entry l4d",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "source",
+  "gamedig_id": "l4d",
+  "query_protocol": "valve",
+  "default_query_port": 27015,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-l4d": {
+    "game_port": 27015,
+    "query_port": 27015,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-source",
+   "gamedig-l4d"
+  ],
+  "verified": "two_sources"
+ }
+}

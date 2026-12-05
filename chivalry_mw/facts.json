@@ -1,0 +1,312 @@
+{
+ "schema": 1,
+ "game_key": "chivalry_mw",
+ "name": "Chivalry: Medieval Warfare",
+ "panel_configs": [
+  "chivalry_mw.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal3",
+ "steam": {
+  "server_app_id": 220070,
+  "client_app_id": 219640
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Port for game traffic",
+   "sources": [
+    "linuxgsm-cmw",
+    "amp-chivalry-medieval-warfare",
+    "gamedig-cmw"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7779,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 2,
+   "set_by": "start parameter -QueryPort",
+   "notes": "",
+   "sources": [
+    "linuxgsm-cmw",
+    "gamedig-cmw"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-cmw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7778,
+   "protocol": "udp",
+   "purpose": "Auth Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for authentication traffic",
+   "sources": [
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for query traffic",
+   "sources": [
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "${defaultmap}?steamsockets",
+   "meaning": "",
+   "example": "AOCTD-Frigid_p?steamsockets",
+   "default": "",
+   "sources": [
+    "linuxgsm-cmw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-multihome",
+   "meaning": "",
+   "example": "-multihome=0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-cmw",
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7777",
+   "default": "7777",
+   "sources": [
+    "linuxgsm-cmw",
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-QueryPort",
+   "meaning": "",
+   "example": "-QueryPort=7779",
+   "default": "7779",
+   "sources": [
+    "linuxgsm-cmw",
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-seekfreeloadingserver",
+   "meaning": "",
+   "example": "-seekfreeloadingserver",
+   "default": "",
+   "sources": [
+    "linuxgsm-cmw",
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-configsubdir",
+   "meaning": "",
+   "example": "-configsubdir=cmwserver",
+   "default": "cmwserver",
+   "sources": [
+    "linuxgsm-cmw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log=/Saved/Logs/cmwserver-game.log",
+   "default": "/Saved/Logs/cmwserver-game.log",
+   "sources": [
+    "linuxgsm-cmw",
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "?steamsockets",
+   "meaning": "",
+   "example": "?steamsockets",
+   "default": "",
+   "sources": [
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-AuthPort",
+   "meaning": "",
+   "example": "-AuthPort=",
+   "default": "",
+   "sources": [
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-MaxPlayers",
+   "meaning": "",
+   "example": "-MaxPlayers=",
+   "default": "",
+   "sources": [
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "\"./UDK.exe\"",
+   "meaning": "",
+   "example": "\"./UDK.exe\"",
+   "default": "",
+   "sources": [
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "UDKGame/Config/cmwserver/PCServer-UDKGame.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-cmw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "UDKGame/Config/PCServer-UDKGame.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-chivalry-medieval-warfare"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-cmw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-cmw",
+   "title": "LinuxGSM cmwserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/cmwserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-chivalry-medieval-warfare",
+   "title": "CubeCoders AMP template chivalry-medieval-warfare",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/chivalry-medieval-warfare.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-cmw",
+   "title": "node-gamedig lib/games.js entry cmw",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "cmw",
+  "query_protocol": "source",
+  "default_query_port": 7779,
+  "query_offset": null,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-cmw": {
+    "game_port": 7777,
+    "query_port": 7779,
+    "offset": 2,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-cmw"
+  ],
+  "verified": "one_source"
+ }
+}

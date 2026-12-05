@@ -1,0 +1,310 @@
+{
+ "schema": 1,
+ "game_key": "groundbranch",
+ "name": "GROUND BRANCH",
+ "panel_configs": [
+  "groundbranch.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 476400,
+  "client_app_id": 16900
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "?Mission",
+   "meaning": "",
+   "example": "?Mission=?",
+   "default": "",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nohomedir",
+   "meaning": "",
+   "example": "-nohomedir",
+   "default": "",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-FullStdOutLogOutput",
+   "meaning": "",
+   "example": "-FullStdOutLogOutput",
+   "default": "",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "\"./GroundBranch/Binaries/Win64/GroundBranchServer-Win64-Shipping.exe\"",
+   "meaning": "",
+   "example": "\"./GroundBranch/Binaries/Win64/GroundBranchServer-Win64-Shipping.exe\"",
+   "default": "",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MaxPlayers",
+   "meaning": "Sets the maximum number of players that may connect to the server at one time. Recommended maximums: PvE/Co-op = 8, PvP = 16",
+   "example": "",
+   "default": "16",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "MaxAI",
+   "meaning": "Sets the maximum number of AI used in any game mode. Recommended maximum = 30",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "OpForCount",
+   "meaning": "Sets the number of AI to spawn in the Intel Retrieval and Terrorist Hunt mission types. Limited to Maximum AI",
+   "example": "",
+   "default": "1",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "Difficulty",
+   "meaning": "Sets the difficulty settings to use for AI in the Intel Retrieval and Terrorist Hunt mission types",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "TimeLimit",
+   "meaning": "Sets the time period until the game ends and the map changes. 0 = disabled",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ReadyCountdownTime",
+   "meaning": "Sets the time period between declaring ready and everyone being sent to the play area",
+   "example": "",
+   "default": "5",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PreRoundWaitTime",
+   "meaning": "Sets the time period for which players are frozen before the round begins",
+   "example": "",
+   "default": "5",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "RoundTime",
+   "meaning": "Sets the time period for which each round lasts",
+   "example": "",
+   "default": "3",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "PostRoundWaitTime",
+   "meaning": "Sets the time period after a round ends before players are sent back to the ready room",
+   "example": "",
+   "default": "5",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "TimeOfDay",
+   "meaning": "Sets the time of day for starting the server, in military time",
+   "example": "",
+   "default": "1200",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "SpectateFreeCam",
+   "meaning": "If enabled, spectators will be able to fly around freely without following anyone",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "SpectateEnemies",
+   "meaning": "If enabled, spectators will be able to follow members of enemy teams",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "SpectateForceFirstPerson",
+   "meaning": "If enabled, spectators' view mode will be forced to first-person only",
+   "example": "",
+   "default": "0",
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "GroundBranch/ServerConfig/Server.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "GroundBranch/ServerConfig/Vote.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "GroundBranch/ServerConfig/Ban.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "GroundBranch/ServerConfig/TeamKill.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-ground-branch"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-ground-branch",
+   "title": "CubeCoders AMP template ground-branch",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/ground-branch.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

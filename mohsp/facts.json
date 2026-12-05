@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "game_key": "mohsp",
+ "name": "Medal Of Honor: Spearhead (Windows)",
+ "panel_configs": [
+  "mohsp.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 12203,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-mohaa"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 12300,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 97,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-mohaa"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [],
+ "config_files": [],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "lgsl-mohaa",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "mohaa",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-03",
+  "default_query_port": 12300,
+  "query_offset": 97,
+  "seen": {
+   "lgsl-mohaa": {
+    "game_port": 12203,
+    "query_port": 12300,
+    "offset": 97,
+    "protocol": "lgsl-03"
+   }
+  },
+  "sources": [
+   "lgsl-mohaa"
+  ],
+  "verified": "one_source"
+ }
+}

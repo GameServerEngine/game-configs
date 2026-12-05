@@ -1,0 +1,216 @@
+{
+ "schema": 1,
+ "game_key": "etlegacy",
+ "name": "ET: Legacy",
+ "panel_configs": [
+  "etlegacy.xml"
+ ],
+ "aliases": [],
+ "engine": "idtech3",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": 1873030
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-etl"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-etl"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27960,
+   "protocol": "tcp+udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game and RCON traffic",
+   "sources": [
+    "amp-et-legacy"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set net_strict",
+   "default": "net_strict",
+   "sources": [
+    "linuxgsm-etl",
+    "amp-et-legacy"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec etlserver.cfg",
+   "default": "etlserver.cfg",
+   "sources": [
+    "linuxgsm-etl",
+    "amp-et-legacy"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "+set logfile \"",
+   "meaning": "",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-et-legacy"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set dedicated \"",
+   "meaning": "If enabled, the server will be visible publicly. Otherwise it will only be accessible from the LAN",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-et-legacy"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set omnibot_enable \"",
+   "meaning": "If set, Omni-Bot will be enabled on the server. Ensure the Omni-Bot libraries are installed in the Server Mod Name path ('legacy' has them installed by default)",
+   "example": "",
+   "default": "1",
+   "sources": [
+    "amp-et-legacy"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set com_hunkMegs \"",
+   "meaning": "Sets the amount of memory allocated for players and items",
+   "example": "",
+   "default": "72",
+   "sources": [
+    "amp-et-legacy"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "etmain/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-etl"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "etmain/etl_server.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-et-legacy"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "legacy",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-etl"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-etl",
+   "title": "LinuxGSM etlserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/etlserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-et-legacy",
+   "title": "CubeCoders AMP template et-legacy",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/et-legacy.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-wolfet",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "wolfet",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-02",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-wolfet": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-02"
+   }
+  },
+  "sources": [
+   "lgsl-wolfet"
+  ],
+  "verified": "one_source"
+ }
+}

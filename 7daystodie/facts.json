@@ -1,0 +1,348 @@
+{
+ "schema": 1,
+ "game_key": "7daystodie",
+ "name": "7 Days to Die",
+ "panel_configs": [
+  "7daystodie.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 294420,
+  "client_app_id": 251570
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sdtd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game+2",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sdtd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sdtd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Web Interface",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sdtd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Telnet",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sdtd"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26900,
+   "protocol": "tcp+udp",
+   "purpose": "Server and Steam Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Main game traffic and Steam Query port",
+   "sources": [
+    "amp-seven-days-to-die",
+    "gamedig-sdtd"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 26901,
+   "protocol": "udp",
+   "purpose": "Server Port +1",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Server Port +1",
+   "sources": [
+    "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26902,
+   "protocol": "udp",
+   "purpose": "Server Port +2",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "Server Port +2",
+   "sources": [
+    "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26903,
+   "protocol": "udp",
+   "purpose": "Server Port +3",
+   "offset_from_game_port": 3,
+   "set_by": "",
+   "notes": "Server Port +3",
+   "sources": [
+    "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26904,
+   "protocol": "tcp",
+   "purpose": "Control Panel Port",
+   "offset_from_game_port": 4,
+   "set_by": "",
+   "notes": "Web panel access port",
+   "sources": [
+    "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26905,
+   "protocol": "tcp",
+   "purpose": "Telnet Port",
+   "offset_from_game_port": 5,
+   "set_by": "",
+   "notes": "Telnet traffic port",
+   "sources": [
+    "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26906,
+   "protocol": "tcp",
+   "purpose": "Allocs Mod Port",
+   "offset_from_game_port": 6,
+   "set_by": "",
+   "notes": "Allocs Mod Port",
+   "sources": [
+    "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26901,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-sdtd"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-quit",
+   "meaning": "",
+   "example": "-quit",
+   "default": "",
+   "sources": [
+    "linuxgsm-sdtd",
+    "amp-seven-days-to-die"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "linuxgsm-sdtd",
+    "amp-seven-days-to-die"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-nographics",
+   "meaning": "",
+   "example": "-nographics",
+   "default": "",
+   "sources": [
+    "linuxgsm-sdtd",
+    "amp-seven-days-to-die"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-dedicated",
+   "meaning": "",
+   "example": "-dedicated",
+   "default": "",
+   "sources": [
+    "linuxgsm-sdtd",
+    "amp-seven-days-to-die"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-configfile",
+   "meaning": "",
+   "example": "-configfile=/sdtdserver.xml",
+   "default": "/sdtdserver.xml",
+   "sources": [
+    "linuxgsm-sdtd",
+    "amp-seven-days-to-die"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-logFile",
+   "meaning": "",
+   "example": "-logFile",
+   "default": "",
+   "sources": [
+    "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-UserDataFolder",
+   "meaning": "",
+   "example": "-UserDataFolder=User",
+   "default": "User",
+   "sources": [
+    "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "serverconfig.xml",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-sdtd",
+    "amp-seven-days-to-die"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-sdtd",
+   "title": "LinuxGSM sdtdserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/sdtdserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-seven-days-to-die",
+   "title": "CubeCoders AMP template seven-days-to-die",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/seven-days-to-die.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-7dtd",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-sdtd",
+   "title": "node-gamedig lib/games.js entry sdtd",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "7dtd",
+  "gamedig_id": "sdtd",
+  "query_protocol": "sdtd",
+  "default_query_port": 26901,
+  "query_offset": null,
+  "seen": {
+   "lgsl-7dtd": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-sdtd": {
+    "game_port": 26900,
+    "query_port": 26901,
+    "offset": 1,
+    "protocol": "sdtd"
+   }
+  },
+  "sources": [
+   "lgsl-7dtd",
+   "gamedig-sdtd"
+  ],
+  "verified": "one_source"
+ }
+}

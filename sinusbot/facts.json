@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "game_key": "sinusbot",
+ "name": "SinusBot for TS 3 and Discord",
+ "panel_configs": [
+  "sinusbot.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Listen Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for bot web interface",
+   "sources": [
+    "amp-sinusbot"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "--override-password=\"",
+   "meaning": "Sets a custom admin password to log in to SinusBot. This will override the default random password that SinusBot generates and displays on first start",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-sinusbot"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "config.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-sinusbot"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-sinusbot",
+   "title": "CubeCoders AMP template sinusbot",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/sinusbot.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-sinusbot",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "sinusbot",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-42",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-sinusbot": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-42"
+   }
+  },
+  "sources": [
+   "lgsl-sinusbot"
+  ],
+  "verified": "one_source"
+ }
+}

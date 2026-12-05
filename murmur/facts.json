@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "game_key": "murmur",
+ "name": "Murmur [Mumble server]",
+ "panel_configs": [
+  "murmur.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 64738,
+   "protocol": "tcp+udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for voice and control traffic",
+   "sources": [
+    "amp-mumble",
+    "lgsl-murmur"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 6502,
+   "protocol": "tcp",
+   "purpose": "Ice Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for the ZeroC Ice admin interface (only used when Ice is enabled)",
+   "sources": [
+    "amp-mumble"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 64740,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-murmur"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-ini",
+   "meaning": "",
+   "example": "-ini \"mumble-server.ini\"",
+   "default": "\"mumble-server.ini\"",
+   "sources": [
+    "amp-mumble"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-fg",
+   "meaning": "",
+   "example": "-fg",
+   "default": "",
+   "sources": [
+    "amp-mumble"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "mumble-server.ini",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-mumble"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-mumble",
+   "title": "CubeCoders AMP template mumble",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/mumble.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-murmur",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "murmur",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-34",
+  "default_query_port": 64740,
+  "query_offset": 2,
+  "seen": {
+   "lgsl-murmur": {
+    "game_port": 64738,
+    "query_port": 64740,
+    "offset": 2,
+    "protocol": "lgsl-34"
+   }
+  },
+  "sources": [
+   "lgsl-murmur"
+  ],
+  "verified": "one_source"
+ }
+}

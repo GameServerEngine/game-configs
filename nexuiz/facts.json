@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "game_key": "nexuiz",
+ "name": "Nexuiz",
+ "panel_configs": [
+  "nexuiz.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 26000,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-nexuiz"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [],
+ "config_files": [],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "lgsl-nexuiz",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-nexuiz",
+   "title": "node-gamedig lib/games.js entry nexuiz",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "nexuiz",
+  "gamedig_id": "nexuiz",
+  "query_protocol": "quake3",
+  "default_query_port": 26000,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-nexuiz": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-02"
+   },
+   "gamedig-nexuiz": {
+    "game_port": null,
+    "query_port": 26000,
+    "offset": null,
+    "protocol": "quake3"
+   }
+  },
+  "sources": [
+   "lgsl-nexuiz",
+   "gamedig-nexuiz"
+  ],
+  "verified": "one_source"
+ }
+}

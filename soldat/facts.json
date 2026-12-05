@@ -1,0 +1,274 @@
+{
+ "schema": 1,
+ "game_key": "soldat",
+ "name": "Soldat",
+ "panel_configs": [
+  "soldat.xml"
+ ],
+ "aliases": [],
+ "engine": "soldat",
+ "steam": {
+  "server_app_id": 638500,
+  "client_app_id": 638490
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sol"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sol"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Files",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-sol"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 23073,
+   "protocol": "tcp+udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port used for main game and admin traffic",
+   "sources": [
+    "amp-soldat",
+    "lgsl-soldat",
+    "gamedig-soldat"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 23083,
+   "protocol": "tcp",
+   "purpose": "Files Port",
+   "offset_from_game_port": 10,
+   "set_by": "",
+   "notes": "Port used for files traffic",
+   "sources": [
+    "amp-soldat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 23196,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 123,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-soldat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 23083,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 10,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-soldat"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-b",
+   "meaning": "",
+   "example": "-b 0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-sol",
+    "amp-soldat"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-m",
+   "meaning": "Sets the mapslist file to load",
+   "example": "-m mapslist.txt",
+   "default": "mapslist.txt",
+   "sources": [
+    "linuxgsm-sol",
+    "amp-soldat"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-c",
+   "meaning": "",
+   "example": "-c soldat.ini",
+   "default": "soldat.ini",
+   "sources": [
+    "linuxgsm-sol",
+    "amp-soldat"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-p",
+   "meaning": "",
+   "example": "-p",
+   "default": "",
+   "sources": [
+    "amp-soldat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-l",
+   "meaning": "",
+   "example": "-l",
+   "default": "",
+   "sources": [
+    "amp-soldat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-k",
+   "meaning": "",
+   "example": "-k \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-soldat"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "soldat.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-sol",
+    "amp-soldat"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-sol"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-sol",
+   "title": "LinuxGSM solserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/solserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-soldat",
+   "title": "CubeCoders AMP template soldat",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/soldat.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-soldat",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-soldat",
+   "title": "node-gamedig lib/games.js entry soldat",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "soldat",
+  "gamedig_id": "soldat",
+  "query_protocol": "soldat",
+  "default_query_port": null,
+  "query_offset": null,
+  "seen": {
+   "lgsl-soldat": {
+    "game_port": 23073,
+    "query_port": 23196,
+    "offset": 123,
+    "protocol": "lgsl-08"
+   },
+   "gamedig-soldat": {
+    "game_port": 23073,
+    "query_port": 23083,
+    "offset": 10,
+    "protocol": "soldat"
+   }
+  },
+  "sources": [
+   "lgsl-soldat",
+   "gamedig-soldat"
+  ],
+  "verified": "one_source"
+ }
+}

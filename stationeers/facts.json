@@ -1,0 +1,322 @@
+{
+ "schema": 1,
+ "game_key": "stationeers",
+ "name": "Stationeers",
+ "panel_configs": [
+  "stationeers.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 600760,
+  "client_app_id": 544550
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-st"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-st"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Update Port",
+   "offset_from_game_port": -1,
+   "set_by": "",
+   "notes": "Port for Steam updates",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27500,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": -485,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-stationeers"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-LOAD",
+   "meaning": "",
+   "example": "-LOAD moon_save",
+   "default": "moon_save",
+   "sources": [
+    "linuxgsm-st"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-noclear",
+   "meaning": "",
+   "example": "-noclear",
+   "default": "",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-settings",
+   "meaning": "",
+   "example": "-settings StartLocalHost",
+   "default": "StartLocalHost",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "SavePath",
+   "meaning": "",
+   "example": "SavePath \"\"",
+   "default": "\"\"",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-logFile",
+   "meaning": "",
+   "example": "-logFile",
+   "default": "",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ServerName \"",
+   "meaning": "Sets the name of the server to be displayed on the server list",
+   "example": "",
+   "default": "AMP Powered Stationeers Server",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ServerVisible \"",
+   "meaning": "If enabled, the server will be visible in the in-game server list",
+   "example": "",
+   "default": "true",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ServerPassword \"",
+   "meaning": "Sets the password to join the server",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ServerAuthSecret \"",
+   "meaning": "Sets the authorisation secret to allow server commands to be run from a client. Requires the same \"ServerAuthSecret\" to be set on the client",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "ServerMaxPlayers \"",
+   "meaning": "The maximum number of players allowed on the server",
+   "example": "",
+   "default": "10",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AutoSave \"",
+   "meaning": "If enabled, the world will be autosaved at the interval set under \"Autosave Interval\"",
+   "example": "",
+   "default": "true",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "SaveInterval \"",
+   "meaning": "Sets how frequently the server will save the world if autosave is enabled",
+   "example": "",
+   "default": "300",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "AutoPauseServer \"",
+   "meaning": "If enabled, the server will be paused when no player is connected",
+   "example": "",
+   "default": "true",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "UPNPEnabled \"",
+   "meaning": "If enabled, the server will attempt to configure automatic port forwarding on a compatible router",
+   "example": "",
+   "default": "false",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "UseSteamP2P \"",
+   "meaning": "If enabled, the server will allow SteamP2P connections. Recommended to keep disabled",
+   "example": "",
+   "default": "false",
+   "sources": [
+    "amp-stationeers"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "setting.xml",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-st",
+    "amp-stationeers"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-st",
+   "title": "LinuxGSM stserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/stserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-stationeers",
+   "title": "CubeCoders AMP template stationeers",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/stationeers.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-stationeers",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "stationeers",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 27015,
+  "query_offset": -485,
+  "seen": {
+   "lgsl-stationeers": {
+    "game_port": 27500,
+    "query_port": 27015,
+    "offset": -485,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-stationeers"
+  ],
+  "verified": "one_source"
+ }
+}

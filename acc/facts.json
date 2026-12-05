@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "game_key": "acc",
+ "name": "Assetto Corsa Competizione",
+ "panel_configs": [
+  "acc.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 1430110,
+  "client_app_id": 805550
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 9231,
+   "protocol": "udp",
+   "purpose": "UDP Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-assetto-corsa-comp"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9232,
+   "protocol": "tcp",
+   "purpose": "TCP Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for server query and ping",
+   "sources": [
+    "amp-assetto-corsa-comp"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "\"./accServer.exe\"",
+   "meaning": "",
+   "example": "\"./accServer.exe\"",
+   "default": "",
+   "sources": [
+    "amp-assetto-corsa-comp"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "server/cfg/configuration.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-assetto-corsa-comp"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "server/cfg/settings.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-assetto-corsa-comp"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "server/cfg/event.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-assetto-corsa-comp"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "server/cfg/assistRules.json",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-assetto-corsa-comp"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-assetto-corsa-comp",
+   "title": "CubeCoders AMP template assetto-corsa-comp",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/assetto-corsa-comp.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

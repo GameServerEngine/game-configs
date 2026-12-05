@@ -1,0 +1,179 @@
+{
+ "schema": 1,
+ "game_key": "mount-and-blade_warband",
+ "name": "Mount and Blade Warband",
+ "panel_configs": [
+  "mount-and-blade_warband.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": 48700
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7240,
+   "protocol": "tcp+udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-mount-and-blade-warband"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7241,
+   "protocol": "udp",
+   "purpose": "Steam Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for Steam traffic. Only used when a Steam client is running alongside the server",
+   "sources": [
+    "amp-mount-and-blade-warband"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-r",
+   "meaning": "",
+   "example": "-r amp_start.txt",
+   "default": "amp_start.txt",
+   "sources": [
+    "amp-mount-and-blade-warband"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "mb_warband_dedicated.exe",
+   "meaning": "",
+   "example": "mb_warband_dedicated.exe",
+   "default": "",
+   "sources": [
+    "amp-mount-and-blade-warband"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--config-path",
+   "meaning": "Sets the name (and path if needed) of an optional config file to load on start. Useful for modded servers",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-mount-and-blade-warband"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "{{GameMode}}.txt",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-mount-and-blade-warband"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "amp_start.txt",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "set_steam_port",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "set_port",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "set_pass",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "read_command_file",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-mount-and-blade-warband"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-mount-and-blade-warband",
+   "title": "CubeCoders AMP template mount-and-blade-warband",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/mount-and-blade-warband.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

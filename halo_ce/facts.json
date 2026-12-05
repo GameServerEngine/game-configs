@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "game_key": "halo_ce",
+ "name": "Halo CE",
+ "panel_configs": [
+  "halo_ce.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 2302,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-halo-ce"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port",
+   "default": "",
+   "sources": [
+    "amp-halo-ce"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-path",
+   "meaning": "",
+   "example": "-path .",
+   "default": ".",
+   "sources": [
+    "amp-halo-ce"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "haloceded.exe",
+   "meaning": "",
+   "example": "haloceded.exe",
+   "default": "",
+   "sources": [
+    "amp-halo-ce"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "init.txt",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-halo-ce"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "motd.txt",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-halo-ce"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-halo-ce",
+   "title": "CubeCoders AMP template halo-ce",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/halo-ce.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-halo",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "halo",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-03",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-halo": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-03"
+   }
+  },
+  "sources": [
+   "lgsl-halo"
+  ],
+  "verified": "one_source"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "schema": 1,
+ "game_key": "callofduty4mw",
+ "name": "Call of Duty 4: Modern Warfare",
+ "panel_configs": [
+  "callofduty4mw.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 7940,
+  "client_app_id": 7940
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 28960,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-call-of-duty4mw",
+    "gamedig-cod4mw"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 20800,
+   "protocol": "udp",
+   "purpose": "Authentication Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for Steam authentication traffic",
+   "sources": [
+    "amp-call-of-duty4mw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 20810,
+   "protocol": "udp",
+   "purpose": "Master Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for Steam master server or browser traffic",
+   "sources": [
+    "amp-call-of-duty4mw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 28960,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-cod4mw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set sv_punkbuster",
+   "default": "sv_punkbuster",
+   "sources": [
+    "amp-call-of-duty4mw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec \"server.cfg\"",
+   "default": "\"server.cfg\"",
+   "sources": [
+    "amp-call-of-duty4mw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "\"./iw3mp.exe\"",
+   "meaning": "",
+   "example": "\"./iw3mp.exe\"",
+   "default": "",
+   "sources": [
+    "amp-call-of-duty4mw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set dedicated \"",
+   "meaning": "If enabled, the server will be visible publicly. Otherwise it will only be accessible from the local network",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-call-of-duty4mw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set fs_game \"",
+   "meaning": "Sets the mod to load when starting the server, based on the path to the mod in the Mods directory - for example, \"Mods/ModWarfare\"",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-call-of-duty4mw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "main/server.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-call-of-duty4mw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-call-of-duty4mw",
+   "title": "CubeCoders AMP template call-of-duty4mw",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/call-of-duty4mw.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-callofduty4mw",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-cod4mw",
+   "title": "node-gamedig lib/games.js entry cod4mw",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "callofduty4mw",
+  "gamedig_id": "cod4mw",
+  "query_protocol": "quake3",
+  "default_query_port": 28960,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-callofduty4mw": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-02"
+   },
+   "gamedig-cod4mw": {
+    "game_port": 28960,
+    "query_port": 28960,
+    "offset": 0,
+    "protocol": "quake3"
+   }
+  },
+  "sources": [
+   "lgsl-callofduty4mw",
+   "gamedig-cod4mw"
+  ],
+  "verified": "two_sources"
+ }
+}

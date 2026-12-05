@@ -1,0 +1,221 @@
+{
+ "schema": 1,
+ "game_key": "scpsl",
+ "name": "SCP: Secret Laboratory",
+ "panel_configs": [
+  "scpsl.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 996560,
+  "client_app_id": 700330
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "tcp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-scpsl"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7777,
+   "protocol": "tcp+udp",
+   "purpose": "Game and Query Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game and query traffic",
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "${port}",
+   "meaning": "",
+   "example": "7777",
+   "default": "",
+   "sources": [
+    "linuxgsm-scpsl"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--acceptEULA",
+   "meaning": "",
+   "example": "--acceptEULA",
+   "default": "",
+   "sources": [
+    "linuxgsm-scpsl"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--useDefault",
+   "meaning": "",
+   "example": "--useDefault",
+   "default": "",
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--skipHomeCheck",
+   "meaning": "",
+   "example": "--skipHomeCheck",
+   "default": "",
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--noSetCursor",
+   "meaning": "",
+   "example": "--noSetCursor",
+   "default": "",
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "--",
+   "meaning": "",
+   "example": "--",
+   "default": "",
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-silent-crashes",
+   "meaning": "",
+   "example": "-silent-crashes",
+   "default": "",
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "AppData/config/{{$GamePort}}/config_gameplay.txt",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "AppData/config/{{$GamePort}}/config_remoteadmin.txt",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "AppData/SCP Secret Laboratory/LabAPI/configs/{{$GamePort}}/Exiled Loader/config.yml",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "AppData/SCP Secret Laboratory/LabAPI/configs/{{$GamePort}}/Exiled Loader/properties.yml",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-scp-secret-laboratory"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-scpsl",
+   "title": "LinuxGSM scpslserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/scpslserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-scp-secret-laboratory",
+   "title": "CubeCoders AMP template scp-secret-laboratory",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/scp-secret-laboratory.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

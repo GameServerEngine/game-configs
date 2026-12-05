@@ -1,0 +1,366 @@
+{
+ "schema": 1,
+ "game_key": "valheim",
+ "name": "Valheim",
+ "panel_configs": [
+  "valheim.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 896660,
+  "client_app_id": 892970
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 2456,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "Port for game traffic",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim",
+    "gamedig-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 2457,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim",
+    "gamedig-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7351,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-valheim"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-valheim"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-name",
+   "meaning": "",
+   "example": "-name 'LinuxGSM'",
+   "default": "'LinuxGSM'",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-password",
+   "meaning": "",
+   "example": "-password ",
+   "default": "\"\"",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 2456",
+   "default": "2456",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-world",
+   "meaning": "",
+   "example": "-world vhserver",
+   "default": "vhserver",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-public",
+   "meaning": "Whether the server is listed in the public in-game community server browser (-public). If disabled, the server is unlisted/private, but players can still connect directly using the server IP:Port or Join Code.",
+   "example": "-public 1",
+   "default": "1",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-savedir",
+   "meaning": "",
+   "example": "-savedir '$HOME/.config/unity3d/IronGate/Valheim'",
+   "default": "'$HOME/.config/unity3d/IronGate/Valheim'",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-saveinterval",
+   "meaning": "Sets the frequency of automatic world saves in seconds (-saveinterval). Default is 1800 seconds (30 minutes). Minimum is 5 seconds.",
+   "example": "-saveinterval 1800",
+   "default": "1800",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-backups",
+   "meaning": "Sets how many automatic world backups are kept (-backups). The first uses the short-term interval and the rest use the long-term interval. Default is 4: one backup 2 hours old and three 12 hours apart.",
+   "example": "-backups 4",
+   "default": "4",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-backupshort",
+   "meaning": "Sets the interval before the first automatic backup (-backupshort). Default is 7200 seconds (2 hours). Minimum is 5 seconds.",
+   "example": "-backupshort 7200",
+   "default": "7200",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-backuplong",
+   "meaning": "Sets the interval between the subsequent automatic backups (-backuplong). Default is 43200 seconds (12 hours). Minimum is 5 seconds.",
+   "example": "-backuplong 43200",
+   "default": "43200",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-crossplay",
+   "meaning": "",
+   "example": "-crossplay",
+   "default": "",
+   "sources": [
+    "linuxgsm-vh"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-instanceid",
+   "meaning": "Unique identifier used to give this server its own PlayFab ID (-instanceid). Only relevant with Crossplay. If you host multiple servers with the same port from the same MAC address, set a different value for each. Leave blank otherwise.",
+   "example": "-instanceid 1",
+   "default": "1",
+   "sources": [
+    "linuxgsm-vh",
+    "amp-valheim"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-logFile",
+   "meaning": "",
+   "example": "-logFile ''",
+   "default": "''",
+   "sources": [
+    "linuxgsm-vh"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-preset",
+   "meaning": "Sets the world modifiers preset, which applies each modifier according to preconfigured levels. The preset can be overriden by custom modifier settings.",
+   "example": "",
+   "default": "normal",
+   "sources": [
+    "amp-valheim"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-modifier",
+   "meaning": "Governs how much damage you give and take. Also governs how likely you are to encounter higher leveled enemies, and how dangerous they are.",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-valheim"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-setkey",
+   "meaning": "If set, build pieces require no materials to build. You still need to discover recipes as per usual.",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-valheim"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-simulationdistance",
+   "meaning": "Sets the active world simulation radius around players (-simulationdistance). Valid range is 0 to 6. Leave blank to use the game default of 2 (Classic). Higher values keep more of the world simulated around each player, at a higher CPU cost.",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-valheim"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "BepInEx/config/org.bepinex.plugins.valheim_plus.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-valheim"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "path": "valheim_server_Data/boot.config",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-valheim"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-vh"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-vh",
+   "title": "LinuxGSM vhserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/vhserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-valheim",
+   "title": "CubeCoders AMP template valheim",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/valheim.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-valheim",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-valheim",
+   "title": "node-gamedig lib/games.js entry valheim",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "valheim",
+  "gamedig_id": "valheim",
+  "query_protocol": "valve",
+  "default_query_port": null,
+  "query_offset": 1,
+  "seen": {
+   "lgsl-valheim": {
+    "game_port": 7351,
+    "query_port": 27015,
+    "offset": 1,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-valheim": {
+    "game_port": 2456,
+    "query_port": 2457,
+    "offset": 1,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-valheim",
+   "gamedig-valheim"
+  ],
+  "verified": "two_sources"
+ }
+}

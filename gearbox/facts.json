@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "game_key": "gearbox",
+ "name": "Gearbox",
+ "panel_configs": [
+  "gearbox.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [],
+ "parameters": [],
+ "config_files": [],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "lgsl-halflife",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "halflife",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-halflife": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-halflife"
+  ],
+  "verified": "one_source"
+ }
+}

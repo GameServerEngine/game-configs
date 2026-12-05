@@ -1,0 +1,233 @@
+{
+ "schema": 1,
+ "game_key": "eco",
+ "name": "Eco",
+ "panel_configs": [
+  "eco.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 739590,
+  "client_app_id": 382310
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-eco"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-eco"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "Web Interface",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-eco"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "tcp",
+   "purpose": "RCON",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-eco"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 3000,
+   "protocol": "udp",
+   "purpose": "Server Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-eco",
+    "gamedig-eco"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 3001,
+   "protocol": "tcp",
+   "purpose": "Web Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port used for web server traffic",
+   "sources": [
+    "amp-eco"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 3002,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-eco"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 3001,
+   "protocol": "tcp",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-eco"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-nogui",
+   "meaning": "",
+   "example": "-nogui",
+   "default": "",
+   "sources": [
+    "linuxgsm-eco"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-userToken",
+   "meaning": "",
+   "example": "-userToken=",
+   "default": "",
+   "sources": [
+    "linuxgsm-eco"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Configs/Network.eco",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-eco",
+    "amp-eco"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-eco",
+   "title": "LinuxGSM ecoserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ecoserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-eco",
+   "title": "CubeCoders AMP template eco",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/eco.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-eco",
+   "title": "GameQ protocol class Eco.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Eco.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-eco",
+   "title": "node-gamedig lib/games.js entry eco",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "eco",
+  "lgsl_type": "",
+  "gamedig_id": "eco",
+  "query_protocol": "eco",
+  "default_query_port": 3001,
+  "query_offset": 1,
+  "seen": {
+   "gameq-eco": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 1,
+    "protocol": "eco"
+   },
+   "gamedig-eco": {
+    "game_port": 3000,
+    "query_port": 3001,
+    "offset": 1,
+    "protocol": "eco"
+   }
+  },
+  "sources": [
+   "gameq-eco",
+   "gamedig-eco"
+  ],
+  "verified": "two_sources"
+ }
+}

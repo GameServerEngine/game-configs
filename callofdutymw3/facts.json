@@ -1,0 +1,227 @@
+{
+ "schema": 1,
+ "game_key": "callofdutymw3",
+ "name": "Call of Duty: Modern Warfare 3",
+ "panel_configs": [
+  "callofdutymw3.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 42750,
+  "client_app_id": 42690
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27014,
+   "protocol": "udp",
+   "purpose": "Open Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for Steam visible server game traffic",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "udp",
+   "purpose": "Secure Game Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for secure game traffic",
+   "sources": [
+    "amp-call-of-dutymw3",
+    "lgsl-callofdutymw3"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 8766,
+   "protocol": "udp",
+   "purpose": "Authentication Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for Steam authentication traffic",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Master Server Port",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "Port for Steam master server or browser traffic",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27014,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": -1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-callofdutymw3"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+set",
+   "meaning": "",
+   "example": "+set sv_config",
+   "default": "sv_config",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+start_map_rotate",
+   "meaning": "",
+   "example": "+start_map_rotate",
+   "default": "",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set dedicated \"",
+   "meaning": "If enabled, the server will be visible publicly. Otherwise it will only be accessible from the local network",
+   "example": "",
+   "default": "2",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set sv_kickBanTime \"",
+   "meaning": "Time for a player temporary ban (on kick/tempban)",
+   "example": "",
+   "default": "300",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+set sv_floodProtect \"",
+   "meaning": "If enabled, flood protection applies, so user commands are throttled. Should be enabled on non-password-protected public servers",
+   "example": "",
+   "default": "1",
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "admin/server.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-call-of-dutymw3"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-call-of-dutymw3",
+   "title": "CubeCoders AMP template call-of-dutymw3",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/call-of-dutymw3.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-callofdutymw3",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-codmw3",
+   "title": "node-gamedig lib/games.js entry codmw3",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "callofdutymw3",
+  "gamedig_id": "codmw3",
+  "query_protocol": "valve",
+  "default_query_port": 27014,
+  "query_offset": null,
+  "seen": {
+   "lgsl-callofdutymw3": {
+    "game_port": 27015,
+    "query_port": 27014,
+    "offset": -1,
+    "protocol": "lgsl-31"
+   },
+   "gamedig-codmw3": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 2,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-callofdutymw3",
+   "gamedig-codmw3"
+  ],
+  "verified": "one_source"
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "schema": 1,
+ "game_key": "pavlov",
+ "name": "Pavlov VR",
+ "panel_configs": [
+  "pavlov.xml"
+ ],
+ "aliases": [],
+ "engine": "unreal5",
+ "steam": {
+  "server_app_id": 622970,
+  "client_app_id": 555160
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 7777,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -Port",
+   "notes": "Main port for game traffic",
+   "sources": [
+    "linuxgsm-pvr",
+    "amp-pavlov-vr"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 8177,
+   "protocol": "udp",
+   "purpose": "Game+400",
+   "offset_from_game_port": 400,
+   "set_by": "",
+   "notes": "Secondary port for game traffic",
+   "sources": [
+    "linuxgsm-pvr",
+    "amp-pavlov-vr"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7777,
+   "protocol": "tcp",
+   "purpose": "Query",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-pvr"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 9100,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-pavlov-vr"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "Pavlov",
+   "meaning": "",
+   "example": "Pavlov datacenter",
+   "default": "datacenter",
+   "sources": [
+    "linuxgsm-pvr",
+    "amp-pavlov-vr"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-MultiHome",
+   "meaning": "",
+   "example": "-MultiHome=0.0.0.0",
+   "default": "0.0.0.0",
+   "sources": [
+    "linuxgsm-pvr"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Port",
+   "meaning": "",
+   "example": "-Port=7777",
+   "default": "7777",
+   "sources": [
+    "linuxgsm-pvr",
+    "amp-pavlov-vr"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-log",
+   "meaning": "",
+   "example": "-log",
+   "default": "",
+   "sources": [
+    "linuxgsm-pvr"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-stdout",
+   "meaning": "",
+   "example": "-stdout",
+   "default": "",
+   "sources": [
+    "amp-pavlov-vr"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-forcelogflush",
+   "meaning": "",
+   "example": "-forcelogflush",
+   "default": "",
+   "sources": [
+    "amp-pavlov-vr"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "Pavlov/Saved/Config/LinuxServer/Game.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-pvr",
+    "amp-pavlov-vr"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "path": "Pavlov/Saved/Config/RconSettings.txt",
+   "purpose": "Server configuration",
+   "settings": [
+    {
+     "key": "Password",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    },
+    {
+     "key": "Port",
+     "meaning": "",
+     "default": "",
+     "range": ""
+    }
+   ],
+   "sources": [
+    "amp-pavlov-vr"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "Pavlov/Saved/Logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-pvr"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-pvr",
+   "title": "LinuxGSM pvrserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/pvrserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-pavlov-vr",
+   "title": "CubeCoders AMP template pavlov-vr",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/pavlov-vr.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

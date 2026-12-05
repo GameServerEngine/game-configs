@@ -1,0 +1,135 @@
+{
+ "schema": 1,
+ "game_key": "stormworks",
+ "name": "Stormworks: Build and Rescue",
+ "panel_configs": [
+  "stormworks.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 1247090,
+  "client_app_id": 573090
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 25564,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-stormworks"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 25565,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port used for query traffic",
+   "sources": [
+    "amp-stormworks"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "+server_dir",
+   "meaning": "",
+   "example": "+server_dir \"./\"",
+   "default": "\"./\"",
+   "sources": [
+    "amp-stormworks"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-stormworks"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "server_config.xml",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-stormworks"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-stormworks",
+   "title": "CubeCoders AMP template stormworks",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/stormworks.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

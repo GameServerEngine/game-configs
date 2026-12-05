@@ -1,0 +1,174 @@
+{
+ "schema": 1,
+ "game_key": "americantrucksim",
+ "name": "American Truck Simulator",
+ "panel_configs": [
+  "americantrucksim.xml"
+ ],
+ "aliases": [],
+ "engine": "prism3d",
+ "steam": {
+  "server_app_id": 2239530,
+  "client_app_id": 270880
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Main Server Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-american-truck-simulator"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Query Dedicated Port",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-american-truck-simulator"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-ats"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "udp",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-ats"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-nosingle",
+   "meaning": "",
+   "example": "-nosingle",
+   "default": "",
+   "sources": [
+    "linuxgsm-ats",
+    "amp-american-truck-simulator"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "American Truck Simulator/server_config.sii",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-american-truck-simulator"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ats",
+   "title": "LinuxGSM atsserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/atsserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-american-truck-simulator",
+   "title": "CubeCoders AMP template american-truck-simulator",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/american-truck-simulator.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-ats",
+   "title": "node-gamedig lib/games.js entry ats",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "ats",
+  "query_protocol": "source",
+  "default_query_port": 27016,
+  "query_offset": null,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-ats": {
+    "game_port": 27015,
+    "query_port": 27016,
+    "offset": 1,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-ats"
+  ],
+  "verified": "one_source"
+ }
+}

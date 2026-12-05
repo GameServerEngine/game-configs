@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "game_key": "quakeworld",
+ "name": "QuakeWorld",
+ "panel_configs": [
+  "quakeworld.xml"
+ ],
+ "aliases": [],
+ "engine": "quake",
+ "steam": {
+  "server_app_id": null,
+  "client_app_id": null
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 27500,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": 0,
+   "set_by": "start parameter -port",
+   "notes": "",
+   "sources": [
+    "linuxgsm-qw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port 27500",
+   "default": "27500",
+   "sources": [
+    "linuxgsm-qw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-game",
+   "meaning": "",
+   "example": "-game ktx",
+   "default": "ktx",
+   "sources": [
+    "linuxgsm-qw"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+exec",
+   "meaning": "",
+   "example": "+exec qwserver.cfg",
+   "default": "qwserver.cfg",
+   "sources": [
+    "linuxgsm-qw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "ktx/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-qw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [
+  {
+   "path": "ktx/logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-qw"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-qw",
+   "title": "LinuxGSM qwserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/qwserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-quakeworld",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "quakeworld",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-07",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-quakeworld": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-07"
+   }
+  },
+  "sources": [
+   "lgsl-quakeworld"
+  ],
+  "verified": "one_source"
+ }
+}

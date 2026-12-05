@@ -1,0 +1,167 @@
+{
+ "schema": 1,
+ "game_key": "craftopia",
+ "name": "Craftopia",
+ "panel_configs": [
+  "craftopia.xml"
+ ],
+ "aliases": [],
+ "engine": "unity3d",
+ "steam": {
+  "server_app_id": 1670340,
+  "client_app_id": 1307550
+ },
+ "platforms": [
+  "linux",
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-ct"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 6587,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port used for main game traffic",
+   "sources": [
+    "amp-craftopia"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-batchmode",
+   "meaning": "",
+   "example": "-batchmode",
+   "default": "",
+   "sources": [
+    "linuxgsm-ct",
+    "amp-craftopia"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-showlogs",
+   "meaning": "",
+   "example": "-showlogs",
+   "default": "",
+   "sources": [
+    "linuxgsm-ct",
+    "amp-craftopia"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-Host.port \"",
+   "meaning": "This setting is managed under the Edit Ports button in ADS.",
+   "example": "",
+   "default": "6587",
+   "sources": [
+    "amp-craftopia"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-Host.maxPlayerNumber \"",
+   "meaning": "Maximum number of player can join into the server. (1-127)",
+   "example": "",
+   "default": "7",
+   "sources": [
+    "amp-craftopia"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "ServerSetting.ini",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-ct",
+    "amp-craftopia"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-ct",
+   "title": "LinuxGSM ctserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/ctserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-craftopia",
+   "title": "CubeCoders AMP template craftopia",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/craftopia.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

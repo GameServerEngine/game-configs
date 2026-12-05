@@ -1,0 +1,215 @@
+{
+ "schema": 1,
+ "game_key": "necesse",
+ "name": "Necesse",
+ "panel_configs": [
+  "necesse.xml"
+ ],
+ "aliases": [],
+ "engine": "null",
+ "steam": {
+  "server_app_id": 1169370,
+  "client_app_id": 1169040
+ },
+ "platforms": [
+  "linux"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": null,
+   "protocol": "udp",
+   "purpose": "Game",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "linuxgsm-nec"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 14159,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-necesse"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-localdir",
+   "meaning": "",
+   "example": "-localdir",
+   "default": "",
+   "sources": [
+    "linuxgsm-nec",
+    "amp-necesse"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "name": "-world",
+   "meaning": "",
+   "example": "-world MyWorld",
+   "default": "MyWorld",
+   "sources": [
+    "linuxgsm-nec"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-jar",
+   "meaning": "",
+   "example": "-jar Server.jar",
+   "default": "Server.jar",
+   "sources": [
+    "amp-necesse"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-nogui",
+   "meaning": "",
+   "example": "-nogui",
+   "default": "",
+   "sources": [
+    "amp-necesse"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-port",
+   "meaning": "",
+   "example": "-port",
+   "default": "",
+   "sources": [
+    "amp-necesse"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-ip",
+   "meaning": "",
+   "example": "-ip",
+   "default": "",
+   "sources": [
+    "amp-necesse"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-world \"",
+   "meaning": "Sets the world file to load (or create if it does not exist) at startup. Recommended to be a single word",
+   "example": "",
+   "default": "world",
+   "sources": [
+    "amp-necesse"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-owner \"",
+   "meaning": "Sets the name of a connecting player who will get owner permissions",
+   "example": "",
+   "default": "",
+   "sources": [
+    "amp-necesse"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "cfg/server.cfg",
+   "purpose": "Main server configuration",
+   "settings": [],
+   "sources": [
+    "linuxgsm-nec",
+    "amp-necesse"
+   ],
+   "verified": "two_sources"
+  }
+ ],
+ "logs": [
+  {
+   "path": "logs",
+   "purpose": "Game log folder",
+   "patterns": [],
+   "sources": [
+    "linuxgsm-nec"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "linuxgsm-nec",
+   "title": "LinuxGSM necserver default config and info scripts",
+   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/necserver/_default.cfg",
+   "kind": "linuxgsm",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "amp-necesse",
+   "title": "CubeCoders AMP template necesse",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/necesse.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
+}

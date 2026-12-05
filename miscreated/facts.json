@@ -1,0 +1,223 @@
+{
+ "schema": 1,
+ "game_key": "miscreated",
+ "name": "Miscreated",
+ "panel_configs": [
+  "miscreated.xml"
+ ],
+ "aliases": [],
+ "engine": "",
+ "steam": {
+  "server_app_id": 302200,
+  "client_app_id": 299740
+ },
+ "platforms": [
+  "windows"
+ ],
+ "official_docs": [],
+ "ports": [
+  {
+   "port": 64090,
+   "protocol": "udp",
+   "purpose": "Game Port",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "Port for game traffic",
+   "sources": [
+    "amp-miscreated",
+    "lgsl-miscreated"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 64091,
+   "protocol": "udp",
+   "purpose": "Steam Port",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "Port for Steam traffic",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 64092,
+   "protocol": "udp",
+   "purpose": "Query Port",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "Port for Steam query traffic",
+   "sources": [
+    "amp-miscreated",
+    "lgsl-miscreated"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 64093,
+   "protocol": "udp",
+   "purpose": "VOIP Port",
+   "offset_from_game_port": 3,
+   "set_by": "",
+   "notes": "Port for VOIP traffic",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 64094,
+   "protocol": "tcp",
+   "purpose": "RCON Port",
+   "offset_from_game_port": 4,
+   "set_by": "",
+   "notes": "Port for RCON traffic",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "-sv_port",
+   "meaning": "",
+   "example": "-sv_port",
+   "default": "",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-sv_bind",
+   "meaning": "",
+   "example": "-sv_bind",
+   "default": "",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-mis_gameserverid",
+   "meaning": "",
+   "example": "-mis_gameserverid",
+   "default": "",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "-a",
+   "meaning": "",
+   "example": "-a wine",
+   "default": "wine",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_servername \"",
+   "meaning": "Sets the name of the server to be displayed on the server list",
+   "example": "",
+   "default": "AMP Powered Miscreated Server",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+map \"",
+   "meaning": "Sets the map for the server. If 'Custom' is selected, the Custom Map Name must also be set",
+   "example": "",
+   "default": "islands",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "name": "+sv_maxplayers \"",
+   "meaning": "Sets the maximum number of players allowed on the server",
+   "example": "",
+   "default": "36",
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "config_files": [
+  {
+   "path": "hosting.cfg",
+   "purpose": "Server configuration",
+   "settings": [],
+   "sources": [
+    "amp-miscreated"
+   ],
+   "verified": "one_source"
+  }
+ ],
+ "logs": [],
+ "scripting": {
+  "languages": [],
+  "files": [],
+  "finding_errors": "",
+  "common_errors": [],
+  "sources": [],
+  "verified": "unverified"
+ },
+ "players": [],
+ "admin": [],
+ "known_problems": [],
+ "resources": {
+  "ram_mb_min": null,
+  "disk_gb": null,
+  "notes": "",
+  "sources": [],
+  "verified": "unverified"
+ },
+ "sources": [
+  {
+   "id": "amp-miscreated",
+   "title": "CubeCoders AMP template miscreated",
+   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/miscreated.kvp",
+   "kind": "amp",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-miscreated",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "miscreated",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 64092,
+  "query_offset": 2,
+  "seen": {
+   "lgsl-miscreated": {
+    "game_port": 64090,
+    "query_port": 64092,
+    "offset": 2,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-miscreated"
+  ],
+  "verified": "one_source"
+ }
+}
