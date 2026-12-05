@@ -1419,7 +1419,7 @@
   "game_key": "dayz",
   "name": "DayZ",
   "schema": 1,
-  "sha256": "6f8cd2c03184d230537dbe7b5d72a1290609232a4798e7b4dd48495775605ff7",
+  "sha256": "588c233f5a8e634a9aae0c510606d7a68560d93844674be789374d01fe6713c4",
   "updated": "2026-12-04",
   "coverage": {
    "ports": 6,
@@ -1432,8 +1432,8 @@
    "scripting": 6,
    "sources": 7,
    "verified": {
-    "tested": 17,
-    "two_sources": 5,
+    "tested": 16,
+    "two_sources": 6,
     "one_source": 24,
     "unverified": 1
    }

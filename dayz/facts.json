@@ -1,980 +1,979 @@
 {
- "schema": 1,
- "game_key": "dayz",
- "name": "DayZ",
- "curated": true,
- "panel_configs": [
-  "dayz.xml"
- ],
- "aliases": [
-  "DayZ Standalone",
-  "DayZ Server"
- ],
- "engine": "Enfusion",
- "steam": {
-  "server_app_id": 223350,
-  "client_app_id": 221100
- },
- "platforms": [
-  "windows",
-  "linux"
- ],
- "official_docs": [
-  {
-   "title": "DayZ:Server Configuration (serverDZ.cfg)",
-   "url": "https://community.bistudio.com/wiki/DayZ:Server_Configuration"
-  },
-  {
-   "title": "DayZ:Startup Parameters",
-   "url": "https://community.bistudio.com/wiki/DayZ:Startup_Parameters"
-  },
-  {
-   "title": "DayZ:Hosting a Linux Server",
-   "url": "https://community.bistudio.com/wiki/DayZ:Hosting_a_Linux_Server"
-  },
-  {
-   "title": "DayZ:Server Requirements",
-   "url": "https://community.bistudio.com/wiki/DayZ:Server_Requirements"
-  },
-  {
-   "title": "DayZ:Server Messages",
-   "url": "https://community.bistudio.com/wiki/DayZ:Server_Messages"
-  },
-  {
-   "title": "DayZ:Administration Logs (not yet read: wiki blocked automated fetch)",
-   "url": "https://community.bistudio.com/wiki/DayZ:Administration_Logs"
-  },
-  {
-   "title": "DayZ:Central Economy Configuration (not yet read: wiki blocked automated fetch)",
-   "url": "https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration"
-  }
- ],
- "ports": [
-  {
-   "port": 2300,
-   "protocol": "udp",
-   "purpose": "Game port",
-   "offset_from_game_port": 0,
-   "set_by": "start parameter -port=",
-   "notes": "Observed with -port=2300. LinuxGSM and AMP list 2302 as the default and the BI Linux guide uses 2301 in its example, so the number is whatever -port says.",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "bi-hosting-linux-server",
-    "linuxgsm-dayz",
-    "amp-dayz-original"
-   ],
-   "verified": "tested"
-  },
-  {
-   "port": 2301,
-   "protocol": "udp",
-   "purpose": "Steam query port (server browser)",
-   "offset_from_game_port": 1,
-   "set_by": "serverDZ.cfg steamQueryPort",
-   "notes": "Observed listening with steamQueryPort = 2301. The config comment says it defines the Steam query port and should fix the server not showing in the client server browser. Keep it free and different from the game port.",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  },
-  {
-   "port": 2302,
-   "protocol": "udp",
-   "purpose": "Also bound by the server process",
-   "offset_from_game_port": 2,
-   "set_by": "",
-   "notes": "Seen listening on the game port + 2 and + 3; the sources read do not say what they are for. Open the whole range game port .. game port + 3 in the firewall.",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  },
-  {
-   "port": 2303,
-   "protocol": "udp",
-   "purpose": "Also bound by the server process",
-   "offset_from_game_port": 3,
-   "set_by": "",
-   "notes": "See the previous entry.",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  },
-  {
-   "port": null,
-   "protocol": "udp",
-   "purpose": "BattlEye",
-   "offset_from_game_port": 4,
-   "set_by": "",
-   "notes": "LinuxGSM puts BattlEye at game port + 4. AMP lists BattlEye at +2 and a separate RCon port at +3, so the two sources disagree. Not seen listening in the observed server (only +0 to +3 UDP).",
-   "sources": [
-    "linuxgsm-dayz"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "port": 2310,
-   "protocol": "tcp",
-   "purpose": "Community launcher listener (DZSALModServer)",
-   "offset_from_game_port": 10,
-   "set_by": "",
-   "notes": "The community launcher DZSALModServer.exe (a third-party wrapper that starts DayZServer_x64.exe with the same command line) was seen listening on TCP game port + 10. Not part of DayZ itself.",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  }
- ],
- "parameters": [
-  {
-   "name": "-mod=",
-   "meaning": "Semicolon separated list of mod folders (for example @CF;@COT) that clients must also have.",
-   "example": "-mod=@CF;@COT;@Flip",
-   "default": "",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "amp-dayz-original",
-    "linuxgsm-dayz"
-   ],
-   "verified": "tested"
-  },
-  {
-   "name": "-servermod=",
-   "meaning": "Semicolon separated list of mod folders that are loaded on the server only; clients do not need them.",
-   "example": "-servermod=@WelcomeMessages",
-   "default": "",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "amp-dayz-original",
-    "linuxgsm-dayz"
-   ],
-   "verified": "tested"
-  },
-  {
-   "name": "-ip=",
-   "meaning": "IP address the server binds to.",
-   "example": "-ip=203.0.113.10",
-   "default": "0.0.0.0",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "amp-dayz-original",
-    "linuxgsm-dayz"
-   ],
-   "verified": "tested"
-  },
-  {
-   "name": "-port=",
-   "meaning": "Game port (UDP). The Steam query port is set separately with steamQueryPort in serverDZ.cfg.",
-   "example": "-port=2300",
-   "default": "2302",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "bi-hosting-linux-server",
-    "amp-dayz-original",
-    "linuxgsm-dayz"
-   ],
-   "verified": "tested"
-  },
-  {
-   "name": "-config=",
-   "meaning": "Name of the server config file to load.",
-   "example": "-config=serverDZ.cfg",
-   "default": "serverDZ.cfg",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "bi-hosting-linux-server",
-    "amp-dayz-original",
-    "linuxgsm-dayz"
-   ],
-   "verified": "tested"
-  },
-  {
-   "name": "-profiles=",
-   "meaning": "Folder where the server writes its profile data and logs; the RPT file was found there.",
-   "example": "-profiles=profile",
-   "default": "",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "bi-hosting-linux-server"
-   ],
-   "verified": "tested"
-  },
-  {
-   "name": "-BEpath=",
-   "meaning": "Folder that holds the BattlEye files.",
-   "example": "-BEpath=battleye",
-   "default": "",
-   "sources": [
-    "bi-hosting-linux-server",
-    "linuxgsm-dayz"
-   ],
-   "verified": "two_sources"
-  },
-  {
-   "name": "-dologs",
-   "meaning": "Enables the extra logging that logAverageFps, logMemory and logPlayers in serverDZ.cfg depend on.",
-   "example": "-dologs",
-   "default": "",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "bi-hosting-linux-server",
-    "linuxgsm-dayz",
-    "amp-dayz-original"
-   ],
-   "verified": "two_sources"
-  },
-  {
-   "name": "-adminlog",
-   "meaning": "Writes the admin log (player hits, placements and similar) to the profiles folder; adminLog* keys in serverDZ.cfg select what is logged.",
-   "example": "-adminlog",
-   "default": "",
-   "sources": [
-    "game3-server52-2026-12-05",
-    "bi-hosting-linux-server",
-    "linuxgsm-dayz",
-    "amp-dayz-original"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "name": "-freezecheck",
-   "meaning": "Watchdog for a frozen server process.",
-   "example": "-freezecheck",
-   "default": "",
-   "sources": [
-    "bi-hosting-linux-server",
-    "linuxgsm-dayz",
-    "amp-dayz-original"
-   ],
-   "verified": "two_sources"
-  },
-  {
-   "name": "-netlog",
-   "meaning": "Network log, used in the BI Linux guide.",
-   "example": "-netlog",
-   "default": "",
-   "sources": [
-    "bi-hosting-linux-server"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "name": "-limitFPS=",
-   "meaning": "Limits server frames per second.",
-   "example": "-limitFPS=60",
-   "default": "60",
-   "sources": [
-    "linuxgsm-dayz"
-   ],
-   "verified": "one_source"
-  }
- ],
- "config_files": [
-  {
-   "path": "serverDZ.cfg",
-   "purpose": "Main server configuration; the file named by -config=. Comments after // explain each key. Passwords seen in it must be kept private.",
-   "settings": [
-    {
-     "key": "hostname",
-     "meaning": "Server name shown in the browser.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "password",
-     "meaning": "Password to join the server (empty = none).",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "passwordAdmin",
-     "meaning": "Password to become a server admin in game.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "description",
-     "meaning": "Server description text.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "enableWhitelist",
-     "meaning": "Enable the whitelist.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "disableBanlist",
-     "meaning": "Disables the use of ban.txt.",
-     "default": "false",
-     "range": ""
-    },
-    {
-     "key": "disablePrioritylist",
-     "meaning": "Disables the use of priority.txt.",
-     "default": "false",
-     "range": ""
-    },
-    {
-     "key": "maxPlayers",
-     "meaning": "Maximum number of players.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "verifySignatures",
-     "meaning": "Verifies .pbo files against .bisign files; the config says only 2 is supported.",
-     "default": "",
-     "range": "2"
-    },
-    {
-     "key": "forceSameBuild",
-     "meaning": "When 1 the server only lets in clients with the same .exe revision as the server.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "disableVoN",
-     "meaning": "Turns voice over network off or on.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "vonCodecQuality",
-     "meaning": "Voice over network codec quality, higher is better.",
-     "default": "",
-     "range": "0-20"
-    },
-    {
-     "key": "disable3rdPerson",
-     "meaning": "Toggles the third person view.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "disableCrosshair",
-     "meaning": "Toggles the crosshair.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "serverTime",
-     "meaning": "Initial in-game time: \"SystemTime\" (machine local time) or a fixed value in YYYY/MM/DD/HH/MM format.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "serverTimeAcceleration",
-     "meaning": "Time multiplier; 24 makes a whole day pass in one hour.",
-     "default": "",
-     "range": "0.1-64"
-    },
-    {
-     "key": "serverNightTimeAcceleration",
-     "meaning": "Night time multiplier, also multiplied by serverTimeAcceleration.",
-     "default": "",
-     "range": "0.1-64"
-    },
-    {
-     "key": "serverTimePersistent",
-     "meaning": "Saves the server time to storage and reuses it at the next start.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "guaranteedUpdates",
-     "meaning": "Communication protocol used with the game server; the config says use only 1.",
-     "default": "",
-     "range": "1"
-    },
-    {
-     "key": "loginQueueConcurrentPlayers",
-     "meaning": "Number of players processed at the same time during login, to avoid a performance drop when many connect at once.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "loginQueueMaxPlayers",
-     "meaning": "Maximum number of players that can wait in the login queue.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "instanceId",
-     "meaning": "Instance id; identifies the number of instances per machine and their storage folders with the persistence files.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "storageAutoFix",
-     "meaning": "Checks the persistence files and replaces corrupted ones with empty ones.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "Missions.DayZ.template",
-     "meaning": "Mission loaded at start, written <MissionName>.<TerrainName>, for example dayzOffline.chernarusplus. The observed server used dayzOffline.nasdara.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "respawnTime",
-     "meaning": "Seconds before a player can get a new character after dying.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "motd[]",
-     "meaning": "Message(s) of the day shown in the in-game chat.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "motdInterval",
-     "meaning": "Seconds between motd messages.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "timeStampFormat",
-     "meaning": "Timestamp format in the .RPT file.",
-     "default": "",
-     "range": "Full or Short"
-    },
-    {
-     "key": "logAverageFps",
-     "meaning": "Logs the average server FPS every N seconds; needs -dologs.",
-     "default": "0",
-     "range": ""
-    },
-    {
-     "key": "logMemory",
-     "meaning": "Logs server memory usage every N seconds; needs -dologs.",
-     "default": "0",
-     "range": ""
-    },
-    {
-     "key": "logPlayers",
-     "meaning": "Logs the number of connected players every N seconds; needs -dologs.",
-     "default": "0",
-     "range": ""
-    },
-    {
-     "key": "logFile",
-     "meaning": "Saves the server console log to this file in the folder with the other server logs.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "adminLogPlayerHitsOnly",
-     "meaning": "1 logs player hits only, 0 logs all hits (animals and infected too).",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "adminLogPlacement",
-     "meaning": "1 logs placement actions (traps, tents).",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "adminLogBuildActions",
-     "meaning": "1 logs base building actions (build, dismantle, destroy).",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "adminLogPlayerList",
-     "meaning": "1 logs a player list with positions every 5 minutes.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "disableMultiAccountMitigation",
-     "meaning": "Disables multi account mitigation on consoles when true.",
-     "default": "false",
-     "range": ""
-    },
-    {
-     "key": "enableDebugMonitor",
-     "meaning": "Shows character information in a debug window in a screen corner.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "steamQueryPort",
-     "meaning": "Steam query port; should fix the server not being visible in the client server browser.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "allowFilePatching",
-     "meaning": "When 1, clients that run with -filePatching may connect.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "simulatedPlayersBatch",
-     "meaning": "Limit of players simulated per frame (server performance).",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "multithreadedReplication",
-     "meaning": "Multi-threaded processing of the replication system; the worker thread count follows the job system settings (maxcores, reservedcores) in dayzSettings.xml.",
-     "default": "",
-     "range": "0-1"
-    },
-    {
-     "key": "speedhackDetection",
-     "meaning": "Speedhack detection strictness, 1 strict to 10 benevolent (can be a float).",
-     "default": "",
-     "range": "1-10"
-    }
-   ],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  },
-  {
-   "path": "battleye/beserver_x64.cfg",
-   "purpose": "BattlEye server config: RCon settings (RConPassword, RConPort, RConIP, RestrictRCon). The battleye folder exists on the observed server; the file and key names come from the AMP template.",
-   "settings": [
-    {
-     "key": "RConPassword",
-     "meaning": "Password for BattlEye RCon (keep private).",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "RConPort",
-     "meaning": "Port for BattlEye RCon.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "RConIP",
-     "meaning": "IP for BattlEye RCon.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "RestrictRCon",
-     "meaning": "Restricts RCon commands when 1.",
-     "default": "",
-     "range": ""
-    }
-   ],
-   "sources": [
-    "amp-dayz-original"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "path": "ban.txt",
-   "purpose": "Ban list; ignored when disableBanlist is true. File present on the observed server.",
-   "settings": [],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  },
-  {
-   "path": "priority.txt",
-   "purpose": "Priority (queue bypass) list; ignored when disablePrioritylist is true. Named in the serverDZ.cfg comment.",
-   "settings": [],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "path": "dayzSettings.xml",
-   "purpose": "Job system settings (maxcores, reservedcores) used by multithreadedReplication. Listed as dayzsetting.xml on the Windows host.",
-   "settings": [],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "path": "mpmissions/<mission>/db/messages.xml",
-   "purpose": "Server messages (one per <message>): text with deadline minutes, flags for on connect, repeat, countdown and shutdown. The shutdown flag with a countdown is the graceful scheduled restart.",
-   "settings": [
-    {
-     "key": "deadline",
-     "meaning": "Minutes until the message deadline (countdown flag sends warnings at 90, 60, 45, 30, 20, 15, 10, 5, 2, 1 minutes before).",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "shutdown",
-     "meaning": "1 = shut the server down when the countdown reaches zero; ignored without the countdown flag.",
-     "default": "",
-     "range": ""
-    },
-    {
-     "key": "text",
-     "meaning": "Message text.",
-     "default": "",
-     "range": ""
-    }
-   ],
-   "sources": [
-    "bi-server-messages"
-   ],
-   "verified": "one_source"
-  }
- ],
- "logs": [
-  {
-   "path": "profile/DayZServer_x64_<date>_<time>.RPT",
-   "purpose": "Main server log, one file per start, in the -profiles folder. Contains Central Economy lines ([CE]), entity warnings and script errors.",
-   "patterns": [
-    {
-     "meaning": "Central Economy loot spawn warning: container capacity lower than the event wants",
-     "example": "[CE][SpawnRandomLoot] (StaticContainerLocked) :: Type: Land_Mil_ContainerHabitat_Armory_Locked_Green_DE :: !!! Wanting to spawn more loot than possible (7 > 4)"
-    },
-    {
-     "meaning": "Central Economy vehicle/event respawn could not place everything",
-     "example": "!!! [CE][VehicleRespawner] (PRIContainerLocked) :: Respawning: \"StaticContainerLocked\" - Failed to spawn the requested amount (1 < 2) within 6 attempts."
-    },
-    {
-     "meaning": "Loot item hard to place (performance hint)",
-     "example": "[CE][LootRespawner] (PRIDummy) :: Item [101] is hard to place, performance drops: \"BoonieHat_Desert\""
-    },
-    {
-     "meaning": "World object without a config class (map or mod content mismatch), warning only",
-     "example": "ENTITY    (W): dz\\structures_takistan\\industrial\\pipes\\desert_pipe_med_9m.p3d: house, config class missing"
-    }
-   ],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  },
-  {
-   "path": "error_<date>_<time>.log",
-   "purpose": "Files with this name appear in the server root, several per day on the observed server. Contents were not examined.",
-   "patterns": [],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "path": "profile/server_console.log",
-   "purpose": "Console log, name set by logFile in serverDZ.cfg.",
-   "patterns": [],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "path": "DZSALModServer.log",
-   "purpose": "Log of the community launcher DZSALModServer.exe, in the server root.",
-   "patterns": [],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  }
- ],
- "scripting": {
-  "languages": [
-   "Enforce Script (unconfirmed)"
+  "schema": 1,
+  "game_key": "dayz",
+  "name": "DayZ",
+  "curated": true,
+  "panel_configs": [
+    "dayz.xml"
   ],
-  "files": [
-   {
-    "path": "mpmissions/<mission>/",
-    "purpose": "Mission folder; its name is <MissionName>.<TerrainName> and is selected by the template line in serverDZ.cfg (observed: dayzOffline.nasdara)."
-   },
-   {
-    "path": "mpmissions/<mission>/init.c",
-    "purpose": "[unconfirmed] Mission start script."
-   },
-   {
-    "path": "mpmissions/<mission>/cfgeconomycore.xml",
-    "purpose": "[unconfirmed] Central Economy core settings."
-   },
-   {
-    "path": "mpmissions/<mission>/db/types.xml",
-    "purpose": "[unconfirmed] Item loot definitions for the Central Economy (the [CE] lines in the RPT come from it)."
-   },
-   {
-    "path": "mpmissions/<mission>/db/messages.xml",
-    "purpose": "Server messages and scheduled shutdown (see config_files)."
-   }
+  "aliases": [
+    "DayZ Standalone",
+    "DayZ Server"
   ],
-  "finding_errors": "[unconfirmed] Script and mod errors are written to the .RPT file in the -profiles folder; search it for lines containing SCRIPT, ERROR or the mod name, and read the lines just before the first one. Script log files may also be written to the profiles folder. The Central Economy ([CE]) warnings in the RPT are about types/events data, not scripts.",
-  "common_errors": [
-   {
-    "symptom": "RPT: '!!! Wanting to spawn more loot than possible (7 > 4)' and 'Sum of container LootMax is lower than event child LootMax'",
-    "cause": "The loot an event wants to spawn exceeds the summed loot capacity of its containers (the line prints both numbers).",
-    "fix": "Raise the container loot maximum or lower the event's child loot maximum so the sum covers it."
-   }
+  "engine": "Enfusion",
+  "steam": {
+    "server_app_id": 223350,
+    "client_app_id": 221100
+  },
+  "platforms": [
+    "windows",
+    "linux"
   ],
+  "official_docs": [
+    {
+      "title": "DayZ:Server Configuration (serverDZ.cfg)",
+      "url": "https://community.bistudio.com/wiki/DayZ:Server_Configuration"
+    },
+    {
+      "title": "DayZ:Startup Parameters",
+      "url": "https://community.bistudio.com/wiki/DayZ:Startup_Parameters"
+    },
+    {
+      "title": "DayZ:Hosting a Linux Server",
+      "url": "https://community.bistudio.com/wiki/DayZ:Hosting_a_Linux_Server"
+    },
+    {
+      "title": "DayZ:Server Requirements",
+      "url": "https://community.bistudio.com/wiki/DayZ:Server_Requirements"
+    },
+    {
+      "title": "DayZ:Server Messages",
+      "url": "https://community.bistudio.com/wiki/DayZ:Server_Messages"
+    },
+    {
+      "title": "DayZ:Administration Logs (not yet read: wiki blocked automated fetch)",
+      "url": "https://community.bistudio.com/wiki/DayZ:Administration_Logs"
+    },
+    {
+      "title": "DayZ:Central Economy Configuration (not yet read: wiki blocked automated fetch)",
+      "url": "https://community.bistudio.com/wiki/DayZ:Central_Economy_Configuration"
+    }
+  ],
+  "ports": [
+    {
+      "port": 2300,
+      "protocol": "udp",
+      "purpose": "Game port",
+      "offset_from_game_port": 0,
+      "set_by": "start parameter -port=",
+      "notes": "Observed with -port=2300. LinuxGSM and AMP list 2302 as the default and the BI Linux guide uses 2301 in its example, so the number is whatever -port says.",
+      "sources": [
+        "game3-server52-2026-12-05",
+        "bi-hosting-linux-server",
+        "linuxgsm-dayz",
+        "amp-dayz-original"
+      ],
+      "verified": "tested"
+    },
+    {
+      "port": 2301,
+      "protocol": "udp",
+      "purpose": "Bound by the server process (seen listening). Commonly described as the Steam query port, not confirmed here: the query port is set with steamQueryPort in serverDZ.cfg.",
+      "offset_from_game_port": 1,
+      "set_by": "serverDZ.cfg steamQueryPort",
+      "notes": "Observed listening with steamQueryPort = 2301. The config comment says it defines the Steam query port and should fix the server not showing in the client server browser. Keep it free and different from the game port.",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    },
+    {
+      "port": 2302,
+      "protocol": "udp",
+      "purpose": "Also bound by the server process",
+      "offset_from_game_port": 2,
+      "set_by": "",
+      "notes": "Seen listening on the game port + 2 and + 3; the sources read do not say what they are for. Open the whole range game port .. game port + 3 in the firewall.",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    },
+    {
+      "port": 2303,
+      "protocol": "udp",
+      "purpose": "Also bound by the server process",
+      "offset_from_game_port": 3,
+      "set_by": "",
+      "notes": "See the previous entry.",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    },
+    {
+      "port": null,
+      "protocol": "udp",
+      "purpose": "BattlEye",
+      "offset_from_game_port": 4,
+      "set_by": "",
+      "notes": "LinuxGSM puts BattlEye at game port + 4. AMP lists BattlEye at +2 and a separate RCon port at +3, so the two sources disagree. Not seen listening in the observed server (only +0 to +3 UDP).",
+      "sources": [
+        "linuxgsm-dayz"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "port": 2310,
+      "protocol": "tcp",
+      "purpose": "Community launcher listener (DZSALModServer)",
+      "offset_from_game_port": 10,
+      "set_by": "",
+      "notes": "The community launcher DZSALModServer.exe (a third-party wrapper that starts DayZServer_x64.exe with the same command line) was seen listening on TCP game port + 10. Not part of DayZ itself.",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "-mod=",
+      "meaning": "Semicolon separated list of mod folders (for example @CF;@COT) that clients must also have.",
+      "example": "-mod=@CF;@COT;@Flip",
+      "default": "",
+      "sources": [
+        "game3-server52-2026-12-05",
+        "amp-dayz-original",
+        "linuxgsm-dayz"
+      ],
+      "verified": "tested"
+    },
+    {
+      "name": "-servermod=",
+      "meaning": "Semicolon separated list of mod folders that are loaded on the server only; clients do not need them.",
+      "example": "-servermod=@WelcomeMessages",
+      "default": "",
+      "sources": [
+        "amp-dayz-original",
+        "linuxgsm-dayz"
+      ],
+      "verified": "two_sources"
+    },
+    {
+      "name": "-ip=",
+      "meaning": "IP address the server binds to.",
+      "example": "-ip=203.0.113.10",
+      "default": "0.0.0.0",
+      "sources": [
+        "game3-server52-2026-12-05",
+        "amp-dayz-original",
+        "linuxgsm-dayz"
+      ],
+      "verified": "tested"
+    },
+    {
+      "name": "-port=",
+      "meaning": "Game port (UDP). The Steam query port is set separately with steamQueryPort in serverDZ.cfg.",
+      "example": "-port=2300",
+      "default": "2302",
+      "sources": [
+        "game3-server52-2026-12-05",
+        "bi-hosting-linux-server",
+        "amp-dayz-original",
+        "linuxgsm-dayz"
+      ],
+      "verified": "tested"
+    },
+    {
+      "name": "-config=",
+      "meaning": "Name of the server config file to load.",
+      "example": "-config=serverDZ.cfg",
+      "default": "serverDZ.cfg",
+      "sources": [
+        "game3-server52-2026-12-05",
+        "bi-hosting-linux-server",
+        "amp-dayz-original",
+        "linuxgsm-dayz"
+      ],
+      "verified": "tested"
+    },
+    {
+      "name": "-profiles=",
+      "meaning": "Folder where the server writes its profile data and logs; the RPT file was found there.",
+      "example": "-profiles=profile",
+      "default": "",
+      "sources": [
+        "game3-server52-2026-12-05",
+        "bi-hosting-linux-server"
+      ],
+      "verified": "tested"
+    },
+    {
+      "name": "-BEpath=",
+      "meaning": "Folder that holds the BattlEye files.",
+      "example": "-BEpath=battleye",
+      "default": "",
+      "sources": [
+        "bi-hosting-linux-server",
+        "linuxgsm-dayz"
+      ],
+      "verified": "two_sources"
+    },
+    {
+      "name": "-dologs",
+      "meaning": "Enables the extra logging that logAverageFps, logMemory and logPlayers in serverDZ.cfg depend on.",
+      "example": "-dologs",
+      "default": "",
+      "sources": [
+        "game3-server52-2026-12-05",
+        "bi-hosting-linux-server",
+        "linuxgsm-dayz",
+        "amp-dayz-original"
+      ],
+      "verified": "two_sources"
+    },
+    {
+      "name": "-adminlog",
+      "meaning": "Writes the admin log (player hits, placements and similar) to the profiles folder; adminLog* keys in serverDZ.cfg select what is logged.",
+      "example": "-adminlog",
+      "default": "",
+      "sources": [
+        "game3-server52-2026-12-05",
+        "bi-hosting-linux-server",
+        "linuxgsm-dayz",
+        "amp-dayz-original"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "name": "-freezecheck",
+      "meaning": "Watchdog for a frozen server process.",
+      "example": "-freezecheck",
+      "default": "",
+      "sources": [
+        "bi-hosting-linux-server",
+        "linuxgsm-dayz",
+        "amp-dayz-original"
+      ],
+      "verified": "two_sources"
+    },
+    {
+      "name": "-netlog",
+      "meaning": "Network log, used in the BI Linux guide.",
+      "example": "-netlog",
+      "default": "",
+      "sources": [
+        "bi-hosting-linux-server"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "name": "-limitFPS=",
+      "meaning": "Limits server frames per second.",
+      "example": "-limitFPS=60",
+      "default": "60",
+      "sources": [
+        "linuxgsm-dayz"
+      ],
+      "verified": "one_source"
+    }
+  ],
+  "config_files": [
+    {
+      "path": "serverDZ.cfg",
+      "purpose": "Main server configuration; the file named by -config=. Comments after // explain each key. Passwords seen in it must be kept private.",
+      "settings": [
+        {
+          "key": "hostname",
+          "meaning": "Server name shown in the browser.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "password",
+          "meaning": "Password to join the server (empty = none).",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "passwordAdmin",
+          "meaning": "Password to become a server admin in game.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "description",
+          "meaning": "Server description text.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "enableWhitelist",
+          "meaning": "Enable the whitelist.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "disableBanlist",
+          "meaning": "Disables the use of ban.txt.",
+          "default": "false",
+          "range": ""
+        },
+        {
+          "key": "disablePrioritylist",
+          "meaning": "Disables the use of priority.txt.",
+          "default": "false",
+          "range": ""
+        },
+        {
+          "key": "maxPlayers",
+          "meaning": "Maximum number of players.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "verifySignatures",
+          "meaning": "Verifies .pbo files against .bisign files; the config says only 2 is supported.",
+          "default": "",
+          "range": "2"
+        },
+        {
+          "key": "forceSameBuild",
+          "meaning": "When 1 the server only lets in clients with the same .exe revision as the server.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "disableVoN",
+          "meaning": "Turns voice over network off or on.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "vonCodecQuality",
+          "meaning": "Voice over network codec quality, higher is better.",
+          "default": "",
+          "range": "0-20"
+        },
+        {
+          "key": "disable3rdPerson",
+          "meaning": "Toggles the third person view.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "disableCrosshair",
+          "meaning": "Toggles the crosshair.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "serverTime",
+          "meaning": "Initial in-game time: \"SystemTime\" (machine local time) or a fixed value in YYYY/MM/DD/HH/MM format.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "serverTimeAcceleration",
+          "meaning": "Time multiplier; 24 makes a whole day pass in one hour.",
+          "default": "",
+          "range": "0.1-64"
+        },
+        {
+          "key": "serverNightTimeAcceleration",
+          "meaning": "Night time multiplier, also multiplied by serverTimeAcceleration.",
+          "default": "",
+          "range": "0.1-64"
+        },
+        {
+          "key": "serverTimePersistent",
+          "meaning": "Saves the server time to storage and reuses it at the next start.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "guaranteedUpdates",
+          "meaning": "Communication protocol used with the game server; the config says use only 1.",
+          "default": "",
+          "range": "1"
+        },
+        {
+          "key": "loginQueueConcurrentPlayers",
+          "meaning": "Number of players processed at the same time during login, to avoid a performance drop when many connect at once.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "loginQueueMaxPlayers",
+          "meaning": "Maximum number of players that can wait in the login queue.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "instanceId",
+          "meaning": "Instance id; identifies the number of instances per machine and their storage folders with the persistence files.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "storageAutoFix",
+          "meaning": "Checks the persistence files and replaces corrupted ones with empty ones.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "Missions.DayZ.template",
+          "meaning": "Mission loaded at start, written <MissionName>.<TerrainName>, for example dayzOffline.chernarusplus. The observed server used dayzOffline.nasdara.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "respawnTime",
+          "meaning": "Seconds before a player can get a new character after dying.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "motd[]",
+          "meaning": "Message(s) of the day shown in the in-game chat.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "motdInterval",
+          "meaning": "Seconds between motd messages.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "timeStampFormat",
+          "meaning": "Timestamp format in the .RPT file.",
+          "default": "",
+          "range": "Full or Short"
+        },
+        {
+          "key": "logAverageFps",
+          "meaning": "Logs the average server FPS every N seconds; needs -dologs.",
+          "default": "0",
+          "range": ""
+        },
+        {
+          "key": "logMemory",
+          "meaning": "Logs server memory usage every N seconds; needs -dologs.",
+          "default": "0",
+          "range": ""
+        },
+        {
+          "key": "logPlayers",
+          "meaning": "Logs the number of connected players every N seconds; needs -dologs.",
+          "default": "0",
+          "range": ""
+        },
+        {
+          "key": "logFile",
+          "meaning": "Saves the server console log to this file in the folder with the other server logs.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "adminLogPlayerHitsOnly",
+          "meaning": "1 logs player hits only, 0 logs all hits (animals and infected too).",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "adminLogPlacement",
+          "meaning": "1 logs placement actions (traps, tents).",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "adminLogBuildActions",
+          "meaning": "1 logs base building actions (build, dismantle, destroy).",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "adminLogPlayerList",
+          "meaning": "1 logs a player list with positions every 5 minutes.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "disableMultiAccountMitigation",
+          "meaning": "Disables multi account mitigation on consoles when true.",
+          "default": "false",
+          "range": ""
+        },
+        {
+          "key": "enableDebugMonitor",
+          "meaning": "Shows character information in a debug window in a screen corner.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "steamQueryPort",
+          "meaning": "Steam query port; should fix the server not being visible in the client server browser.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "allowFilePatching",
+          "meaning": "When 1, clients that run with -filePatching may connect.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "simulatedPlayersBatch",
+          "meaning": "Limit of players simulated per frame (server performance).",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "multithreadedReplication",
+          "meaning": "Multi-threaded processing of the replication system; the worker thread count follows the job system settings (maxcores, reservedcores) in dayzSettings.xml.",
+          "default": "",
+          "range": "0-1"
+        },
+        {
+          "key": "speedhackDetection",
+          "meaning": "Speedhack detection strictness, 1 strict to 10 benevolent (can be a float).",
+          "default": "",
+          "range": "1-10"
+        }
+      ],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    },
+    {
+      "path": "battleye/beserver_x64.cfg",
+      "purpose": "BattlEye server config: RCon settings (RConPassword, RConPort, RConIP, RestrictRCon). The battleye folder exists on the observed server; the file and key names come from the AMP template.",
+      "settings": [
+        {
+          "key": "RConPassword",
+          "meaning": "Password for BattlEye RCon (keep private).",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "RConPort",
+          "meaning": "Port for BattlEye RCon.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "RConIP",
+          "meaning": "IP for BattlEye RCon.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "RestrictRCon",
+          "meaning": "Restricts RCon commands when 1.",
+          "default": "",
+          "range": ""
+        }
+      ],
+      "sources": [
+        "amp-dayz-original"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "path": "ban.txt",
+      "purpose": "Ban list; ignored when disableBanlist is true. File present on the observed server.",
+      "settings": [],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    },
+    {
+      "path": "priority.txt",
+      "purpose": "Priority (queue bypass) list; ignored when disablePrioritylist is true. Named in the serverDZ.cfg comment.",
+      "settings": [],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "path": "dayzSettings.xml",
+      "purpose": "Job system settings (maxcores, reservedcores) used by multithreadedReplication. Listed as dayzsetting.xml on the Windows host.",
+      "settings": [],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "path": "mpmissions/<mission>/db/messages.xml",
+      "purpose": "Server messages (one per <message>): text with deadline minutes, flags for on connect, repeat, countdown and shutdown. The shutdown flag with a countdown is the graceful scheduled restart.",
+      "settings": [
+        {
+          "key": "deadline",
+          "meaning": "Minutes until the message deadline (countdown flag sends warnings at 90, 60, 45, 30, 20, 15, 10, 5, 2, 1 minutes before).",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "shutdown",
+          "meaning": "1 = shut the server down when the countdown reaches zero; ignored without the countdown flag.",
+          "default": "",
+          "range": ""
+        },
+        {
+          "key": "text",
+          "meaning": "Message text.",
+          "default": "",
+          "range": ""
+        }
+      ],
+      "sources": [
+        "bi-server-messages"
+      ],
+      "verified": "one_source"
+    }
+  ],
+  "logs": [
+    {
+      "path": "profile/DayZServer_x64_<date>_<time>.RPT",
+      "purpose": "Main server log, one file per start, in the -profiles folder. Contains Central Economy lines ([CE]), entity warnings and script errors.",
+      "patterns": [
+        {
+          "meaning": "Central Economy loot spawn warning: container capacity lower than the event wants",
+          "example": "[CE][SpawnRandomLoot] (StaticContainerLocked) :: Type: Land_Mil_ContainerHabitat_Armory_Locked_Green_DE :: !!! Wanting to spawn more loot than possible (7 > 4)"
+        },
+        {
+          "meaning": "Central Economy vehicle/event respawn could not place everything",
+          "example": "!!! [CE][VehicleRespawner] (PRIContainerLocked) :: Respawning: \"StaticContainerLocked\" - Failed to spawn the requested amount (1 < 2) within 6 attempts."
+        },
+        {
+          "meaning": "Loot item hard to place (performance hint)",
+          "example": "[CE][LootRespawner] (PRIDummy) :: Item [101] is hard to place, performance drops: \"BoonieHat_Desert\""
+        },
+        {
+          "meaning": "World object without a config class (map or mod content mismatch), warning only",
+          "example": "ENTITY    (W): dz\\structures_takistan\\industrial\\pipes\\desert_pipe_med_9m.p3d: house, config class missing"
+        }
+      ],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    },
+    {
+      "path": "error_<date>_<time>.log",
+      "purpose": "Files with this name appear in the server root, several per day on the observed server. Contents were not examined.",
+      "patterns": [],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "path": "profile/server_console.log",
+      "purpose": "Console log, name set by logFile in serverDZ.cfg.",
+      "patterns": [],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "path": "DZSALModServer.log",
+      "purpose": "Log of the community launcher DZSALModServer.exe, in the server root.",
+      "patterns": [],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    }
+  ],
+  "scripting": {
+    "languages": [
+      "Enforce Script (unconfirmed)"
+    ],
+    "files": [
+      {
+        "path": "mpmissions/<mission>/",
+        "purpose": "Mission folder; its name is <MissionName>.<TerrainName> and is selected by the template line in serverDZ.cfg (observed: dayzOffline.nasdara)."
+      },
+      {
+        "path": "mpmissions/<mission>/init.c",
+        "purpose": "[unconfirmed] Mission start script."
+      },
+      {
+        "path": "mpmissions/<mission>/cfgeconomycore.xml",
+        "purpose": "[unconfirmed] Central Economy core settings."
+      },
+      {
+        "path": "mpmissions/<mission>/db/types.xml",
+        "purpose": "[unconfirmed] Item loot definitions for the Central Economy (the [CE] lines in the RPT come from it)."
+      },
+      {
+        "path": "mpmissions/<mission>/db/messages.xml",
+        "purpose": "Server messages and scheduled shutdown (see config_files)."
+      }
+    ],
+    "finding_errors": "[unconfirmed] Script and mod errors are written to the .RPT file in the -profiles folder; search it for lines containing SCRIPT, ERROR or the mod name, and read the lines just before the first one. Script log files may also be written to the profiles folder. The Central Economy ([CE]) warnings in the RPT are about types/events data, not scripts.",
+    "common_errors": [
+      {
+        "symptom": "RPT: '!!! Wanting to spawn more loot than possible (7 > 4)' and 'Sum of container LootMax is lower than event child LootMax'",
+        "cause": "The loot an event wants to spawn exceeds the summed loot capacity of its containers (the line prints both numbers).",
+        "fix": "Raise the container loot maximum or lower the event's child loot maximum so the sum covers it."
+      }
+    ],
+    "sources": [
+      "game3-server52-2026-12-05"
+    ],
+    "verified": "unverified"
+  },
+  "players": [
+    {
+      "symptom": "Version mismatch / cannot join after a game update",
+      "causes": [
+        "forceSameBuild = 1 and the client .exe revision differs from the server"
+      ],
+      "fixes": [
+        "Update the server (or the client) so both are on the same build",
+        "Set forceSameBuild = 0 only if mixed builds are acceptable"
+      ],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "symptom": "Kicked for signature / bisign check",
+      "causes": [
+        "verifySignatures = 2 checks .pbo files against .bisign files",
+        "The mod's .bikey is not in the server's keys folder"
+      ],
+      "fixes": [
+        "Copy the mod's key (.bikey from its keys folder) into the server keys folder and restart",
+        "Make sure clients run the same mod version"
+      ],
+      "sources": [
+        "game3-server52-2026-12-05",
+        "bi-hosting-linux-server"
+      ],
+      "verified": "two_sources"
+    },
+    {
+      "symptom": "Kicked by BattlEye or cannot connect because of BattlEye",
+      "causes": [
+        "BattlEye files not found: the battleye folder missing or -BEpath pointing elsewhere"
+      ],
+      "fixes": [
+        "Point -BEpath at the folder that holds the BattlEye files"
+      ],
+      "sources": [
+        "bi-hosting-linux-server"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "symptom": "Mod mismatch on join",
+      "causes": [
+        "The client lacks a mod listed in -mod, or has another version",
+        "A mod that is only meant for the server was put in -mod instead of -servermod (unconfirmed)"
+      ],
+      "fixes": [
+        "Players install the mods from -mod",
+        "Server-only mods go in -servermod"
+      ],
+      "sources": [
+        "amp-dayz-original"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "symptom": "Long queue when joining",
+      "causes": [
+        "loginQueueConcurrentPlayers processes few players at once; loginQueueMaxPlayers caps the waiting list"
+      ],
+      "fixes": [
+        "Tune loginQueueConcurrentPlayers; a higher value loads the server more during mass logins"
+      ],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "symptom": "Server does not appear in the client server browser",
+      "causes": [
+        "steamQueryPort not set or blocked by a firewall"
+      ],
+      "fixes": [
+        "Set steamQueryPort in serverDZ.cfg and allow it (UDP)"
+      ],
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    }
+  ],
+  "admin": [
+    {
+      "topic": "Admin password and in-game admin",
+      "how": "passwordAdmin in serverDZ.cfg is the password used to become a server admin in game.",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    },
+    {
+      "topic": "RCon",
+      "how": "BattlEye RCon is configured in battleye/beserver_x64.cfg (RConPassword, RConPort, RConIP, RestrictRCon).",
+      "sources": [
+        "amp-dayz-original"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "topic": "Ban, whitelist and priority lists",
+      "how": "ban.txt is the ban list (disableBanlist turns it off); enableWhitelist = 1 turns the whitelist on; priority.txt is the priority list (disablePrioritylist turns it off).",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "topic": "Scheduled restart with warnings",
+      "how": "Create db/messages.xml in the mission folder with a message that has a deadline (minutes), the countdown flag and shutdown = 1; the server warns players, saves, kicks, locks and shuts down. BI recommends this graceful shutdown to avoid harming player characters and storage saving. An external supervisor must start it again.",
+      "sources": [
+        "bi-server-messages"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "topic": "Mods",
+      "how": "List client mods in -mod= and server-only mods in -servermod= (semicolon separated). Workshop mods are downloaded with SteamCMD (+workshop_download_item 221100 <workshop id>), linked or copied into the server folder, and their keys/*.bikey files go into the server keys folder.",
+      "sources": [
+        "bi-hosting-linux-server",
+        "game3-server52-2026-12-05",
+        "amp-dayz-original"
+      ],
+      "verified": "two_sources"
+    },
+    {
+      "topic": "Install and update",
+      "how": "SteamCMD app_update 223350 for the stable server, 1042420 for the experimental branch; updating uses the same command. Do not run the server as root on Linux.",
+      "sources": [
+        "bi-hosting-linux-server"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "topic": "Community launcher DZSALModServer",
+      "how": "DZSALModServer.exe is a community launcher, not part of DayZ. It takes the usual arguments (-mod, -servermod, -ip, -port, -config, -profiles) and runs DayZServer_x64.exe, which is the process that owns the game UDP ports.",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "tested"
+    },
+    {
+      "topic": "Stopping the server",
+      "how": "On Linux started from a shell, Ctrl+C closes the server; with systemd the BI guide stops it with SIGINT.",
+      "sources": [
+        "bi-hosting-linux-server"
+      ],
+      "verified": "one_source"
+    }
+  ],
+  "known_problems": [
+    {
+      "symptom": "Server fails to start on Windows; the process exits at once with exit code 5 (access denied), nothing useful in the RPT",
+      "cause": "A deny ACE on DayZServer_x64.exe or on a launcher exe (such as DZSALModServer.exe), or a broken ACL on a mod folder such as @COT, stops the account that runs the server from executing or reading it.",
+      "fix": "Reset the file's ACL (icacls <path> /reset, add /T for a folder) so the run-as account inherits normal access, then start again. Check the ACL of the exe files and mod folders first when a Windows server dies instantly.",
+      "evidence": "Real incident: server with DENY ACEs on its game programs, exit code 5.",
+      "sources": [
+        "incident-exit5-deny-acl"
+      ],
+      "verified": "tested"
+    },
+    {
+      "symptom": "Server not visible in the server browser although it runs",
+      "cause": "steamQueryPort missing or blocked",
+      "fix": "Set steamQueryPort in serverDZ.cfg to a free UDP port and open it",
+      "evidence": "serverDZ.cfg comment on steamQueryPort.",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    },
+    {
+      "symptom": "RPT floods with [CE] loot warnings ('Wanting to spawn more loot than possible')",
+      "cause": "Central Economy data asks for more loot than the containers can hold",
+      "fix": "Fix the loot maximums in the economy files; harmless for starting but wastes spawn attempts",
+      "evidence": "Seen repeatedly in the RPT of a running server.",
+      "sources": [
+        "game3-server52-2026-12-05"
+      ],
+      "verified": "one_source"
+    }
+  ],
+  "resources": {
+    "ram_mb_min": 6144,
+    "disk_gb": 2.5,
+    "notes": "BI minimum: Windows Server 2012-2016 or Windows 10+, or Linux; dual core 2.4 GHz; 6 GB RAM; 2.5 GB disk; an SSD is recommended for logs and install. Mods and maps need more disk.",
+    "sources": [
+      "bi-server-requirements"
+    ],
+    "verified": "one_source"
+  },
   "sources": [
-   "game3-server52-2026-12-05"
+    {
+      "id": "game3-server52-2026-12-05",
+      "title": "Running DayZ server on a Windows host: listening ports, launch line, serverDZ.cfg with comments, file listing, RPT tail",
+      "url": "",
+      "kind": "game_files",
+      "licence": "own data",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "bi-hosting-linux-server",
+      "title": "Bohemia Interactive community wiki: DayZ:Hosting a Linux Server",
+      "url": "https://community.bistudio.com/wiki/DayZ:Hosting_a_Linux_Server",
+      "kind": "official",
+      "licence": "Bohemia Interactive wiki; reference only, text not copied",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "bi-server-requirements",
+      "title": "Bohemia Interactive community wiki: DayZ:Server Requirements",
+      "url": "https://community.bistudio.com/wiki/DayZ:Server_Requirements",
+      "kind": "official",
+      "licence": "Bohemia Interactive wiki; reference only, text not copied",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "bi-server-messages",
+      "title": "Bohemia Interactive community wiki: DayZ:Server Messages",
+      "url": "https://community.bistudio.com/wiki/DayZ:Server_Messages",
+      "kind": "official",
+      "licence": "Bohemia Interactive wiki; reference only, text not copied",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "incident-exit5-deny-acl",
+      "title": "Our incident (Dec 2026): DayZ server would not start, exit code 5, deny ACEs on the game programs",
+      "url": "",
+      "kind": "our_incident",
+      "licence": "own data",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "linuxgsm-dayz",
+      "title": "LinuxGSM dayzserver default config and info scripts",
+      "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/dayzserver/_default.cfg",
+      "kind": "linuxgsm",
+      "licence": "MIT",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "amp-dayz-original",
+      "title": "CubeCoders AMP template dayz-original",
+      "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/dayz-original.kvp",
+      "kind": "amp",
+      "licence": "MIT",
+      "checked": "2026-12-04"
+    }
   ],
-  "verified": "unverified"
- },
- "players": [
-  {
-   "symptom": "Version mismatch / cannot join after a game update",
-   "causes": [
-    "forceSameBuild = 1 and the client .exe revision differs from the server"
-   ],
-   "fixes": [
-    "Update the server (or the client) so both are on the same build",
-    "Set forceSameBuild = 0 only if mixed builds are acceptable"
-   ],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "symptom": "Kicked for signature / bisign check",
-   "causes": [
-    "verifySignatures = 2 checks .pbo files against .bisign files",
-    "The mod's .bikey is not in the server's keys folder"
-   ],
-   "fixes": [
-    "Copy the mod's key (.bikey from its keys folder) into the server keys folder and restart",
-    "Make sure clients run the same mod version"
-   ],
-   "sources": [
-    "game3-server52-2026-12-05",
-    "bi-hosting-linux-server"
-   ],
-   "verified": "two_sources"
-  },
-  {
-   "symptom": "Kicked by BattlEye or cannot connect because of BattlEye",
-   "causes": [
-    "BattlEye files not found: the battleye folder missing or -BEpath pointing elsewhere"
-   ],
-   "fixes": [
-    "Point -BEpath at the folder that holds the BattlEye files"
-   ],
-   "sources": [
-    "bi-hosting-linux-server"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "symptom": "Mod mismatch on join",
-   "causes": [
-    "The client lacks a mod listed in -mod, or has another version",
-    "A mod that is only meant for the server was put in -mod instead of -servermod (unconfirmed)"
-   ],
-   "fixes": [
-    "Players install the mods from -mod",
-    "Server-only mods go in -servermod"
-   ],
-   "sources": [
-    "amp-dayz-original"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "symptom": "Long queue when joining",
-   "causes": [
-    "loginQueueConcurrentPlayers processes few players at once; loginQueueMaxPlayers caps the waiting list"
-   ],
-   "fixes": [
-    "Tune loginQueueConcurrentPlayers; a higher value loads the server more during mass logins"
-   ],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "symptom": "Server does not appear in the client server browser",
-   "causes": [
-    "steamQueryPort not set or blocked by a firewall"
-   ],
-   "fixes": [
-    "Set steamQueryPort in serverDZ.cfg and allow it (UDP)"
-   ],
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  }
- ],
- "admin": [
-  {
-   "topic": "Admin password and in-game admin",
-   "how": "passwordAdmin in serverDZ.cfg is the password used to become a server admin in game.",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  },
-  {
-   "topic": "RCon",
-   "how": "BattlEye RCon is configured in battleye/beserver_x64.cfg (RConPassword, RConPort, RConIP, RestrictRCon).",
-   "sources": [
-    "amp-dayz-original"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "topic": "Ban, whitelist and priority lists",
-   "how": "ban.txt is the ban list (disableBanlist turns it off); enableWhitelist = 1 turns the whitelist on; priority.txt is the priority list (disablePrioritylist turns it off).",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "topic": "Scheduled restart with warnings",
-   "how": "Create db/messages.xml in the mission folder with a message that has a deadline (minutes), the countdown flag and shutdown = 1; the server warns players, saves, kicks, locks and shuts down. BI recommends this graceful shutdown to avoid harming player characters and storage saving. An external supervisor must start it again.",
-   "sources": [
-    "bi-server-messages"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "topic": "Mods",
-   "how": "List client mods in -mod= and server-only mods in -servermod= (semicolon separated). Workshop mods are downloaded with SteamCMD (+workshop_download_item 221100 <workshop id>), linked or copied into the server folder, and their keys/*.bikey files go into the server keys folder.",
-   "sources": [
-    "bi-hosting-linux-server",
-    "game3-server52-2026-12-05",
-    "amp-dayz-original"
-   ],
-   "verified": "two_sources"
-  },
-  {
-   "topic": "Install and update",
-   "how": "SteamCMD app_update 223350 for the stable server, 1042420 for the experimental branch; updating uses the same command. Do not run the server as root on Linux.",
-   "sources": [
-    "bi-hosting-linux-server"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "topic": "Community launcher DZSALModServer",
-   "how": "DZSALModServer.exe is a community launcher, not part of DayZ. It takes the usual arguments (-mod, -servermod, -ip, -port, -config, -profiles) and runs DayZServer_x64.exe, which is the process that owns the game UDP ports.",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "tested"
-  },
-  {
-   "topic": "Stopping the server",
-   "how": "On Linux started from a shell, Ctrl+C closes the server; with systemd the BI guide stops it with SIGINT.",
-   "sources": [
-    "bi-hosting-linux-server"
-   ],
-   "verified": "one_source"
-  }
- ],
- "known_problems": [
-  {
-   "symptom": "Server fails to start on Windows; the process exits at once with exit code 5 (access denied), nothing useful in the RPT",
-   "cause": "A deny ACE on DayZServer_x64.exe or on a launcher exe (such as DZSALModServer.exe), or a broken ACL on a mod folder such as @COT, stops the account that runs the server from executing or reading it.",
-   "fix": "Reset the file's ACL (icacls <path> /reset, add /T for a folder) so the run-as account inherits normal access, then start again. Check the ACL of the exe files and mod folders first when a Windows server dies instantly.",
-   "evidence": "Real incident: server with DENY ACEs on its game programs, exit code 5.",
-   "sources": [
-    "incident-exit5-deny-acl"
-   ],
-   "verified": "tested"
-  },
-  {
-   "symptom": "Server not visible in the server browser although it runs",
-   "cause": "steamQueryPort missing or blocked",
-   "fix": "Set steamQueryPort in serverDZ.cfg to a free UDP port and open it",
-   "evidence": "serverDZ.cfg comment on steamQueryPort.",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  },
-  {
-   "symptom": "RPT floods with [CE] loot warnings ('Wanting to spawn more loot than possible')",
-   "cause": "Central Economy data asks for more loot than the containers can hold",
-   "fix": "Fix the loot maximums in the economy files; harmless for starting but wastes spawn attempts",
-   "evidence": "Seen repeatedly in the RPT of a running server.",
-   "sources": [
-    "game3-server52-2026-12-05"
-   ],
-   "verified": "one_source"
-  }
- ],
- "resources": {
-  "ram_mb_min": 6144,
-  "disk_gb": 2.5,
-  "notes": "BI minimum: Windows Server 2012-2016 or Windows 10+, or Linux; dual core 2.4 GHz; 6 GB RAM; 2.5 GB disk; an SSD is recommended for logs and install. Mods and maps need more disk.",
-  "sources": [
-   "bi-server-requirements"
-  ],
-  "verified": "one_source"
- },
- "sources": [
-  {
-   "id": "game3-server52-2026-12-05",
-   "title": "Running DayZ server on a Windows host: listening ports, launch line, serverDZ.cfg with comments, file listing, RPT tail",
-   "url": "",
-   "kind": "game_files",
-   "licence": "own data",
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "bi-hosting-linux-server",
-   "title": "Bohemia Interactive community wiki: DayZ:Hosting a Linux Server",
-   "url": "https://community.bistudio.com/wiki/DayZ:Hosting_a_Linux_Server",
-   "kind": "official",
-   "licence": "Bohemia Interactive wiki; reference only, text not copied",
-   "checked": "2026-12-04"
-  },
-  {
-   "id": "bi-server-requirements",
-   "title": "Bohemia Interactive community wiki: DayZ:Server Requirements",
-   "url": "https://community.bistudio.com/wiki/DayZ:Server_Requirements",
-   "kind": "official",
-   "licence": "Bohemia Interactive wiki; reference only, text not copied",
-   "checked": "2026-12-04"
-  },
-  {
-   "id": "bi-server-messages",
-   "title": "Bohemia Interactive community wiki: DayZ:Server Messages",
-   "url": "https://community.bistudio.com/wiki/DayZ:Server_Messages",
-   "kind": "official",
-   "licence": "Bohemia Interactive wiki; reference only, text not copied",
-   "checked": "2026-12-04"
-  },
-  {
-   "id": "incident-exit5-deny-acl",
-   "title": "Our incident (Dec 2026): DayZ server would not start, exit code 5, deny ACEs on the game programs",
-   "url": "",
-   "kind": "our_incident",
-   "licence": "own data",
-   "checked": "2026-12-04"
-  },
-  {
-   "id": "linuxgsm-dayz",
-   "title": "LinuxGSM dayzserver default config and info scripts",
-   "url": "https://github.com/GameServerManagers/LinuxGSM/blob/master/lgsm/config-default/config-lgsm/dayzserver/_default.cfg",
-   "kind": "linuxgsm",
-   "licence": "MIT",
-   "checked": "2026-12-04"
-  },
-  {
-   "id": "amp-dayz-original",
-   "title": "CubeCoders AMP template dayz-original",
-   "url": "https://github.com/CubeCoders/AMPTemplates/blob/main/dayz-original.kvp",
-   "kind": "amp",
-   "licence": "MIT",
-   "checked": "2026-12-04"
-  }
- ],
- "updated": "2026-12-04"
+  "updated": "2026-12-04"
 }
