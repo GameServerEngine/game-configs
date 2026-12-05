@@ -15,7 +15,32 @@
   "windows"
  ],
  "official_docs": [],
- "ports": [],
+ "ports": [
+  {
+   "port": 2302,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-a2oa"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 2303,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-a2oa"
+   ],
+   "verified": "one_source"
+  }
+ ],
  "parameters": [],
  "config_files": [],
  "logs": [],
@@ -37,6 +62,50 @@
   "sources": [],
   "verified": "unverified"
  },
- "sources": [],
- "updated": "2026-12-04"
+ "sources": [
+  {
+   "id": "lgsl-source",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-a2oa",
+   "title": "node-gamedig lib/games.js entry a2oa",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "source",
+  "gamedig_id": "a2oa",
+  "query_protocol": "valve",
+  "default_query_port": 2303,
+  "query_offset": null,
+  "seen": {
+   "lgsl-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-a2oa": {
+    "game_port": 2302,
+    "query_port": 2303,
+    "offset": 1,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-source",
+   "gamedig-a2oa"
+  ],
+  "verified": "one_source"
+ }
 }

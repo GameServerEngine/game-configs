@@ -24,21 +24,25 @@
    "set_by": "",
    "notes": "Port for game traffic",
    "sources": [
-    "amp-red-orchestra2"
+    "amp-red-orchestra2",
+    "lgsl-redorchestra2",
+    "gamedig-redorchestra2"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 27015,
    "protocol": "udp",
    "purpose": "Query Port",
-   "offset_from_game_port": null,
+   "offset_from_game_port": 19238,
    "set_by": "",
    "notes": "Port for Steam query traffic",
    "sources": [
-    "amp-red-orchestra2"
+    "amp-red-orchestra2",
+    "lgsl-redorchestra2",
+    "gamedig-redorchestra2"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 8080,
@@ -172,7 +176,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-redorchestra2",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-redorchestra2",
+   "title": "node-gamedig lib/games.js entry redorchestra2",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "redorchestra2",
+  "gamedig_id": "redorchestra2",
+  "query_protocol": "valve",
+  "default_query_port": 27015,
+  "query_offset": 19238,
+  "seen": {
+   "lgsl-redorchestra2": {
+    "game_port": 7777,
+    "query_port": 27015,
+    "offset": 19238,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-redorchestra2": {
+    "game_port": 7777,
+    "query_port": 27015,
+    "offset": 19238,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-redorchestra2",
+   "gamedig-redorchestra2"
+  ],
+  "verified": "two_sources"
+ }
 }

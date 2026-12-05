@@ -85,9 +85,11 @@
    "set_by": "",
    "notes": "Port for game traffic",
    "sources": [
-    "amp-ut2004"
+    "amp-ut2004",
+    "lgsl-ut2004",
+    "gamedig-unrealtournament2004"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 7778,
@@ -97,9 +99,11 @@
    "set_by": "",
    "notes": "Port for query traffic",
    "sources": [
-    "amp-ut2004"
+    "amp-ut2004",
+    "lgsl-ut2004",
+    "gamedig-unrealtournament2004"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 8888,
@@ -205,7 +209,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-ut2004",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-unrealtournament2004",
+   "title": "node-gamedig lib/games.js entry unrealtournament2004",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "ut2004",
+  "gamedig_id": "unrealtournament2004",
+  "query_protocol": "unreal2",
+  "default_query_port": 7778,
+  "query_offset": 1,
+  "seen": {
+   "lgsl-ut2004": {
+    "game_port": 7777,
+    "query_port": 7778,
+    "offset": 1,
+    "protocol": "lgsl-13"
+   },
+   "gamedig-unrealtournament2004": {
+    "game_port": 7777,
+    "query_port": 7778,
+    "offset": 1,
+    "protocol": "unreal2"
+   }
+  },
+  "sources": [
+   "lgsl-ut2004",
+   "gamedig-unrealtournament2004"
+  ],
+  "verified": "two_sources"
+ }
 }

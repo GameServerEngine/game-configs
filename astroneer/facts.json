@@ -139,7 +139,35 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "source",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   }
+  },
+  "sources": [
+   "gameq-source"
+  ],
+  "verified": "one_source"
+ }
 }

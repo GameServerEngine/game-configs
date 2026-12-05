@@ -38,6 +38,35 @@
   "sources": [],
   "verified": "unverified"
  },
- "sources": [],
- "updated": "2026-12-04"
+ "sources": [
+  {
+   "id": "gameq-justcause2",
+   "title": "GameQ protocol class Justcause2.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Justcause2.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "justcause2",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "gamespy3",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-justcause2": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "gamespy3"
+   }
+  },
+  "sources": [
+   "gameq-justcause2"
+  ],
+  "verified": "one_source"
+ }
 }

@@ -1,1362 +1,1589 @@
 {
  "7daystodie": {
   "amp": "seven-days-to-die",
+  "gamedig": "sdtd",
   "linuxgsm": "sdtd",
   "manual": true,
   "notes": "name differs"
  },
  "Smashball": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "Synergy": {
   "amp": "synergy",
+  "gamedig": "synergy",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "abioticfactor": {
   "amp": "abiotic-factor",
+  "gamedig": "abioticfactor",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "acc": {
   "amp": "assetto-corsa-comp",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "action_source": {
   "amp": null,
+  "gamedig": "actionsource",
   "linuxgsm": "ahl2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "aliensvspredator": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "americantrucksim": {
   "amp": "american-truck-simulator",
+  "gamedig": "ats",
   "linuxgsm": "ats",
   "manual": false,
   "notes": "automatic match by name"
  },
  "aoc": {
   "amp": null,
+  "gamedig": "aoc",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "arkascended": {
   "amp": "ark-sa",
+  "gamedig": "asa",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "arkse": {
   "amp": "ark-se",
+  "gamedig": "ase",
   "linuxgsm": "ark",
   "manual": false,
   "notes": "automatic match by name"
  },
  "arma-reforger": {
   "amp": "arma-reforger",
+  "gamedig": "armareforger",
   "linuxgsm": "armar",
   "manual": false,
   "notes": "automatic match by name"
  },
  "arma2": {
   "amp": "arma2",
+  "gamedig": "arma2",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "arma2oa": {
   "amp": null,
+  "gamedig": "a2oa",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "arma2oa_mod_dayzmod": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "arma2oa_mod_epochmod": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "arma3": {
   "amp": "arma3",
+  "gamedig": "arma3",
   "linuxgsm": "arma3",
   "manual": false,
   "notes": "automatic match by name"
  },
  "assettocorsa": {
   "amp": "assetto-corsa",
+  "gamedig": "assettocorsa",
   "linuxgsm": "ac",
   "manual": false,
   "notes": "automatic match by name"
  },
  "astroneer": {
   "amp": "astroneer",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "atlas": {
   "amp": null,
+  "gamedig": "atlas",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "avorion": {
   "amp": "avorion",
+  "gamedig": "avorion",
   "linuxgsm": "av",
   "manual": false,
   "notes": "automatic match by name"
  },
  "ballisticoverkill": {
   "amp": null,
+  "gamedig": "ballisticoverkill",
   "linuxgsm": "bo",
   "manual": false,
   "notes": "automatic match by name"
  },
  "barotrauma": {
   "amp": "barotrauma",
+  "gamedig": "barotrauma",
   "linuxgsm": "bt",
   "manual": false,
   "notes": "automatic match by name"
  },
  "basedefense": {
   "amp": null,
+  "gamedig": "basedefense",
   "linuxgsm": "bd",
   "manual": false,
   "notes": "automatic match by name"
  },
  "battlefronteternal": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "bfe",
   "manual": false,
   "notes": "automatic match by name"
  },
  "bf1942": {
   "amp": null,
+  "gamedig": "battlefield1942",
   "linuxgsm": "bf1942",
   "manual": false,
   "notes": "automatic match by name"
  },
  "bf2": {
   "amp": null,
+  "gamedig": "battlefield2",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "bfbc2": {
   "amp": null,
+  "gamedig": "bbc2",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "bfvietnam": {
   "amp": null,
+  "gamedig": "battlefieldvietnam",
   "linuxgsm": "bfv",
   "manual": false,
   "notes": "automatic match by name"
  },
  "bigbrotherbot": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "blackmesa_dm": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "bmdm",
   "manual": false,
   "notes": "automatic match by name"
  },
  "bladesymphony": {
   "amp": null,
+  "gamedig": "bladesymphony",
   "linuxgsm": "bs",
   "manual": false,
   "notes": "automatic match by name"
  },
  "bloodfrontier": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "brainbread": {
   "amp": null,
+  "gamedig": "brainbread",
   "linuxgsm": "bb",
   "manual": false,
   "notes": "automatic match by name"
  },
  "brainbread2": {
   "amp": null,
+  "gamedig": "brainbread2",
   "linuxgsm": "bb2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "callofduty": {
   "amp": null,
+  "gamedig": "cod",
   "linuxgsm": "cod",
   "manual": false,
   "notes": "automatic match by name"
  },
  "callofduty2": {
   "amp": null,
+  "gamedig": "cod2",
   "linuxgsm": "cod2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "callofduty4mw": {
   "amp": "call-of-duty4mw",
+  "gamedig": "cod4mw",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "callofdutymw2": {
   "amp": "call-of-dutymw2",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "callofdutymw3": {
   "amp": "call-of-dutymw3",
+  "gamedig": "codmw3",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "callofdutyuo": {
   "amp": null,
+  "gamedig": "coduo",
   "linuxgsm": "coduo",
   "manual": false,
   "notes": "automatic match by name"
  },
  "callofdutywaw": {
   "amp": "call-of-dutywaw",
+  "gamedig": "codwaw",
   "linuxgsm": "codwaw",
   "manual": false,
   "notes": "automatic match by name"
  },
  "chivalry_mw": {
   "amp": "chivalry-medieval-warfare",
+  "gamedig": "cmw",
   "linuxgsm": "cmw",
   "manual": false,
   "notes": "automatic match by name"
  },
  "citadelfwf": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "cod_bo": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "codenamecure": {
   "amp": null,
+  "gamedig": "codenamecure",
   "linuxgsm": "cc",
   "manual": false,
   "notes": "automatic match by name"
  },
  "colonysurvival": {
   "amp": "colony-survival",
+  "gamedig": "colonysurvival",
   "linuxgsm": "col",
   "manual": false,
   "notes": "automatic match by name"
  },
  "conanexiles": {
   "amp": "conan-exiles",
+  "gamedig": "conanexiles",
   "linuxgsm": "ce",
   "manual": false,
   "notes": "automatic match by name"
  },
  "corekeeper": {
   "amp": "core-keeper",
+  "gamedig": "corekeeper",
   "linuxgsm": "ck",
   "manual": false,
   "notes": "automatic match by name"
  },
  "counterstrike_source": {
   "amp": "counter-strike-source",
+  "gamedig": "css",
   "linuxgsm": "css",
   "manual": false,
   "notes": "automatic match by name"
  },
  "craftopia": {
   "amp": "craftopia",
+  "gamedig": null,
   "linuxgsm": "ct",
   "manual": false,
   "notes": "automatic match by name"
  },
  "cs2": {
   "amp": "counter-strike2",
+  "gamedig": "counterstrike2",
   "linuxgsm": "cs2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "cs2d": {
   "amp": null,
+  "gamedig": "c2d",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "csgo": {
   "amp": "counter-strike-go",
+  "gamedig": "csgo",
   "linuxgsm": "csgo",
   "manual": false,
   "notes": "automatic match by name"
  },
  "cspro_mod": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "cstrike": {
   "amp": "counter-strike16",
+  "gamedig": null,
   "linuxgsm": "cs",
   "manual": true,
   "notes": "Counter-Strike 1.6"
  },
  "cswon": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "cswon",
   "manual": false,
   "notes": "automatic match by name"
  },
  "czero": {
   "amp": "counter-strike-czero",
+  "gamedig": "cscz",
   "linuxgsm": "cscz",
   "manual": false,
   "notes": "automatic match by name"
  },
  "dayofdragons": {
   "amp": "day-of-dragons",
+  "gamedig": "dayofdragons",
   "linuxgsm": "dodr",
   "manual": false,
   "notes": "automatic match by name"
  },
  "dayz": {
   "amp": "dayz-original",
+  "gamedig": "dayz",
   "linuxgsm": "dayz",
   "manual": true,
   "notes": "AMP stable template; DayZ experimental is a separate template dayz-experimental"
  },
  "dmc": {
   "amp": "deathmatch-classic",
+  "gamedig": "deathmatchclassic",
   "linuxgsm": "dmc",
   "manual": false,
   "notes": "automatic match by name"
  },
  "dod": {
   "amp": "day-of-defeat",
+  "gamedig": "dod",
   "linuxgsm": "dod",
   "manual": false,
   "notes": "automatic match by name"
  },
  "dods": {
   "amp": "day-of-defeat-source",
+  "gamedig": "dods",
   "linuxgsm": "dods",
   "manual": false,
   "notes": "automatic match by name"
  },
  "doi": {
   "amp": null,
+  "gamedig": "doi",
   "linuxgsm": "doi",
   "manual": false,
   "notes": "automatic match by name"
  },
  "dontstarvetogether": {
   "amp": "dont-starve-together",
+  "gamedig": "dst",
   "linuxgsm": "dst",
   "manual": false,
   "notes": "automatic match by name"
  },
  "doubleaction": {
   "amp": null,
+  "gamedig": "dab",
   "linuxgsm": "dab",
   "manual": false,
   "notes": "automatic match by name"
  },
  "dystopia": {
   "amp": "dystopia",
+  "gamedig": "dystopia",
   "linuxgsm": "dys",
   "manual": false,
   "notes": "automatic match by name"
  },
  "eco": {
   "amp": "eco",
+  "gamedig": "eco",
   "linuxgsm": "eco",
   "manual": false,
   "notes": "automatic match by name"
  },
  "empires": {
   "amp": null,
+  "gamedig": "empiresmod",
   "linuxgsm": "em",
   "manual": false,
   "notes": "automatic match by name"
  },
  "empyriongs": {
   "amp": "empyrion-galactic-survival",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": true,
   "notes": "name differs"
  },
  "enshrouded": {
   "amp": "enshrouded",
+  "gamedig": "enshrouded",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "esmod": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "etlegacy": {
   "amp": "et-legacy",
+  "gamedig": null,
   "linuxgsm": "etl",
   "manual": false,
   "notes": "automatic match by name"
  },
  "ets2": {
   "amp": "euro-truck-simulator-2",
+  "gamedig": "ets2",
   "linuxgsm": "ets2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "factorio": {
   "amp": "factorio",
+  "gamedig": "factorio",
   "linuxgsm": "fctr",
   "manual": false,
   "notes": "automatic match by name"
  },
  "feedthebeast": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "fgms": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "fistful_of_frags": {
   "amp": "fistful-of-frags",
+  "gamedig": "fof",
   "linuxgsm": "fof",
   "manual": false,
   "notes": "automatic match by name"
  },
  "fivem": {
   "amp": "fivem",
+  "gamedig": "gta5f",
   "linuxgsm": "fivem",
   "manual": false,
   "notes": "automatic match by name"
  },
  "freecol": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "garrysmod": {
   "amp": "garrys-mod",
+  "gamedig": "garrysmod",
   "linuxgsm": "gmod",
   "manual": false,
   "notes": "automatic match by name"
  },
  "gearbox": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "groundbranch": {
   "amp": "ground-branch",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "halo_ce": {
   "amp": "halo-ce",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "harsh": {
   "amp": "operation-harsh-doorstop",
+  "gamedig": "ohd",
   "linuxgsm": "ohd",
   "manual": false,
   "notes": "automatic match by name"
  },
  "hidden_source": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "hl2dm": {
   "amp": "half-life2dm",
+  "gamedig": "hl2d",
   "linuxgsm": "hl2dm",
   "manual": false,
   "notes": "automatic match by name"
  },
  "hldm": {
   "amp": null,
+  "gamedig": "hld",
   "linuxgsm": "hldm",
   "manual": false,
   "notes": "automatic match by name"
  },
  "hldm_mod_actionhalflife": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "hldm_mod_naturalselection": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "hldm_mod_thespecialists": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "hldm_mod_vampireslayer": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "hldm_source": {
   "amp": "half-life-deathmatch-source",
+  "gamedig": "hlds",
   "linuxgsm": "hldms",
   "manual": false,
   "notes": "automatic match by name"
  },
  "hltv": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "hlwon": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "hlwon",
   "manual": false,
   "notes": "automatic match by name"
  },
  "homefront": {
   "amp": null,
+  "gamedig": "homefront",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "humanitz": {
   "amp": "humanitz",
+  "gamedig": null,
   "linuxgsm": "hz",
   "manual": false,
   "notes": "automatic match by name"
  },
  "hurtworld": {
   "amp": "hurtworld",
+  "gamedig": "hurtworld",
   "linuxgsm": "hw",
   "manual": false,
   "notes": "automatic match by name"
  },
  "hypercharge": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "hcu",
   "manual": false,
   "notes": "automatic match by name"
  },
  "hytale": {
   "amp": "hytale",
+  "gamedig": "hytale",
   "linuxgsm": "hyt",
   "manual": false,
   "notes": "automatic match by name"
  },
  "icarus": {
   "amp": "icarus",
+  "gamedig": "icarus",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "il2": {
   "amp": null,
+  "gamedig": "i2s",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "insurgency": {
   "amp": "insurgency",
+  "gamedig": "insurgency",
   "linuxgsm": "ins",
   "manual": false,
   "notes": "automatic match by name"
  },
  "insurgencymic": {
   "amp": null,
+  "gamedig": "imic",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "insurgencysandstorm": {
   "amp": "insurgencysandstorm",
+  "gamedig": "insurgencysandstorm",
   "linuxgsm": "inss",
   "manual": false,
   "notes": "automatic match by name"
  },
  "iosoccer": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "ios",
   "manual": false,
   "notes": "automatic match by name"
  },
  "ivmp": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "jabronibrawl3": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "jbep3",
   "manual": false,
   "notes": "automatic match by name"
  },
  "jcmp": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "jediknight2": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "jediknightja": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "jk3",
   "manual": false,
   "notes": "automatic match by name"
  },
  "justcause3mp": {
   "amp": null,
+  "gamedig": "jc3m",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "killingfloor": {
   "amp": "killing-floor",
+  "gamedig": "killingfloor",
   "linuxgsm": "kf",
   "manual": false,
   "notes": "automatic match by name"
  },
  "killingfloor2": {
   "amp": "killing-floor-2",
+  "gamedig": "killingfloor2",
   "linuxgsm": "kf2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "left4dead": {
   "amp": "left-4-dead",
+  "gamedig": "l4d",
   "linuxgsm": "l4d",
   "manual": false,
   "notes": "automatic match by name"
  },
  "left4dead2": {
   "amp": "left-4-dead2",
+  "gamedig": "l4d2",
   "linuxgsm": "l4d2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "lifeisfeudal": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "luanti": {
   "amp": "luanti",
+  "gamedig": null,
   "linuxgsm": "luanti",
   "manual": false,
   "notes": "automatic match by name"
  },
  "mafia2online": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "mcvietnam": {
   "amp": "military-conflict-vietnam",
+  "gamedig": null,
   "linuxgsm": "mcv",
   "manual": false,
   "notes": "automatic match by name"
  },
  "medievalengineers": {
   "amp": null,
+  "gamedig": "medievalengineers",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "minecraft": {
   "amp": null,
+  "gamedig": "minecraft",
   "linuxgsm": "mc",
   "manual": false,
   "notes": "automatic match by name"
  },
  "minecraft_bedrock": {
   "amp": "minecraft-bedrock",
+  "gamedig": null,
   "linuxgsm": "mcb",
   "manual": false,
   "notes": "automatic match by name"
  },
  "miscreated": {
   "amp": "miscreated",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "mohaa": {
   "amp": null,
+  "gamedig": "mohaa",
   "linuxgsm": "mohaa",
   "manual": false,
   "notes": "automatic match by name"
  },
  "mohbr": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "mohsp": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "mohspdemo": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "mordhau": {
   "amp": "mordhau",
+  "gamedig": "mordhau",
   "linuxgsm": "mh",
   "manual": false,
   "notes": "automatic match by name"
  },
  "mount-and-blade_warband": {
   "amp": "mount-and-blade-warband",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "multitheftauto": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "mta",
   "manual": false,
   "notes": "automatic match by name"
  },
  "murmur": {
   "amp": "mumble",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": true,
   "notes": "Murmur is the Mumble server"
  },
  "natural_selection_2": {
   "amp": "natural-selection-2",
+  "gamedig": "naturalselection2",
   "linuxgsm": "ns2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "necesse": {
   "amp": "necesse",
+  "gamedig": null,
   "linuxgsm": "nec",
   "manual": false,
   "notes": "automatic match by name"
  },
  "nexuiz": {
   "amp": null,
+  "gamedig": "nexuiz",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "nexuiz_32": {
   "amp": null,
+  "gamedig": "nexuiz",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "nmrih": {
   "amp": "no-more-room-in-hell",
+  "gamedig": "nmrih",
   "linuxgsm": "nmrih",
   "manual": false,
   "notes": "automatic match by name"
  },
  "ns2combat": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "ns2c",
   "manual": false,
   "notes": "automatic match by name"
  },
  "nuclear_dawn": {
   "amp": "nuclear-dawn",
+  "gamedig": "nucleardawn",
   "linuxgsm": "nd",
   "manual": false,
   "notes": "automatic match by name"
  },
  "ootow": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "openra_ra": {
   "amp": "openra-red-alert",
+  "gamedig": null,
   "linuxgsm": "orar",
   "manual": false,
   "notes": "automatic match by name"
  },
  "openttd": {
   "amp": "openttd",
+  "gamedig": "openttd",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "palworld": {
   "amp": "palworld",
+  "gamedig": "palworld",
   "linuxgsm": "pw",
   "manual": false,
   "notes": "automatic match by name"
  },
  "papermc": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "pmc",
   "manual": false,
   "notes": "automatic match by name"
  },
  "pavlov": {
   "amp": "pavlov-vr",
+  "gamedig": null,
   "linuxgsm": "pvr",
   "manual": false,
   "notes": "automatic match by name"
  },
  "pixark": {
   "amp": "pixark",
+  "gamedig": "pixark",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "projectcars": {
   "amp": null,
+  "gamedig": "projectcars",
   "linuxgsm": "pc",
   "manual": false,
   "notes": "automatic match by name"
  },
  "projectcars2": {
   "amp": null,
+  "gamedig": "projectcars2",
   "linuxgsm": "pc2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "projectzomboid": {
   "amp": "project-zomboid",
+  "gamedig": "projectzomboid",
   "linuxgsm": "pz",
   "manual": false,
   "notes": "automatic match by name"
  },
  "pvkii": {
   "amp": null,
+  "gamedig": "pvak2",
   "linuxgsm": "pvkii",
   "manual": false,
   "notes": "automatic match by name"
  },
  "quake2": {
   "amp": null,
+  "gamedig": "quake2",
   "linuxgsm": "q2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "quake3": {
   "amp": "quake3-arena",
+  "gamedig": "q3a",
   "linuxgsm": "q3",
   "manual": true,
   "notes": "Quake III Arena"
  },
  "quake4": {
   "amp": null,
+  "gamedig": "quake4",
   "linuxgsm": "q4",
   "manual": false,
   "notes": "automatic match by name"
  },
  "quakelive": {
   "amp": "quake-live",
+  "gamedig": "quakelive",
   "linuxgsm": "ql",
   "manual": false,
   "notes": "automatic match by name"
  },
  "quakeworld": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "qw",
   "manual": false,
   "notes": "automatic match by name"
  },
  "redorchestra": {
   "amp": null,
+  "gamedig": "redorchestra",
   "linuxgsm": "ro",
   "manual": false,
   "notes": "automatic match by name"
  },
  "redorchestra2": {
   "amp": "red-orchestra2",
+  "gamedig": "redorchestra2",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "reignofkings": {
   "amp": "reign-of-kings",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "ricochet": {
   "amp": "ricochet",
+  "gamedig": "ricochet",
   "linuxgsm": "ricochet",
   "manual": false,
   "notes": "automatic match by name"
  },
  "risingstrorm2": {
   "amp": "rising-storm2-vietnam",
+  "gamedig": "rs2v",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "risingworld": {
   "amp": "rising-world",
+  "gamedig": "risingworld",
   "linuxgsm": "rw",
   "manual": false,
   "notes": "automatic match by name"
  },
  "ror": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "rs_dragonwilds": {
   "amp": "runescape-dragonwilds",
+  "gamedig": null,
   "linuxgsm": "rsdw",
   "manual": false,
   "notes": "automatic match by name"
  },
  "runningwithrifles": {
   "amp": "running-with-rifles",
+  "gamedig": null,
   "linuxgsm": "rwr",
   "manual": false,
   "notes": "automatic match by name"
  },
  "rust": {
   "amp": null,
+  "gamedig": "rust",
   "linuxgsm": "rust",
   "manual": false,
   "notes": "automatic match by name"
  },
  "sanandreasmp": {
   "amp": "sa-mp",
+  "gamedig": null,
   "linuxgsm": "samp",
   "manual": false,
   "notes": "automatic match by name"
  },
  "satisfactory": {
   "amp": "satisfactory",
+  "gamedig": "satisfactory",
   "linuxgsm": "sf",
   "manual": false,
   "notes": "automatic match by name"
  },
  "scpsl": {
   "amp": "scp-secret-laboratory",
+  "gamedig": null,
   "linuxgsm": "scpsl",
   "manual": false,
   "notes": "automatic match by name"
  },
  "serious_sam_hd_TFE": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "serious_sam_hd_TSE": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "shootmania_storm": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "shoutcast": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "shoutcast_bot": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "sinusbot": {
   "amp": "sinusbot",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "smokin_guns": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "sniperelitev2": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "sof2": {
   "amp": null,
+  "gamedig": "sof2",
   "linuxgsm": "sof2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "soldat": {
   "amp": "soldat",
+  "gamedig": "soldat",
   "linuxgsm": "sol",
   "manual": false,
   "notes": "automatic match by name"
  },
  "sonsoftheforest": {
   "amp": "sons-of-the-forest",
+  "gamedig": "sotf",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "soulmask": {
   "amp": "soulmask",
+  "gamedig": "soulmask",
   "linuxgsm": "sm",
   "manual": false,
   "notes": "automatic match by name"
  },
  "space_engineers": {
   "amp": "space-engineers-generic",
+  "gamedig": "spaceengineers",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "spigotmc": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "spunkybot": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "squad": {
   "amp": "squad-dedicated-server",
+  "gamedig": "squad",
   "linuxgsm": "squad",
   "manual": false,
   "notes": "automatic match by name"
  },
  "squad44": {
   "amp": "post-scriptum",
+  "gamedig": null,
   "linuxgsm": "squad44",
   "manual": false,
   "notes": "automatic match by name"
  },
  "starbound": {
   "amp": "starbound",
+  "gamedig": "starbound",
   "linuxgsm": "sb",
   "manual": false,
   "notes": "automatic match by name"
  },
  "stationeers": {
   "amp": "stationeers",
+  "gamedig": null,
   "linuxgsm": "st",
   "manual": false,
   "notes": "automatic match by name"
  },
  "stickybots": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "sbots",
   "manual": false,
   "notes": "automatic match by name"
  },
  "stormworks": {
   "amp": "stormworks",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "survivethenights": {
   "amp": "survive-the-nights",
+  "gamedig": "stn",
   "linuxgsm": "stn",
   "manual": false,
   "notes": "automatic match by name"
  },
  "svencoop": {
   "amp": "sven-co-op",
+  "gamedig": "svencoop",
   "linuxgsm": "sven",
   "manual": false,
   "notes": "automatic match by name"
  },
  "teamspeak2": {
   "amp": null,
+  "gamedig": "teamspeak2",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "teamspeak3": {
   "amp": "teamspeak3",
+  "gamedig": "teamspeak3",
   "linuxgsm": "ts3",
   "manual": false,
   "notes": "automatic match by name"
  },
  "teeworlds": {
   "amp": "teeworlds",
+  "gamedig": null,
   "linuxgsm": "tw",
   "manual": false,
   "notes": "automatic match by name"
  },
  "terraria": {
   "amp": "terraria",
+  "gamedig": "terrariatshock",
   "linuxgsm": "terraria",
   "manual": false,
   "notes": "automatic match by name"
  },
  "tf2": {
   "amp": "team-fortress2",
+  "gamedig": "teamfortress2",
   "linuxgsm": "tf2",
   "manual": false,
   "notes": "automatic match by name"
  },
  "tf2classified": {
   "amp": "team-fortress2-classified",
+  "gamedig": null,
   "linuxgsm": "tf2c",
   "manual": false,
   "notes": "automatic match by name"
  },
  "tfc": {
   "amp": "team-fortress-classic",
+  "gamedig": "tfc",
   "linuxgsm": "tfc",
   "manual": false,
   "notes": "automatic match by name"
  },
  "theforest": {
   "amp": "the-forest",
+  "gamedig": "theforest",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "thefront": {
   "amp": "the-front",
+  "gamedig": "thefront",
   "linuxgsm": "tf",
   "manual": false,
   "notes": "automatic match by name"
  },
  "theisle": {
   "amp": null,
+  "gamedig": "theisle",
   "linuxgsm": "ti",
   "manual": false,
   "notes": "automatic match by name"
  },
  "towerunite": {
   "amp": "tower-unite",
+  "gamedig": "towerunite",
   "linuxgsm": "tu",
   "manual": false,
   "notes": "automatic match by name"
  },
  "trackmanianations": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "trackmanianf": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "unreal_tournament": {
   "amp": null,
+  "gamedig": "unrealtournament",
   "linuxgsm": "ut",
   "manual": false,
   "notes": "automatic match by name"
  },
  "unturned": {
   "amp": "unturned",
+  "gamedig": "unturned",
   "linuxgsm": "unt",
   "manual": false,
   "notes": "automatic match by name"
  },
  "urban_terror_4": {
   "amp": "urban-terror",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": true,
   "notes": "AMP Urban Terror"
  },
  "ut2004": {
   "amp": "ut2004",
+  "gamedig": "unrealtournament2004",
   "linuxgsm": "ut2k4",
   "manual": false,
   "notes": "automatic match by name"
  },
  "ut3": {
   "amp": null,
+  "gamedig": "unrealtournament3",
   "linuxgsm": "ut3",
   "manual": false,
   "notes": "automatic match by name"
  },
  "ut4": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "valheim": {
   "amp": "valheim",
+  "gamedig": "valheim",
   "linuxgsm": "vh",
   "manual": false,
   "notes": "automatic match by name"
  },
  "vbox": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "velocity": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "vpmc",
   "manual": true,
   "notes": "Velocity Proxy MC"
  },
  "ventrilo": {
   "amp": null,
+  "gamedig": "ventrilo",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "vicecitymp": {
   "amp": null,
+  "gamedig": "vcm",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "vintagestory": {
   "amp": "vintage-story",
+  "gamedig": "vintagestory",
   "linuxgsm": "vints",
   "manual": false,
   "notes": "automatic match by name"
  },
  "vrising": {
   "amp": "v-rising",
+  "gamedig": "vrising",
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "warfork": {
   "amp": null,
+  "gamedig": "warfork",
   "linuxgsm": "wf",
   "manual": false,
   "notes": "automatic match by name"
  },
  "warsow": {
   "amp": null,
+  "gamedig": "warsow",
   "linuxgsm": null,
   "manual": false,
-  "notes": "no match found"
+  "notes": "automatic match by name"
  },
  "waterfall": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": "wmc",
   "manual": true,
   "notes": "WaterfallMC"
  },
  "windev_proof_listener": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "wolfet": {
   "amp": "wolfenstein-et",
+  "gamedig": "wet",
   "linuxgsm": "wet",
   "manual": false,
   "notes": "automatic match by name"
  },
  "wolfrtcw_1.4": {
   "amp": null,
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "no match found"
  },
  "wreckfest": {
   "amp": "wreckfest",
+  "gamedig": null,
   "linuxgsm": null,
   "manual": false,
   "notes": "automatic match by name"
  },
  "wurmu": {
   "amp": "wurm-unlimited",
+  "gamedig": "wurmunlimited",
   "linuxgsm": "wurm",
   "manual": false,
   "notes": "automatic match by name"
  },
  "xonotic": {
   "amp": "xonotic",
+  "gamedig": "xonotic",
   "linuxgsm": "xnt",
   "manual": false,
   "notes": "automatic match by name"
  },
  "zps": {
   "amp": "zombie-panic-source",
+  "gamedig": "zps",
   "linuxgsm": "zps",
   "manual": false,
   "notes": "automatic match by name"

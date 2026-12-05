@@ -15,7 +15,32 @@
   "windows"
  ],
  "official_docs": [],
- "ports": [],
+ "ports": [
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-sniperelitev2"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27016,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-sniperelitev2"
+   ],
+   "verified": "one_source"
+  }
+ ],
  "parameters": [],
  "config_files": [],
  "logs": [],
@@ -37,6 +62,35 @@
   "sources": [],
   "verified": "unverified"
  },
- "sources": [],
- "updated": "2026-12-04"
+ "sources": [
+  {
+   "id": "lgsl-sniperelitev2",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "sniperelitev2",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-31",
+  "default_query_port": 27016,
+  "query_offset": 1,
+  "seen": {
+   "lgsl-sniperelitev2": {
+    "game_port": 27015,
+    "query_port": 27016,
+    "offset": 1,
+    "protocol": "lgsl-31"
+   }
+  },
+  "sources": [
+   "lgsl-sniperelitev2"
+  ],
+  "verified": "one_source"
+ }
 }

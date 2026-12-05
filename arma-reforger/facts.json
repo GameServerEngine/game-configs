@@ -61,21 +61,23 @@
    "set_by": "",
    "notes": "Port for game traffic",
    "sources": [
-    "amp-arma-reforger"
+    "amp-arma-reforger",
+    "gamedig-armareforger"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 17777,
    "protocol": "udp",
    "purpose": "Query Port",
-   "offset_from_game_port": null,
+   "offset_from_game_port": 15776,
    "set_by": "",
    "notes": "Port for Steam query traffic",
    "sources": [
-    "amp-arma-reforger"
+    "amp-arma-reforger",
+    "gamedig-armareforger"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 19999,
@@ -269,7 +271,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-armareforger",
+   "title": "node-gamedig lib/games.js entry armareforger",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "armareforger",
+  "query_protocol": "source",
+  "default_query_port": 17777,
+  "query_offset": null,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-armareforger": {
+    "game_port": 2001,
+    "query_port": 17777,
+    "offset": 15776,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-armareforger"
+  ],
+  "verified": "one_source"
+ }
 }

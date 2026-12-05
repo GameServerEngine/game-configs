@@ -34,11 +34,16 @@ Every fact carries `sources[]` and a `verified` level: `tested` (seen on a real 
 `one_source`, or `unverified` (no source yet: say so when using it). Files with `"curated": true` are hand-written
 and never overwritten by the importer.
 
-    python3 _tools/import_baseline.py   # clone LinuxGSM / AMPTemplates (MIT) into /tmp, map names, write baseline facts
-    python3 _tools/check_facts.py       # validate schema, source ids, missing games; compare ports with the panel XML
+    python3 _tools/import_baseline.py   # clone LinuxGSM / AMPTemplates / GameDig into /tmp, read GameQ and LGSL, write baseline facts
+    python3 _tools/check_facts.py       # validate schema, source ids, missing games; warn on query-library disagreements
     python3 _tools/build_index.py       # rewrite index.json
 
-`_tools/mapping.json` maps each game_key to its LinuxGSM shortname and AMP template; correct it by hand and set
+Default ports and query ports come from the query libraries, which are built to talk to game servers: GameQ (LGPL-3.0),
+LGSL (GPL-3.0) and GameDig (MIT), recorded per game in the `query` object. **Ports in the panel game XMLs are GSE
+assignments (port blocks per host), not the game's defaults**, so the XMLs are never used as a source for defaults.
+The XML names its GameQ/LGSL protocol (exact match); GameDig is matched by id/name.
+
+`_tools/mapping.json` maps each game_key to its LinuxGSM shortname, AMP template and GameDig id; correct it by hand and set
 `"manual": true` so the importer keeps your entry. Third-party licences: `ATTRIBUTION.md`.
 
 To correct a fact: edit `<game_key>/facts.json`, add the source (official page, game file, log line) to `sources[]`,

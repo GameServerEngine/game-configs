@@ -24,9 +24,10 @@
    "set_by": "",
    "notes": "Port for game and ping traffic",
    "sources": [
-    "amp-reign-of-kings"
+    "amp-reign-of-kings",
+    "lgsl-reignofkings"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 27015,
@@ -37,6 +38,18 @@
    "notes": "Port for steam auth and RCON traffic",
    "sources": [
     "amp-reign-of-kings"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 19665,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-reignofkings"
    ],
    "verified": "one_source"
   }
@@ -149,7 +162,35 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-reignofkings",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "reignofkings",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 27015,
+  "query_offset": 19665,
+  "seen": {
+   "lgsl-reignofkings": {
+    "game_port": 7350,
+    "query_port": 27015,
+    "offset": 19665,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-reignofkings"
+  ],
+  "verified": "one_source"
+ }
 }

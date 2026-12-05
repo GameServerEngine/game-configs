@@ -85,9 +85,10 @@
    "set_by": "",
    "notes": "Main game traffic and Steam Query port",
    "sources": [
-    "amp-seven-days-to-die"
+    "amp-seven-days-to-die",
+    "gamedig-sdtd"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 26901,
@@ -158,6 +159,18 @@
    "notes": "Allocs Mod Port",
    "sources": [
     "amp-seven-days-to-die"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 26901,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-sdtd"
    ],
    "verified": "one_source"
   }
@@ -286,7 +299,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-7dtd",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-sdtd",
+   "title": "node-gamedig lib/games.js entry sdtd",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "7dtd",
+  "gamedig_id": "sdtd",
+  "query_protocol": "sdtd",
+  "default_query_port": 26901,
+  "query_offset": null,
+  "seen": {
+   "lgsl-7dtd": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-sdtd": {
+    "game_port": 26900,
+    "query_port": 26901,
+    "offset": 1,
+    "protocol": "sdtd"
+   }
+  },
+  "sources": [
+   "lgsl-7dtd",
+   "gamedig-sdtd"
+  ],
+  "verified": "one_source"
+ }
 }

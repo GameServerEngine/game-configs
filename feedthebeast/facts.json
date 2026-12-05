@@ -38,6 +38,35 @@
   "sources": [],
   "verified": "unverified"
  },
- "sources": [],
- "updated": "2026-12-04"
+ "sources": [
+  {
+   "id": "gameq-minecraft",
+   "title": "GameQ protocol class Minecraft.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Minecraft.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "minecraft",
+  "lgsl_type": "",
+  "gamedig_id": "",
+  "query_protocol": "gamespy3",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "gameq-minecraft": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "gamespy3"
+   }
+  },
+  "sources": [
+   "gameq-minecraft"
+  ],
+  "verified": "one_source"
+ }
 }

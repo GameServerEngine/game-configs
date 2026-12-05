@@ -38,7 +38,8 @@
    "notes": "Port used for Steam query traffic",
    "sources": [
     "linuxgsm-tf",
-    "amp-the-front"
+    "amp-the-front",
+    "gamedig-thefront"
    ],
    "verified": "two_sources"
   },
@@ -576,7 +577,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-thefront",
+   "title": "node-gamedig lib/games.js entry thefront",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "thefront",
+  "query_protocol": "source",
+  "default_query_port": 27015,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-thefront": {
+    "game_port": null,
+    "query_port": 27015,
+    "offset": null,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-thefront"
+  ],
+  "verified": "one_source"
+ }
 }

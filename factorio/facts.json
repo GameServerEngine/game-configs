@@ -52,6 +52,18 @@
     "amp-factorio"
    ],
    "verified": "one_source"
+  },
+  {
+   "port": 34197,
+   "protocol": "udp",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-factorio"
+   ],
+   "verified": "one_source"
   }
  ],
  "parameters": [
@@ -264,7 +276,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-factorio",
+   "title": "node-gamedig lib/games.js entry factorio",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "factorio",
+  "query_protocol": "source",
+  "default_query_port": 34197,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-factorio": {
+    "game_port": null,
+    "query_port": 34197,
+    "offset": null,
+    "protocol": "factorio"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-factorio"
+  ],
+  "verified": "one_source"
+ }
 }

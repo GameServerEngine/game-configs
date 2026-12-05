@@ -87,6 +87,30 @@
     "linuxgsm-ro"
    ],
    "verified": "one_source"
+  },
+  {
+   "port": 7758,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-redorchestra"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7759,
+   "protocol": "udp",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-redorchestra"
+   ],
+   "verified": "one_source"
   }
  ],
  "parameters": [
@@ -149,7 +173,50 @@
    "kind": "linuxgsm",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-redorchestraostfront",
+   "title": "GameQ protocol class Redorchestraostfront.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Redorchestraostfront.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-redorchestra",
+   "title": "node-gamedig lib/games.js entry redorchestra",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "redorchestraostfront",
+  "lgsl_type": "",
+  "gamedig_id": "redorchestra",
+  "query_protocol": "source",
+  "default_query_port": 7759,
+  "query_offset": null,
+  "seen": {
+   "gameq-redorchestraostfront": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-redorchestra": {
+    "game_port": 7758,
+    "query_port": 7759,
+    "offset": 1,
+    "protocol": "unreal2"
+   }
+  },
+  "sources": [
+   "gameq-redorchestraostfront",
+   "gamedig-redorchestra"
+  ],
+  "verified": "one_source"
+ }
 }

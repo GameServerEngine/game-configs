@@ -26,7 +26,8 @@
    "notes": "Port used for main game traffic",
    "sources": [
     "linuxgsm-wurm",
-    "amp-wurm-unlimited"
+    "amp-wurm-unlimited",
+    "gamedig-wurmunlimited"
    ],
    "verified": "two_sources"
   },
@@ -34,12 +35,13 @@
    "port": 27016,
    "protocol": "udp",
    "purpose": "Query",
-   "offset_from_game_port": null,
+   "offset_from_game_port": 23292,
    "set_by": "",
    "notes": "Port used for Steam query traffic",
    "sources": [
     "linuxgsm-wurm",
-    "amp-wurm-unlimited"
+    "amp-wurm-unlimited",
+    "gamedig-wurmunlimited"
    ],
    "verified": "two_sources"
   },
@@ -275,7 +277,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-wurm",
+   "title": "GameQ protocol class Wurm.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Wurm.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-wurmunlimited",
+   "title": "node-gamedig lib/games.js entry wurmunlimited",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "wurm",
+  "lgsl_type": "",
+  "gamedig_id": "wurmunlimited",
+  "query_protocol": "source",
+  "default_query_port": 27016,
+  "query_offset": null,
+  "seen": {
+   "gameq-wurm": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-wurmunlimited": {
+    "game_port": 3724,
+    "query_port": 27016,
+    "offset": 23292,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-wurm",
+   "gamedig-wurmunlimited"
+  ],
+  "verified": "one_source"
+ }
 }

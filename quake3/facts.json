@@ -25,7 +25,8 @@
    "notes": "Port for game and RCON traffic",
    "sources": [
     "linuxgsm-q3",
-    "amp-quake3-arena"
+    "amp-quake3-arena",
+    "gamedig-q3a"
    ],
    "verified": "two_sources"
   },
@@ -37,9 +38,10 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "linuxgsm-q3"
+    "linuxgsm-q3",
+    "gamedig-q3a"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -384,7 +386,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-quake3",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-q3a",
+   "title": "node-gamedig lib/games.js entry q3a",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "quake3",
+  "gamedig_id": "q3a",
+  "query_protocol": "quake3",
+  "default_query_port": 27960,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-quake3": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-02"
+   },
+   "gamedig-q3a": {
+    "game_port": 27960,
+    "query_port": 27960,
+    "offset": 0,
+    "protocol": "quake3"
+   }
+  },
+  "sources": [
+   "lgsl-quake3",
+   "gamedig-q3a"
+  ],
+  "verified": "two_sources"
+ }
 }

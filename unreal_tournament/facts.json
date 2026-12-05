@@ -24,9 +24,11 @@
    "set_by": "start parameter -port",
    "notes": "",
    "sources": [
-    "linuxgsm-ut"
+    "linuxgsm-ut",
+    "lgsl-ut",
+    "gamedig-unrealtournament"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 7778,
@@ -36,9 +38,11 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "linuxgsm-ut"
+    "linuxgsm-ut",
+    "lgsl-ut",
+    "gamedig-unrealtournament"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -111,7 +115,50 @@
    "kind": "linuxgsm",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-ut",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-unrealtournament",
+   "title": "node-gamedig lib/games.js entry unrealtournament",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "ut",
+  "gamedig_id": "unrealtournament",
+  "query_protocol": "gamespy1",
+  "default_query_port": 7778,
+  "query_offset": 1,
+  "seen": {
+   "lgsl-ut": {
+    "game_port": 7777,
+    "query_port": 7778,
+    "offset": 1,
+    "protocol": "lgsl-03"
+   },
+   "gamedig-unrealtournament": {
+    "game_port": 7777,
+    "query_port": 7778,
+    "offset": 1,
+    "protocol": "gamespy1"
+   }
+  },
+  "sources": [
+   "lgsl-ut",
+   "gamedig-unrealtournament"
+  ],
+  "verified": "two_sources"
+ }
 }

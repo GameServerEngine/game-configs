@@ -24,9 +24,10 @@
    "set_by": "start parameter port",
    "notes": "",
    "sources": [
-    "linuxgsm-q2"
+    "linuxgsm-q2",
+    "gamedig-quake2"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 27910,
@@ -36,9 +37,10 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "linuxgsm-q2"
+    "linuxgsm-q2",
+    "gamedig-quake2"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -121,7 +123,50 @@
    "kind": "linuxgsm",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-quake2",
+   "title": "GameQ protocol class Quake2.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Quake2.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-quake2",
+   "title": "node-gamedig lib/games.js entry quake2",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "quake2",
+  "lgsl_type": "",
+  "gamedig_id": "quake2",
+  "query_protocol": "quake2",
+  "default_query_port": 27910,
+  "query_offset": 0,
+  "seen": {
+   "gameq-quake2": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "quake2"
+   },
+   "gamedig-quake2": {
+    "game_port": 27910,
+    "query_port": 27910,
+    "offset": 0,
+    "protocol": "quake2"
+   }
+  },
+  "sources": [
+   "gameq-quake2",
+   "gamedig-quake2"
+  ],
+  "verified": "two_sources"
+ }
 }

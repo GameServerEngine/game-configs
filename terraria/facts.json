@@ -49,7 +49,20 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "amp-terraria"
+    "amp-terraria",
+    "gamedig-terrariatshock"
+   ],
+   "verified": "two_sources"
+  },
+  {
+   "port": 7878,
+   "protocol": "tcp",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 101,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-terrariatshock"
    ],
    "verified": "one_source"
   }
@@ -212,7 +225,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-terraria",
+   "title": "GameQ protocol class Terraria.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Terraria.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-terrariatshock",
+   "title": "node-gamedig lib/games.js entry terrariatshock",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "terraria",
+  "lgsl_type": "",
+  "gamedig_id": "terrariatshock",
+  "query_protocol": "tshock",
+  "default_query_port": 7878,
+  "query_offset": 101,
+  "seen": {
+   "gameq-terraria": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 101,
+    "protocol": "tshock"
+   },
+   "gamedig-terrariatshock": {
+    "game_port": 7777,
+    "query_port": 7878,
+    "offset": 101,
+    "protocol": "terraria"
+   }
+  },
+  "sources": [
+   "gameq-terraria",
+   "gamedig-terrariatshock"
+  ],
+  "verified": "two_sources"
+ }
 }

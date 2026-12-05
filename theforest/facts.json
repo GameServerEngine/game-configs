@@ -24,9 +24,11 @@
    "set_by": "",
    "notes": "Game Main Port",
    "sources": [
-    "amp-the-forest"
+    "amp-the-forest",
+    "lgsl-theforest",
+    "gamedig-theforest"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 8766,
@@ -48,9 +50,11 @@
    "set_by": "",
    "notes": "Steam Query Port",
    "sources": [
-    "amp-the-forest"
+    "amp-the-forest",
+    "lgsl-theforest",
+    "gamedig-theforest"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -143,7 +147,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-theforest",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-theforest",
+   "title": "node-gamedig lib/games.js entry theforest",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "theforest",
+  "gamedig_id": "theforest",
+  "query_protocol": "valve",
+  "default_query_port": 27016,
+  "query_offset": 1,
+  "seen": {
+   "lgsl-theforest": {
+    "game_port": 27015,
+    "query_port": 27016,
+    "offset": 1,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-theforest": {
+    "game_port": 27015,
+    "query_port": 27016,
+    "offset": 1,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-theforest",
+   "gamedig-theforest"
+  ],
+  "verified": "two_sources"
+ }
 }

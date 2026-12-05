@@ -15,7 +15,20 @@
   "windows"
  ],
  "official_docs": [],
- "ports": [],
+ "ports": [
+  {
+   "port": 21000,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": null,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-i2s"
+   ],
+   "verified": "one_source"
+  }
+ ],
  "parameters": [],
  "config_files": [],
  "logs": [],
@@ -37,6 +50,50 @@
   "sources": [],
   "verified": "unverified"
  },
- "sources": [],
- "updated": "2026-12-04"
+ "sources": [
+  {
+   "id": "lgsl-il2",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-i2s",
+   "title": "node-gamedig lib/games.js entry i2s",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "il2",
+  "gamedig_id": "i2s",
+  "query_protocol": "gamespy1",
+  "default_query_port": 21000,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-il2": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-03"
+   },
+   "gamedig-i2s": {
+    "game_port": null,
+    "query_port": 21000,
+    "offset": null,
+    "protocol": "gamespy1"
+   }
+  },
+  "sources": [
+   "lgsl-il2",
+   "gamedig-i2s"
+  ],
+  "verified": "one_source"
+ }
 }

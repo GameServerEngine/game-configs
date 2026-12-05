@@ -15,7 +15,32 @@
   "windows"
  ],
  "official_docs": [],
- "ports": [],
+ "ports": [
+  {
+   "port": 27374,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-ootow"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 27015,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": -359,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-ootow"
+   ],
+   "verified": "one_source"
+  }
+ ],
  "parameters": [],
  "config_files": [],
  "logs": [],
@@ -37,6 +62,35 @@
   "sources": [],
   "verified": "unverified"
  },
- "sources": [],
- "updated": "2026-12-04"
+ "sources": [
+  {
+   "id": "lgsl-ootow",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "ootow",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 27015,
+  "query_offset": -359,
+  "seen": {
+   "lgsl-ootow": {
+    "game_port": 27374,
+    "query_port": 27015,
+    "offset": -359,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-ootow"
+  ],
+  "verified": "one_source"
+ }
 }

@@ -37,7 +37,9 @@
    "notes": "Port for Steam query traffic",
    "sources": [
     "linuxgsm-av",
-    "amp-avorion"
+    "amp-avorion",
+    "lgsl-avorion",
+    "gamedig-avorion"
    ],
    "verified": "two_sources"
   },
@@ -74,9 +76,11 @@
    "set_by": "",
    "notes": "Port for game traffic",
    "sources": [
-    "amp-avorion"
+    "amp-avorion",
+    "lgsl-avorion",
+    "gamedig-avorion"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 27003,
@@ -383,7 +387,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-avorion",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-avorion",
+   "title": "node-gamedig lib/games.js entry avorion",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "avorion",
+  "gamedig_id": "avorion",
+  "query_protocol": "valve",
+  "default_query_port": 27020,
+  "query_offset": 20,
+  "seen": {
+   "lgsl-avorion": {
+    "game_port": 27000,
+    "query_port": 27020,
+    "offset": 20,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-avorion": {
+    "game_port": 27000,
+    "query_port": 27020,
+    "offset": 20,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-avorion",
+   "gamedig-avorion"
+  ],
+  "verified": "two_sources"
+ }
 }

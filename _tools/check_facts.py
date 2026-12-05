@@ -2,11 +2,14 @@
 """Validate <game_key>/facts.json files (stdlib only).
 
 Checks: JSON schema (small built-in validator), every sources[] id exists, every panel XML has a facts file,
-and facts ports against the panel XML offsets (warnings). Exit code 1 on errors, warnings never fail.
+that query-library sources disagree with each other (warnings), and that GameQ/LGSL protocols named by a panel XML
+exist in those libraries (warnings). Panel XML ports are GSE assignments, not game defaults, so they are not compared.
+Exit code 1 on errors, warnings never fail.
 Usage: check_facts.py [--panel DIR] [--verbose]
 """
 import glob, json, os, re, sys
 import xml.etree.ElementTree as ET
+from import_baseline import GameQ, LGSL
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PANEL = "/home/dev/projects/gse-panel/modules/config_games/server_configs"
@@ -53,16 +56,23 @@ def collect_sources(d):
     yield from walk(d, "")
 
 
-def panel_ports(path):
-    """-> (game_key, set of offsets) from a panel XML"""
+def panel_protocols(path):
+    """-> (game_key, gameq name, lgsl name) from a panel XML. Ports in the XML are GSE assignments: not compared."""
     r = ET.parse(path).getroot()
-    key = (r.findtext("game_key") or "").strip()
-    offs = set()
-    for e in r.iter():
-        if e.tag in ("query_port", "port") and (e.get("type") in (None, "add")):
-            t = (e.text or "").strip()
-            if re.fullmatch(r"-?\d+", t): offs.add(int(t))
-    return key, offs
+    return ((r.findtext("game_key") or "").strip(), (r.findtext("gameq_query_name") or "").strip(),
+            (r.findtext("lgsl_query_name") or "").strip())
+
+
+def disagreements(key, q):
+    """warn when the query libraries disagree on a game's default game port, query port or query offset"""
+    out = []
+    for field, label in (("game_port", "default port"), ("query_port", "default query port"), ("offset", "query offset")):
+        by = {}
+        for sid, v in q["seen"].items():
+            if v[field] is not None: by.setdefault(v[field], []).append(sid)
+        if len(by) > 1:
+            out.append(f"{key}: sources disagree on {label}: " + "; ".join(f"{', '.join(s)} say {v}" for v, s in sorted(by.items())))
+    return out
 
 
 def main():
@@ -86,20 +96,19 @@ def main():
                 if i not in ids: errors.append(f"{rel}: {p}: unknown source id '{i}'")
         keys[d["game_key"]] = d
     # panel XMLs
-    missing, mism = [], []
+    missing = []
+    gq, lg = GameQ(), LGSL()
     for x in sorted(glob.glob(os.path.join(panel, "*.xml*"))):
         base = os.path.basename(x)
-        try: key, offs = panel_ports(x)
+        try: key, gname, lname = panel_protocols(x)
         except Exception as e: warns.append(f"{base}: XML unreadable: {e}"); continue
         key = key or base.split(".xml")[0]
-        d = keys.get(key)
-        if not d: missing.append(f"{base} (game_key {key})"); continue
-        fo = {p["offset_from_game_port"] for p in d["ports"] if p["offset_from_game_port"] is not None}
-        if not fo: continue  # facts have no offsets: nothing to compare
-        for o in sorted(offs - fo - {0}): mism.append(f"{key}: XML offset {o:+d} not in facts")
-        for o in sorted(fo - offs - {0}): mism.append(f"{key}: facts offset {o:+d} not in XML")
+        if gname and gname not in gq.by_name: warns.append(f"{key}: {base} names GameQ protocol '{gname}', not in GameQ")
+        if lname and lname not in lg.codes: warns.append(f"{key}: {base} names LGSL type '{lname}', not in LGSL")
+        if key not in keys: missing.append(f"{base} (game_key {key})")
+    for key, d in sorted(keys.items()):
+        if d.get("query"): warns += disagreements(key, d["query"])
     for m in missing: errors.append(f"no facts file for panel XML {m}")
-    warns += mism
     for e in errors: print("ERROR", e)
     for w in warns[: (None if verbose else 20)]: print("WARN ", w)
     if len(warns) > 20 and not verbose: print(f"WARN  ... {len(warns) - 20} more warnings (--verbose)")

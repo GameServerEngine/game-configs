@@ -25,9 +25,10 @@
    "set_by": "start parameter net_port",
    "notes": "",
    "sources": [
-    "linuxgsm-cod2"
+    "linuxgsm-cod2",
+    "gamedig-cod2"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 28960,
@@ -37,9 +38,10 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "linuxgsm-cod2"
+    "linuxgsm-cod2",
+    "gamedig-cod2"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -122,7 +124,50 @@
    "kind": "linuxgsm",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-callofduty2",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-cod2",
+   "title": "node-gamedig lib/games.js entry cod2",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "callofduty2",
+  "gamedig_id": "cod2",
+  "query_protocol": "quake3",
+  "default_query_port": 28960,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-callofduty2": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-02"
+   },
+   "gamedig-cod2": {
+    "game_port": 28960,
+    "query_port": 28960,
+    "offset": 0,
+    "protocol": "quake3"
+   }
+  },
+  "sources": [
+   "lgsl-callofduty2",
+   "gamedig-cod2"
+  ],
+  "verified": "two_sources"
+ }
 }

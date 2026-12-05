@@ -16,7 +16,32 @@
   "windows"
  ],
  "official_docs": [],
- "ports": [],
+ "ports": [
+  {
+   "port": 36963,
+   "protocol": "unknown",
+   "purpose": "Game port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-c2d"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 36963,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-c2d"
+   ],
+   "verified": "one_source"
+  }
+ ],
  "parameters": [],
  "config_files": [],
  "logs": [],
@@ -38,6 +63,50 @@
   "sources": [],
   "verified": "unverified"
  },
- "sources": [],
- "updated": "2026-12-04"
+ "sources": [
+  {
+   "id": "lgsl-cs2d",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-c2d",
+   "title": "node-gamedig lib/games.js entry c2d",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
+  }
+ ],
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "cs2d",
+  "gamedig_id": "c2d",
+  "query_protocol": "cs2d",
+  "default_query_port": 36963,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-cs2d": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-29"
+   },
+   "gamedig-c2d": {
+    "game_port": 36963,
+    "query_port": 36963,
+    "offset": 0,
+    "protocol": "cs2d"
+   }
+  },
+  "sources": [
+   "lgsl-cs2d",
+   "gamedig-c2d"
+  ],
+  "verified": "two_sources"
+ }
 }

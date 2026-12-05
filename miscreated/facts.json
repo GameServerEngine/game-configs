@@ -24,9 +24,10 @@
    "set_by": "",
    "notes": "Port for game traffic",
    "sources": [
-    "amp-miscreated"
+    "amp-miscreated",
+    "lgsl-miscreated"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 64091,
@@ -48,9 +49,10 @@
    "set_by": "",
    "notes": "Port for Steam query traffic",
    "sources": [
-    "amp-miscreated"
+    "amp-miscreated",
+    "lgsl-miscreated"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 64093,
@@ -187,7 +189,35 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-miscreated",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "miscreated",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 64092,
+  "query_offset": 2,
+  "seen": {
+   "lgsl-miscreated": {
+    "game_port": 64090,
+    "query_port": 64092,
+    "offset": 2,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-miscreated"
+  ],
+  "verified": "one_source"
+ }
 }

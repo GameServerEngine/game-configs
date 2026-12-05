@@ -24,9 +24,10 @@
    "set_by": "",
    "notes": "The port used for main game traffic",
    "sources": [
-    "amp-empyrion-galactic-survival"
+    "amp-empyrion-galactic-survival",
+    "lgsl-empyriongs"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 30001,
@@ -36,9 +37,10 @@
    "set_by": "",
    "notes": "The port used for Steam Queries",
    "sources": [
-    "amp-empyrion-galactic-survival"
+    "amp-empyrion-galactic-survival",
+    "lgsl-empyriongs"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 30002,
@@ -167,7 +169,35 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-empyriongs",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "empyriongs",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 30001,
+  "query_offset": 1,
+  "seen": {
+   "lgsl-empyriongs": {
+    "game_port": 30000,
+    "query_port": 30001,
+    "offset": 1,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-empyriongs"
+  ],
+  "verified": "one_source"
+ }
 }

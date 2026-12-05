@@ -579,6 +579,7 @@
               "official",
               "linuxgsm",
               "amp",
+              "query_library",
               "egg",
               "our_incident"
             ]
@@ -605,6 +606,97 @@
     "updated": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "query": {
+      "type": "object",
+      "properties": {
+        "gameq_protocol": {
+          "type": "string"
+        },
+        "lgsl_type": {
+          "type": "string"
+        },
+        "gamedig_id": {
+          "type": "string"
+        },
+        "query_protocol": {
+          "type": "string"
+        },
+        "default_query_port": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "query_offset": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "seen": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "game_port": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "query_port": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "offset": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "protocol": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "game_port",
+              "query_port",
+              "offset",
+              "protocol"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "verified": {
+          "enum": [
+            "tested",
+            "two_sources",
+            "one_source",
+            "unverified"
+          ]
+        }
+      },
+      "required": [
+        "gameq_protocol",
+        "lgsl_type",
+        "gamedig_id",
+        "query_protocol",
+        "default_query_port",
+        "query_offset",
+        "seen",
+        "sources",
+        "verified"
+      ],
+      "additionalProperties": false
     }
   },
   "required": [

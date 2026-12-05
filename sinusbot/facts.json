@@ -79,7 +79,35 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-sinusbot",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "sinusbot",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-42",
+  "default_query_port": null,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-sinusbot": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-42"
+   }
+  },
+  "sources": [
+   "lgsl-sinusbot"
+  ],
+  "verified": "one_source"
+ }
 }

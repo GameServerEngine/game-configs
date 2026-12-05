@@ -25,9 +25,10 @@
    "set_by": "",
    "notes": "Port for voice and control traffic",
    "sources": [
-    "amp-mumble"
+    "amp-mumble",
+    "lgsl-murmur"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 6502,
@@ -38,6 +39,18 @@
    "notes": "Port for the ZeroC Ice admin interface (only used when Ice is enabled)",
    "sources": [
     "amp-mumble"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 64740,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 2,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-murmur"
    ],
    "verified": "one_source"
   }
@@ -102,7 +115,35 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-murmur",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "murmur",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-34",
+  "default_query_port": 64740,
+  "query_offset": 2,
+  "seen": {
+   "lgsl-murmur": {
+    "game_port": 64738,
+    "query_port": 64740,
+    "offset": 2,
+    "protocol": "lgsl-34"
+   }
+  },
+  "sources": [
+   "lgsl-murmur"
+  ],
+  "verified": "one_source"
+ }
 }

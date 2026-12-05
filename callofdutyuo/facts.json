@@ -25,9 +25,10 @@
    "set_by": "start parameter net_port",
    "notes": "",
    "sources": [
-    "linuxgsm-coduo"
+    "linuxgsm-coduo",
+    "gamedig-coduo"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 28960,
@@ -37,9 +38,10 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "linuxgsm-coduo"
+    "linuxgsm-coduo",
+    "gamedig-coduo"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -122,7 +124,50 @@
    "kind": "linuxgsm",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-callofdutyuo",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-coduo",
+   "title": "node-gamedig lib/games.js entry coduo",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "callofdutyuo",
+  "gamedig_id": "coduo",
+  "query_protocol": "quake3",
+  "default_query_port": 28960,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-callofdutyuo": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-02"
+   },
+   "gamedig-coduo": {
+    "game_port": 28960,
+    "query_port": 28960,
+    "offset": 0,
+    "protocol": "quake3"
+   }
+  },
+  "sources": [
+   "lgsl-callofdutyuo",
+   "gamedig-coduo"
+  ],
+  "verified": "two_sources"
+ }
 }

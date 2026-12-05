@@ -973,7 +973,50 @@
       "kind": "amp",
       "licence": "MIT",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "lgsl-dayz",
+      "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+      "url": "https://www.greycube.com/",
+      "kind": "query_library",
+      "licence": "GPL-3.0",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "gamedig-dayz",
+      "title": "node-gamedig lib/games.js entry dayz",
+      "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+      "kind": "query_library",
+      "licence": "MIT",
+      "checked": "2026-12-04"
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-04",
+  "query": {
+    "gameq_protocol": "",
+    "lgsl_type": "dayz",
+    "gamedig_id": "dayz",
+    "query_protocol": "dayz",
+    "default_query_port": null,
+    "query_offset": null,
+    "seen": {
+      "lgsl-dayz": {
+        "game_port": 2302,
+        "query_port": 2303,
+        "offset": 1,
+        "protocol": "lgsl-05"
+      },
+      "gamedig-dayz": {
+        "game_port": 2302,
+        "query_port": 27016,
+        "offset": 24714,
+        "protocol": "dayz"
+      }
+    },
+    "sources": [
+      "lgsl-dayz",
+      "gamedig-dayz"
+    ],
+    "verified": "one_source"
+  }
 }

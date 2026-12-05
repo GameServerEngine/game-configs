@@ -25,7 +25,9 @@
    "notes": "Port used for main game traffic",
    "sources": [
     "linuxgsm-mh",
-    "amp-mordhau"
+    "amp-mordhau",
+    "lgsl-mordhau",
+    "gamedig-mordhau"
    ],
    "verified": "two_sources"
   },
@@ -33,12 +35,14 @@
    "port": 27015,
    "protocol": "udp",
    "purpose": "Query",
-   "offset_from_game_port": null,
+   "offset_from_game_port": 19238,
    "set_by": "start parameter -QueryPort",
    "notes": "Port used for Steam query traffic",
    "sources": [
     "linuxgsm-mh",
-    "amp-mordhau"
+    "amp-mordhau",
+    "lgsl-mordhau",
+    "gamedig-mordhau"
    ],
    "verified": "two_sources"
   },
@@ -220,7 +224,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-mordhau",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-mordhau",
+   "title": "node-gamedig lib/games.js entry mordhau",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "mordhau",
+  "gamedig_id": "mordhau",
+  "query_protocol": "valve",
+  "default_query_port": 27015,
+  "query_offset": 19238,
+  "seen": {
+   "lgsl-mordhau": {
+    "game_port": 7777,
+    "query_port": 27015,
+    "offset": 19238,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-mordhau": {
+    "game_port": 7777,
+    "query_port": 27015,
+    "offset": 19238,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-mordhau",
+   "gamedig-mordhau"
+  ],
+  "verified": "two_sources"
+ }
 }

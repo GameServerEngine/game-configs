@@ -24,21 +24,23 @@
    "set_by": "",
    "notes": "UDP port used for gameplay netcode (Bolt).",
    "sources": [
-    "amp-sons-of-the-forest"
+    "amp-sons-of-the-forest",
+    "gamedig-sotf"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 27016,
    "protocol": "udp",
    "purpose": "Steam Query Port",
-   "offset_from_game_port": null,
+   "offset_from_game_port": 18250,
    "set_by": "",
    "notes": "UDP port used by Steam to list the server and enable the discovery services.",
    "sources": [
-    "amp-sons-of-the-forest"
+    "amp-sons-of-the-forest",
+    "gamedig-sotf"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 9700,
@@ -153,7 +155,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-sotf",
+   "title": "node-gamedig lib/games.js entry sotf",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "sotf",
+  "query_protocol": "source",
+  "default_query_port": 27016,
+  "query_offset": null,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-sotf": {
+    "game_port": 8766,
+    "query_port": 27016,
+    "offset": 18250,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-sotf"
+  ],
+  "verified": "one_source"
+ }
 }

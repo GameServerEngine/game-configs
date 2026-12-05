@@ -26,7 +26,9 @@
    "notes": "Port for game traffic",
    "sources": [
     "linuxgsm-ark",
-    "amp-ark-se"
+    "amp-ark-se",
+    "lgsl-arkse",
+    "gamedig-ase"
    ],
    "verified": "two_sources"
   },
@@ -47,12 +49,13 @@
    "port": 27015,
    "protocol": "udp",
    "purpose": "Query",
-   "offset_from_game_port": null,
+   "offset_from_game_port": 19238,
    "set_by": "start parameter -QueryPort",
    "notes": "Port for Steam query traffic",
    "sources": [
     "linuxgsm-ark",
-    "amp-ark-se"
+    "amp-ark-se",
+    "gamedig-ase"
    ],
    "verified": "two_sources"
   },
@@ -77,6 +80,18 @@
    "notes": "Port for RCON traffic",
    "sources": [
     "amp-ark-se"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 7778,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 1,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-arkse"
    ],
    "verified": "one_source"
   }
@@ -1208,7 +1223,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-arkse",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-ase",
+   "title": "node-gamedig lib/games.js entry ase",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "arkse",
+  "gamedig_id": "ase",
+  "query_protocol": "valve",
+  "default_query_port": null,
+  "query_offset": null,
+  "seen": {
+   "lgsl-arkse": {
+    "game_port": 7777,
+    "query_port": 7778,
+    "offset": 1,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-ase": {
+    "game_port": 7777,
+    "query_port": 27015,
+    "offset": 19238,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-arkse",
+   "gamedig-ase"
+  ],
+  "verified": "one_source"
+ }
 }

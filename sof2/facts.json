@@ -36,9 +36,10 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "linuxgsm-sof2"
+    "linuxgsm-sof2",
+    "gamedig-sof2"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -121,7 +122,50 @@
    "kind": "linuxgsm",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-sof2",
+   "title": "GameQ protocol class Sof2.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Sof2.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-sof2",
+   "title": "node-gamedig lib/games.js entry sof2",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "sof2",
+  "lgsl_type": "",
+  "gamedig_id": "sof2",
+  "query_protocol": "quake3",
+  "default_query_port": 20100,
+  "query_offset": 0,
+  "seen": {
+   "gameq-sof2": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "quake3"
+   },
+   "gamedig-sof2": {
+    "game_port": null,
+    "query_port": 20100,
+    "offset": null,
+    "protocol": "quake3"
+   }
+  },
+  "sources": [
+   "gameq-sof2",
+   "gamedig-sof2"
+  ],
+  "verified": "one_source"
+ }
 }

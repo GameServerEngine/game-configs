@@ -61,9 +61,10 @@
    "set_by": "",
    "notes": "Port for game traffic",
    "sources": [
-    "amp-rising-world"
+    "amp-rising-world",
+    "gamedig-risingworld"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 4254,
@@ -86,6 +87,18 @@
    "notes": "Port for RCON traffic",
    "sources": [
     "amp-rising-world"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 4255,
+   "protocol": "udp",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 0,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-risingworld"
    ],
    "verified": "one_source"
   }
@@ -199,7 +212,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-risingworld",
+   "title": "node-gamedig lib/games.js entry risingworld",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "risingworld",
+  "query_protocol": "source",
+  "default_query_port": 4255,
+  "query_offset": 0,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-risingworld": {
+    "game_port": 4255,
+    "query_port": 4255,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-risingworld"
+  ],
+  "verified": "two_sources"
+ }
 }

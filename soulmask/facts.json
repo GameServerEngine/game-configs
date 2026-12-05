@@ -25,7 +25,8 @@
    "notes": "Port for main game traffic",
    "sources": [
     "linuxgsm-sm",
-    "amp-soulmask"
+    "amp-soulmask",
+    "gamedig-soulmask"
    ],
    "verified": "two_sources"
   },
@@ -33,12 +34,13 @@
    "port": 27015,
    "protocol": "udp",
    "purpose": "Query",
-   "offset_from_game_port": null,
+   "offset_from_game_port": 18238,
    "set_by": "start parameter -QueryPort",
    "notes": "Port for Steam query traffic",
    "sources": [
     "linuxgsm-sm",
-    "amp-soulmask"
+    "amp-soulmask",
+    "gamedig-soulmask"
    ],
    "verified": "two_sources"
   },
@@ -406,7 +408,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "gameq-source",
+   "title": "GameQ protocol class Source.php (port_diff, transport)",
+   "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/Source.php",
+   "kind": "query_library",
+   "licence": "LGPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-soulmask",
+   "title": "node-gamedig lib/games.js entry soulmask",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "source",
+  "lgsl_type": "",
+  "gamedig_id": "soulmask",
+  "query_protocol": "source",
+  "default_query_port": 27015,
+  "query_offset": null,
+  "seen": {
+   "gameq-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "source"
+   },
+   "gamedig-soulmask": {
+    "game_port": 8777,
+    "query_port": 27015,
+    "offset": 18238,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "gameq-source",
+   "gamedig-soulmask"
+  ],
+  "verified": "one_source"
+ }
 }

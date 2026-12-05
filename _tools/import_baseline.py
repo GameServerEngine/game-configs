@@ -3,6 +3,10 @@
 
 Sources (shallow-cloned into /tmp/gse-knowledge-src, only used when their LICENSE file is MIT):
   GameServerManagers/LinuxGSM, GameServerManagers/Game-Server-Configs, CubeCoders/AMPTemplates.
+Query libraries (facts only, no code copied): GameQ and LGSL as bundled in the panel repo (PANEL_PROTOCOL, LGPL-3.0 / GPL-3.0),
+and gamedig/node-gamedig (shallow clone into /tmp/gamedig-src, MIT). They fill ports and the `query` object. The panel XMLs
+name the GameQ/LGSL protocol (exact match); GameDig is matched by id/name and recorded in mapping.json. Panel XML ports are
+GSE assignments, never game defaults.
 A value found in two sources is `two_sources`, in one `one_source`. Nothing is invented; empty sections stay empty.
 Files with `"curated": true` are never rewritten, they only get missing sources appended.
 `_tools/mapping.json` (game_key -> linuxgsm shortname, amp template, notes) can be corrected by hand: an entry with
@@ -16,6 +20,8 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PANEL = "/home/dev/projects/gse-panel/modules/config_games/server_configs"
 SRC = "/tmp/gse-knowledge-src"
+PANEL_PROTOCOL = "/home/dev/projects/gse-panel/protocol"
+GAMEDIG = "/tmp/gamedig-src/node-gamedig"
 TODAY = datetime.date.today().isoformat()
 REPOS = {"lgsm": "GameServerManagers/LinuxGSM", "gsc": "GameServerManagers/Game-Server-Configs",
          "amp": "CubeCoders/AMPTemplates"}
@@ -68,7 +74,8 @@ def load_panel(panel):
         except Exception as e: print("WARN unreadable", base, e); continue
         key = (r.findtext("game_key") or base.split(".xml")[0]).strip()
         plats = [c.tag for c in (r.find("os") if r.find("os") is not None else []) if c.tag in ("windows", "linux")]
-        games[key] = {"name": (r.findtext("game_name") or key).strip(), "file": re.sub(r"\.inactive$", "", base),
+        games[key] = {"gameq": (r.findtext("gameq_query_name") or "").strip(), "lgsl": (r.findtext("lgsl_query_name") or "").strip(),
+                      "name": (r.findtext("game_name") or key).strip(), "file": re.sub(r"\.inactive$", "", base),
                       "platforms": sorted(set(plats))}
     return games
 
@@ -253,6 +260,143 @@ class AMP:
         return out
 
 
+# ---------------------------------------------------------------- query libraries
+class GameQ:
+    """GameQ Protocols/*.php: class name, `$name`, `$protocol`, `$transport`, `$port_diff` (inherited from the parent class)."""
+    def __init__(self, d=os.path.join(PANEL_PROTOCOL, "GameQ")):
+        self.d = d; raw = {}
+        for f in glob.glob(os.path.join(d, "Protocols", "*.php")):
+            s = re.sub(r"/\*.*?\*/|^\s*(#|//).*$", "", read(f), flags=re.S | re.M)
+            m = re.search(r"class\s+(\w+)\s+extends\s+(\w+)", s)
+            if not m: continue
+            g = lambda n: (re.search(r"protected\s+\$%s\s*=\s*([^;]+);" % n, s) or [None, None])[1]
+            raw[m.group(1)] = {"file": os.path.basename(f), "parent": m.group(2), "name": (g("name") or "").strip("'\" "),
+                               "diff": g("port_diff"), "protocol": (g("protocol") or "").strip("'\" "),
+                               "tcp": bool(re.search(r"TRANSPORT_TCP", g("transport") or ""))}
+        self.by_name = {}
+        for cls, r in raw.items():
+            def up(c, k, seen=()):
+                x = raw.get(c)
+                if not x or c in seen: return None
+                return x[k] if x[k] not in (None, "", False) else up(x["parent"], k, seen + (c,))
+            diff = up(cls, "diff")
+            self.by_name[r["name"]] = {"file": r["file"], "offset": int(diff) if diff and re.fullmatch(r"-?\d+", diff) else 0,
+                                       "protocol": up(cls, "protocol") or r["name"], "transport": "tcp" if up(cls, "tcp") else "udp"}
+
+    def licence(self):
+        t = read(os.path.join(self.d, "LICENSE.lgpl")) or read(os.path.join(self.d, "LICENSE"))
+        return "LGPL-3.0" if re.search(r"LESSER GENERAL PUBLIC LICENSE\s+Version 3", t) else ""
+
+
+class LGSL:
+    """lgsl_protocol.php: lgsl_type_list (names), lgsl_protocol_list (query function code), lgsl_port_conversion (defaults)."""
+    def __init__(self, f=os.path.join(PANEL_PROTOCOL, "lgsl", "lgsl_protocol.php")):
+        self.f = f; s = read(f); self.header = s[:1500]
+        def block(fn):
+            b = s.split("function %s(" % fn, 1)[-1]
+            return b.split("\n\t}\n", 1)[0] if fn != "lgsl_port_conversion" else b.split("default", 1)[0]
+        pair = lambda b: dict(re.findall(r'^\s*"([^"]+)"\s*=>\s*"([^"]*)"', b, re.M))
+        self.names, self.codes = pair(block("lgsl_type_list")), pair(block("lgsl_protocol_list"))
+        self.ports = {}
+        for m in re.finditer(r'case\s+"([^"]+)"\s*:\s*\$c_to_q\s*=\s*(-?\d+);\s*\$c_def\s*=\s*(\d+);\s*\$q_def\s*=\s*(\d+);', block("lgsl_port_conversion")):
+            self.ports[m.group(1)] = tuple(int(x) for x in m.groups()[1:])
+
+    def get(self, t):
+        if t not in self.codes: return None
+        c2q, cd, qd = self.ports.get(t, (0, 0, 0))
+        game = cd or None
+        if t not in self.ports: off, q = 0, None            # no table entry: query port = game port
+        elif c2q: off, q = c2q, (qd or None)
+        elif cd and qd: off, q = qd - cd, qd
+        else: off, q = (0 if not qd else None), (qd or None)
+        return {"name": self.names.get(t, t), "protocol": "lgsl-" + self.codes[t], "game_port": game, "query_port": q,
+                "offset": off}
+
+    def licence(self):
+        return "GPL-3.0" if re.search(r"General Public License Version 3", self.header) else ""
+
+
+class GameDig:
+    """lib/games.js: id -> name, options.port / port_query / port_query_offset / protocol, extra.old_id"""
+    def __init__(self, d=GAMEDIG):
+        self.d = d; self.games = {}
+        s = read(os.path.join(d, "lib", "games.js"))
+        for m in re.finditer(r"^  ['\"]?([\w.-]+)['\"]?: \{\n(.*?)^  \},?$", s, re.M | re.S):
+            b = m.group(2); n = lambda k: (re.search(r"\b%s: (\d+)" % k, b) or [None, None])[1]
+            nm = re.search(r"^    name: ['\"](.*)['\"],?$", b, re.M); pr = re.search(r"protocol: '([^']+)'", b)
+            old = re.search(r"old_id: '([^']+)'", b); note = re.search(r"doc_notes: '([^']+)'", b)
+            port, pq, po = n("port"), n("port_query"), n("port_query_offset")
+            port = int(port) if port else None
+            if pq: q = int(pq); off = q - port if port else None
+            else: off = int(po) if po else 0; q = port + off if port else None
+            self.games[m.group(1)] = {"name": nm.group(1).replace("\\'", "'") if nm else m.group(1),
+                                      "protocol": pr.group(1) if pr else "", "game_port": port, "query_port": q, "offset": off,
+                                      "old_id": old.group(1) if old else "", "notes": note.group(1) if note else ""}
+
+    def licence(self):
+        return "MIT" if re.search(r"\bMIT License\b", read(os.path.join(self.d, "LICENSE")), re.I) else ""
+
+    def match(self, key, name):
+        for k, g in self.games.items():
+            for c in (k, g["old_id"]):
+                if c and norm(c) == norm(key): return k
+        by = {}
+        for k, g in self.games.items(): by.setdefault(norm(g["name"]), k)
+        return by.get(norm(name)) or by.get(norm(key))
+
+
+def query_facts(g, m, gq, lg, gd, lic):
+    """-> (sources, {sid: {...}}, query object or None, port items) for one game from the three query libraries"""
+    srcs, seen, ents = [], {}, []
+    q = gq.by_name.get(g["gameq"]) if gq and g["gameq"] else None
+    if q and lic["gameq"]:
+        sid = "gameq-" + g["gameq"]
+        srcs.append({"id": sid, "title": f"GameQ protocol class {q['file']} (port_diff, transport)",
+                     "url": "https://github.com/Austinb/GameQ/tree/v3/src/GameQ/Protocols/" + q["file"], "kind": "query_library",
+                     "licence": lic["gameq"], "checked": TODAY})
+        seen[sid] = {"game_port": None, "query_port": None, "offset": q["offset"], "protocol": q["protocol"]}
+    l = lg.get(g["lgsl"]) if lg and g["lgsl"] else None
+    if l and lic["lgsl"]:
+        sid = "lgsl-" + g["lgsl"]
+        srcs.append({"id": sid, "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+                     "url": "https://www.greycube.com/", "kind": "query_library", "licence": lic["lgsl"], "checked": TODAY})
+        seen[sid] = {k: l[k] for k in ("game_port", "query_port", "offset", "protocol")}
+    gid = m.get("gamedig"); d = gd.games.get(gid) if gd and gid else None
+    if d and lic["gamedig"]:
+        sid = "gamedig-" + gid
+        srcs.append({"id": sid, "title": "node-gamedig lib/games.js entry " + gid,
+                     "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js", "kind": "query_library",
+                     "licence": lic["gamedig"], "checked": TODAY})
+        seen[sid] = {k: d[k] for k in ("game_port", "query_port", "offset", "protocol")}
+    if not seen: return srcs, None, []
+    def vote(field):
+        vals = [v[field] for v in seen.values() if v[field] is not None]
+        if not vals: return None, 0
+        best = max(set(vals), key=vals.count)
+        top = [x for x in set(vals) if vals.count(x) == vals.count(best)]
+        return (best if len(top) == 1 else None), vals.count(best)
+    qp, nq = vote("query_port"); off, no = vote("offset")
+    gp, ng = vote("game_port")
+    n = max(nq, no)   # verified rests on the query port or offset only
+    protos = {"gameq": seen.get("gameq-" + g["gameq"], {}).get("protocol"), "gamedig": seen.get("gamedig-" + (gid or ""), {}).get("protocol"),
+              "lgsl": seen.get("lgsl-" + g["lgsl"], {}).get("protocol")}
+    obj = {"gameq_protocol": g["gameq"] if q else "", "lgsl_type": g["lgsl"] if l else "", "gamedig_id": gid if d else "",
+           "query_protocol": protos["gameq"] or protos["gamedig"] or protos["lgsl"] or "",
+           "default_query_port": qp, "query_offset": off, "seen": seen, "sources": [s["id"] for s in srcs],
+           "verified": "two_sources" if n >= 2 else "one_source"}
+    ports = []
+    tr = q["transport"] if q else "unknown"       # transport of the query protocol (GameQ), only known for the query port
+    for sid, v in seen.items():
+        if v["game_port"]:
+            ports.append((sid, {"port": v["game_port"], "protocol": "unknown", "purpose": "Game port (library default)",
+                                "offset_from_game_port": 0, "set_by": "", "notes": ""}))
+        if v["query_port"]:
+            ports.append((sid, {"port": v["query_port"], "protocol": tr,
+                                "purpose": "Query port (library default)", "offset_from_game_port": v["offset"],
+                                "set_by": "", "notes": ""}))
+    return srcs, obj, ports
+
+
 # ---------------------------------------------------------------- merge
 def merge(items):
     """items: [(srcid, facts)] -> merged sections with sources/verified"""
@@ -287,6 +431,14 @@ def main():
     os.makedirs(src, exist_ok=True)
     dirs, lic = get_repos(src, "--no-clone" not in sys.argv)
     games = load_panel(panel)
+    gq, lgl = GameQ(), LGSL()
+    if not os.path.isdir(GAMEDIG) and "--no-clone" not in sys.argv:
+        os.makedirs(os.path.dirname(GAMEDIG), exist_ok=True)
+        subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/gamedig/node-gamedig.git", GAMEDIG], check=False)
+    gd = GameDig() if os.path.isdir(GAMEDIG) else None
+    qlic = {"gameq": gq.licence(), "lgsl": lgl.licence(), "gamedig": gd.licence() if gd else ""}
+    for k, v in qlic.items():
+        if not v: print(f"NOTE query library {k}: licence not recognised or library missing, source skipped")
     lg = LGSM(dirs["lgsm"]) if dirs["lgsm"] else None
     amp = AMP(dirs["amp"]) if dirs["amp"] else None
     mpath = os.path.join(ROOT, "_tools", "mapping.json")
@@ -302,11 +454,12 @@ def main():
     mapping = {}
     for key, g in sorted(games.items()):
         m = old.get(key)
-        if m and m.get("manual"): mapping[key] = m; continue
+        gdid = gd.match(key, g["name"]) if gd else None
+        if m and m.get("manual"): mapping[key] = {**m, "gamedig": m["gamedig"] if "gamedig" in m else gdid}; continue
         ls = lgn.get(norm(g["name"])) or lgn.get(norm(key)) if lg else None
         at = ampn.get(norm(key)) or ampn.get(norm(g["name"])) if amp else None
-        mapping[key] = {"linuxgsm": ls, "amp": at, "notes": "automatic match by name" if (ls or at) else "no match found",
-                        "manual": False}
+        mapping[key] = {"linuxgsm": ls, "amp": at, "gamedig": gdid,
+                        "notes": "automatic match by name" if (ls or at or gdid) else "no match found", "manual": False}
     json.dump(mapping, open(mpath, "w"), indent=1, sort_keys=True); open(mpath, "a").write("\n")
 
     stats = {"games": 0, "curated": 0}
@@ -327,6 +480,11 @@ def main():
                 title = f"CubeCoders AMP template {name}"; lc = lic["amp"]
             srcs.append({"id": sid, "title": title, "url": url, "kind": kind, "licence": lc, "checked": TODAY})
             items.append((sid, f)); meta[kind] = f
+        qsrcs, qobj, qports = query_facts(g, m, gq, lgl, gd, qlic)
+        srcs += qsrcs
+        qby = {}
+        for sid, e in qports: qby.setdefault(sid, {"ports": [], "parameters": [], "config_files": [], "logs": []})["ports"].append(e)
+        items += list(qby.items())
         merged = merge(items)
         path = os.path.join(ROOT, key, "facts.json")
         if os.path.exists(path):
@@ -334,9 +492,10 @@ def main():
             if cur.get("curated"):
                 have = {s["id"] for s in cur["sources"]}
                 new = [s for s in srcs if s["id"] not in have]
-                if new:
+                if new or qobj != cur.get("query"):
                     cur["sources"] += new
-                    json.dump(cur, open(path, "w"), indent=1, ensure_ascii=False); open(path, "a").write("\n")
+                    if qobj: cur["query"] = qobj
+                    json.dump(cur, open(path, "w"), indent=2, ensure_ascii=False); open(path, "a").write("\n")
                 stats["curated"] += 1; continue
         engine = next((f["engine"] for f in meta.values() if f["engine"]), "")
         ss = [f["steam_server"] for f in meta.values() if f["steam_server"]]
@@ -349,10 +508,15 @@ def main():
              "players": [], "admin": [], "known_problems": [],
              "resources": {"ram_mb_min": None, "disk_gb": None, "notes": "", "sources": [], "verified": "unverified"},
              "sources": srcs, "updated": TODAY}
+        if qobj: d["query"] = qobj
         os.makedirs(os.path.dirname(path), exist_ok=True)
         json.dump(d, open(path, "w"), indent=1, ensure_ascii=False); open(path, "a").write("\n")
         stats["games"] += 1
     print(f"imported {stats['games']} games, kept {stats['curated']} curated; mapping written to {mpath}")
+    print("query object: %d games; unmatched GameQ/LGSL names in XMLs: %s" % (
+        sum(1 for k, g in games.items() if (g["gameq"] in gq.by_name) or (g["lgsl"] in lgl.codes)),
+        [f"{k}:{g['gameq'] or g['lgsl']}" for k, g in games.items()
+         if (g["gameq"] and g["gameq"] not in gq.by_name) or (g["lgsl"] and g["lgsl"] not in lgl.codes)]))
     nm = [k for k, m in mapping.items() if not m.get("linuxgsm") and not m.get("amp")]
     print(f"{len(nm)} games without any mapping: {' '.join(nm)}")
 

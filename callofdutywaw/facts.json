@@ -26,7 +26,8 @@
    "notes": "Port for game traffic",
    "sources": [
     "linuxgsm-codwaw",
-    "amp-call-of-dutywaw"
+    "amp-call-of-dutywaw",
+    "gamedig-codwaw"
    ],
    "verified": "two_sources"
   },
@@ -38,9 +39,10 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "linuxgsm-codwaw"
+    "linuxgsm-codwaw",
+    "gamedig-codwaw"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -170,7 +172,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-callofdutywaw",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-codwaw",
+   "title": "node-gamedig lib/games.js entry codwaw",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "callofdutywaw",
+  "gamedig_id": "codwaw",
+  "query_protocol": "quake3",
+  "default_query_port": 28960,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-callofdutywaw": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-02"
+   },
+   "gamedig-codwaw": {
+    "game_port": 28960,
+    "query_port": 28960,
+    "offset": 0,
+    "protocol": "quake3"
+   }
+  },
+  "sources": [
+   "lgsl-callofdutywaw",
+   "gamedig-codwaw"
+  ],
+  "verified": "two_sources"
+ }
 }

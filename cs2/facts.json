@@ -26,7 +26,8 @@
    "notes": "Port for game and RCON traffic",
    "sources": [
     "linuxgsm-cs2",
-    "amp-counter-strike2"
+    "amp-counter-strike2",
+    "gamedig-counterstrike2"
    ],
    "verified": "two_sources"
   },
@@ -38,9 +39,10 @@
    "set_by": "",
    "notes": "",
    "sources": [
-    "linuxgsm-cs2"
+    "linuxgsm-cs2",
+    "gamedig-counterstrike2"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -345,7 +347,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-source",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-counterstrike2",
+   "title": "node-gamedig lib/games.js entry counterstrike2",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "source",
+  "gamedig_id": "counterstrike2",
+  "query_protocol": "valve",
+  "default_query_port": 27015,
+  "query_offset": 0,
+  "seen": {
+   "lgsl-source": {
+    "game_port": null,
+    "query_port": null,
+    "offset": 0,
+    "protocol": "lgsl-05"
+   },
+   "gamedig-counterstrike2": {
+    "game_port": 27015,
+    "query_port": 27015,
+    "offset": 0,
+    "protocol": "valve"
+   }
+  },
+  "sources": [
+   "lgsl-source",
+   "gamedig-counterstrike2"
+  ],
+  "verified": "two_sources"
+ }
 }

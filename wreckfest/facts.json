@@ -24,9 +24,10 @@
    "set_by": "",
    "notes": "Port for main game traffic",
    "sources": [
-    "amp-wreckfest"
+    "amp-wreckfest",
+    "lgsl-wreckfest"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 27015,
@@ -44,13 +45,14 @@
    "port": 27016,
    "protocol": "udp",
    "purpose": "Query Port",
-   "offset_from_game_port": null,
+   "offset_from_game_port": -6524,
    "set_by": "",
    "notes": "Port for server query",
    "sources": [
-    "amp-wreckfest"
+    "amp-wreckfest",
+    "lgsl-wreckfest"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   }
  ],
  "parameters": [
@@ -133,7 +135,35 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-wreckfest",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "wreckfest",
+  "gamedig_id": "",
+  "query_protocol": "lgsl-05",
+  "default_query_port": 27016,
+  "query_offset": -6524,
+  "seen": {
+   "lgsl-wreckfest": {
+    "game_port": 33540,
+    "query_port": 27016,
+    "offset": -6524,
+    "protocol": "lgsl-05"
+   }
+  },
+  "sources": [
+   "lgsl-wreckfest"
+  ],
+  "verified": "one_source"
+ }
 }

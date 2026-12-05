@@ -60,9 +60,11 @@
    "set_by": "",
    "notes": "Port used for main game and admin traffic",
    "sources": [
-    "amp-soldat"
+    "amp-soldat",
+    "lgsl-soldat",
+    "gamedig-soldat"
    ],
-   "verified": "one_source"
+   "verified": "two_sources"
   },
   {
    "port": 23083,
@@ -73,6 +75,30 @@
    "notes": "Port used for files traffic",
    "sources": [
     "amp-soldat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 23196,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 123,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "lgsl-soldat"
+   ],
+   "verified": "one_source"
+  },
+  {
+   "port": 23083,
+   "protocol": "unknown",
+   "purpose": "Query port (library default)",
+   "offset_from_game_port": 10,
+   "set_by": "",
+   "notes": "",
+   "sources": [
+    "gamedig-soldat"
    ],
    "verified": "one_source"
   }
@@ -199,7 +225,50 @@
    "kind": "amp",
    "licence": "MIT",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "lgsl-soldat",
+   "title": "LGSL lgsl_protocol.php: type list, protocol list, port conversion table",
+   "url": "https://www.greycube.com/",
+   "kind": "query_library",
+   "licence": "GPL-3.0",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gamedig-soldat",
+   "title": "node-gamedig lib/games.js entry soldat",
+   "url": "https://github.com/gamedig/node-gamedig/blob/master/lib/games.js",
+   "kind": "query_library",
+   "licence": "MIT",
+   "checked": "2026-12-04"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-04",
+ "query": {
+  "gameq_protocol": "",
+  "lgsl_type": "soldat",
+  "gamedig_id": "soldat",
+  "query_protocol": "soldat",
+  "default_query_port": null,
+  "query_offset": null,
+  "seen": {
+   "lgsl-soldat": {
+    "game_port": 23073,
+    "query_port": 23196,
+    "offset": 123,
+    "protocol": "lgsl-08"
+   },
+   "gamedig-soldat": {
+    "game_port": 23073,
+    "query_port": 23083,
+    "offset": 10,
+    "protocol": "soldat"
+   }
+  },
+  "sources": [
+   "lgsl-soldat",
+   "gamedig-soldat"
+  ],
+  "verified": "one_source"
+ }
 }
